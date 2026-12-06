@@ -13,9 +13,13 @@ export const el = (tag, clase, texto) => {
 export const by = (arr, k, v) => (arr || []).find(r => norm(r[k]) === norm(v));
 export const rows = (arr, k, v) => (arr || []).filter(r => norm(r[k]) === norm(v));
 
+// Clase de color según el elemento (Fuego, Hielo, Rayo, Tierra, Viento); vacío si no es un elemento.
+const ELEMENTOS = ['fuego', 'hielo', 'rayo', 'tierra', 'viento'];
+export const claseElem = s => (ELEMENTOS.includes(norm(s)) ? 'e-' + norm(s) : '');
+
 export const tags = lista => {
   const d = el('div');
-  lista.filter(Boolean).forEach(t => d.append(el('span', 'tag', t)));
+  lista.filter(Boolean).forEach(t => d.append(el('span', 'tag ' + claseElem(t), t)));
   return d;
 };
 
