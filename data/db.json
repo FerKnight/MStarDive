@@ -247,6 +247,14 @@
    "elemento": "Rayo",
    "tipo": "Asesino",
    "rango": "Cuerpo a cuerpo"
+  },
+  {
+   "id": "prueba",
+   "nombre": "prueba",
+   "grado": 5,
+   "elemento": "Fuego",
+   "tipo": "Apoyo",
+   "rango": "A distancia"
   }
  ],
  "Artefactos": [
@@ -3981,5 +3989,5 @@
    ]
   }
  ],
- "_actualizado": "2026-12-06T19:51:40.120Z"
+ "_actualizado": "2026-12-06T20:01:37.889Z"
 }
