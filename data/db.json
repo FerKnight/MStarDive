@@ -185,6 +185,18 @@
    "rango": "A distancia"
   },
   {
+   "id": "prueba",
+   "nombre": "prueba",
+   "grado": 5,
+   "elemento": "Fuego",
+   "tipo": "Apoyo",
+   "rango": "A distancia"
+  },
+  {
+   "id": "prueba2",
+   "nombre": "Prueba2"
+  },
+  {
    "id": "reina",
    "nombre": "Reina",
    "grado": 4,
@@ -247,14 +259,6 @@
    "elemento": "Rayo",
    "tipo": "Asesino",
    "rango": "Cuerpo a cuerpo"
-  },
-  {
-   "id": "prueba",
-   "nombre": "prueba",
-   "grado": 5,
-   "elemento": "Fuego",
-   "tipo": "Apoyo",
-   "rango": "A distancia"
   }
  ],
  "Artefactos": [
@@ -3993,5 +3997,5 @@
    ]
   }
  ],
- "_actualizado": "2026-12-06T20:10:00.647Z"
+ "_actualizado": "2026-12-06T20:10:24.700Z"
 }
