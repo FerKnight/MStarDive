@@ -9,13 +9,13 @@ body{margin:0;min-height:100vh;color:var(--tx);font:15px/1.55 system-ui,-apple-s
              radial-gradient(900px 500px at -10% 5%,#0e4a6a 0,transparent 55%),var(--bg);
   background-attachment:fixed}
 
-/* Encabezado: buscador a la izquierda, logo y nombre a la derecha */
+/* Encabezado: logo y nombre a la izquierda, buscador a la derecha */
 header{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:16px;
   padding:12px 22px;background:rgba(10,13,28,.78);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-header input{flex:1;max-width:420px;min-width:0}
-.marca{display:flex;align-items:center;gap:10px;margin-left:auto}
+header input{flex:1;max-width:420px;min-width:0;margin-left:auto}
+.marca{display:flex;align-items:center;gap:10px}
 .marca h1{margin:0;font-size:22px;letter-spacing:.5px;line-height:1}
-.logo{width:30px;height:30px;filter:drop-shadow(0 0 8px rgba(142,162,255,.55))}
+.logo{height:28px;width:auto;filter:drop-shadow(0 0 8px rgba(142,162,255,.7))}
 
 /* Contenido: pestañas, filtros y vista */
 .pagina{max-width:1120px;margin:0 auto;padding:18px 18px 40px}
@@ -37,7 +37,7 @@ select option{background:#141a38;color:var(--tx)}
 @media(max-width:640px){
   header{padding:10px 14px;gap:10px}
   .marca h1{font-size:19px}
-  .logo{width:26px;height:26px}
+  .logo{height:24px}
   .pagina{padding:14px 12px 30px}
   nav{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}
   nav button{white-space:nowrap}
