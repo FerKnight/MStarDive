@@ -30,6 +30,11 @@ export const sec = (padre, titulo) => padre.append(el('h4', 0, titulo));
 
 export const has = (obj, q) => norm(Object.values(obj).join(' ')).includes(norm(q));
 
-// Un elemento coincide si cumple la búsqueda (f.q) y cada filtro activo (f.elemento, f.tipo, ...).
-export const coincide = (x, f) =>
-  (!f.q || has(x, f.q)) && Object.keys(f).every(k => k === 'q' || !f[k] || String(x[k]) === f[k]);
+// Un elemento coincide si cumple la búsqueda (f.q) y cada filtro activo.
+// Un filtro puede ser un texto (selección simple) o una lista (selección múltiple).
+export const coincide = (x, f) => (!f.q || has(x, f.q)) && Object.keys(f).every(k => {
+  if (k === 'q') return true;
+  const v = f[k];
+  if (Array.isArray(v)) return !v.length || v.includes(String(x[k]));
+  return !v || String(x[k]) === v;
+});

@@ -1,5 +1,6 @@
 // Ventana de detalle de un personaje: artefactos, equipamientos, monsterlings y rasgos.
 import { $, el, by, rows, tags, sec } from './utils.js';
+import { retrato } from './imagen.js';
 
 function artefactos(b, p, db) {
   const pa = by(db['P+A'], 'nombre', p.nombre);
@@ -49,7 +50,7 @@ function rasgos(b, p, db) {
 
 export function abrirDetalle(p, db) {
   const b = $('#dlgb');
-  b.replaceChildren(el('h2', 0, p.nombre), tags([p.elemento, p.tipo, p.rango, '★' + p.grado]));
+  b.replaceChildren(retrato(p, 'grande'), el('h2', 0, p.nombre), tags([p.tipo, p.rango, '★' + p.grado]));
   [artefactos, equipamientos, monsterlings, rasgos].forEach(s => s(b, p, db));
   $('#dlg').showModal();
 }

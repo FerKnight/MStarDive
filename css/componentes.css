@@ -30,3 +30,29 @@ dialog{background:#10152e;color:var(--tx);border:1px solid var(--line);border-ra
 dialog::backdrop{background:rgba(5,7,16,.72);backdrop-filter:blur(3px)}
 dialog h2{margin:0 0 6px;font-size:24px}
 @keyframes pop{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+
+/* Imágenes */
+.retrato{position:relative;aspect-ratio:1;border-radius:10px;overflow:hidden;background:rgba(255,255,255,.05);margin-bottom:8px}
+.retrato .foto{width:100%;height:100%;object-fit:cover;display:block}
+.retrato .icono-elem{position:absolute;top:6px;left:6px;width:28px;height:28px;object-fit:contain;filter:drop-shadow(0 1px 3px #000c)}
+.retrato.grande{max-width:230px;margin:0 auto 12px}
+.retrato.grande .icono-elem{width:36px;height:36px}
+.sin-img{display:flex;align-items:center;justify-content:center;color:var(--mut);font-weight:700;background:rgba(255,255,255,.05)}
+.retrato .sin-img{width:100%;height:100%;font-size:42px}
+.fila{display:flex;gap:12px;align-items:center;margin-bottom:8px}
+.mini{width:58px;height:58px;flex:none;border-radius:10px;object-fit:cover}
+.sin-img.mini{font-size:22px}
+.piezas{display:flex;gap:6px;margin:6px 0 10px}
+.pieza{width:52px;height:52px;object-fit:contain}
+.sin-img.pieza{border-radius:8px;font-size:16px}
+
+/* Filtro de selección múltiple */
+.ms{position:relative}
+.ms-btn{padding:10px 12px;background:rgba(255,255,255,.06)}
+.ms-btn.activo{border-color:var(--ac)}
+.ms-panel{display:none;position:absolute;z-index:20;top:calc(100% + 6px);left:0;min-width:200px;max-height:300px;overflow:auto;
+  background:#141a38;border:1px solid var(--line);border-radius:10px;padding:6px;box-shadow:0 12px 30px #000a}
+.ms.abierto .ms-panel{display:block}
+.ms-panel label{display:flex;gap:8px;align-items:center;padding:6px 8px;border-radius:6px;cursor:pointer;white-space:nowrap}
+.ms-panel label:hover{background:var(--card-h)}
+.ms-panel input{padding:0;width:16px;height:16px;border:0;background:none;box-shadow:none;accent-color:var(--ac)}

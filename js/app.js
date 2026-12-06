@@ -5,6 +5,7 @@ import { cargarDB } from './datos.js';
 import { VISTAS } from './vistas/index.js';
 import { renderLista, contar } from './vistas/lista.js';
 import { recargaTotal } from './refrescar.js';
+import { multiselect } from './multiselect.js';
 
 // La pestaña activa se recuerda mientras la pestaña del navegador siga abierta:
 // al recargar se mantiene; al cerrar y volver a abrir la web se empieza en Personajes.
@@ -24,13 +25,19 @@ function nav() {
   });
 }
 
+// Filtros con 3 o más opciones: selección múltiple. Con menos: lista simple.
 function filtros() {
   const bar = $('#filtros');
   bar.replaceChildren();
   (vista.filtros || []).forEach(({ k, label }) => {
+    const valores = [...new Set((vista.datos(db) || []).map(x => String(x[k])))].sort();
+    if (valores.length >= 3) {
+      bar.append(multiselect(label, valores, f[k] || [], sel => { f[k] = sel; contenido(); }));
+      return;
+    }
     const s = el('select');
-    s.append(new Option(label + ': todos', ''));
-    [...new Set((vista.datos(db) || []).map(x => String(x[k])))].sort().forEach(v => s.append(new Option(v, v)));
+    s.append(new Option(label, ''));
+    valores.forEach(v => s.append(new Option(v, v)));
     s.value = f[k] || '';
     s.onchange = () => { f[k] = s.value; contenido(); };
     bar.append(s);

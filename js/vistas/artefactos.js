@@ -1,4 +1,5 @@
 import { el, tags, claseGrado } from '../utils.js';
+import { imagen, RUTAS } from '../imagen.js';
 
 export default {
   nombre: 'Artefactos',
@@ -6,7 +7,10 @@ export default {
   datos: db => db.Artefactos,
   tarjeta(x) {
     const c = el('div', 'card ' + claseGrado(x.grado));
-    c.append(el('h3', 0, x.nombre), tags([x.tipo, '★' + x.grado, x.subestadistica]), el('div', 0, x.habilidad));
+    const cab = el('div', 'fila'), info = el('div');
+    info.append(el('h3', 0, x.nombre), tags([x.tipo, x.subestadistica]));
+    cab.append(imagen(RUTAS.artefactos + x.id + '.png', x.nombre, 'mini'), info);
+    c.append(cab, el('div', 0, x.habilidad));
     return c;
   }
 };
