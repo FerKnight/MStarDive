@@ -185,18 +185,6 @@
    "rango": "A distancia"
   },
   {
-   "id": "prueba",
-   "nombre": "prueba",
-   "grado": 5,
-   "elemento": "Fuego",
-   "tipo": "Apoyo",
-   "rango": "A distancia"
-  },
-  {
-   "id": "prueba2",
-   "nombre": "Prueba2"
-  },
-  {
    "id": "reina",
    "nombre": "Reina",
    "grado": 4,
@@ -517,10 +505,6 @@
    "tipo": "Destructor",
    "subestadistica": "PS 2,319",
    "habilidad": "Recibir un impacto aumenta el daño de neutralización un 5 % (Recarga: 15 s, duración: 10 s)."
-  },
-  {
-   "id": "prueba2",
-   "nombre": "Prueba2"
   },
   {
    "id": "recompensa_la_bondad_elimina_la_maldad",
@@ -3997,5 +3981,5 @@
    ]
   }
  ],
- "_actualizado": "2026-12-06T20:10:24.700Z"
+ "_actualizado": "2026-12-06T20:11:42.852Z"
 }
