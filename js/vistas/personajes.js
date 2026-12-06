@@ -1,4 +1,4 @@
-import { el, tags, claseElem } from '../utils.js';
+import { el, tags, claseGrado } from '../utils.js';
 import { abrirDetalle } from '../detalle.js';
 
 export default {
@@ -7,7 +7,7 @@ export default {
   filtros: [{ k: 'elemento', label: 'Elemento' }, { k: 'tipo', label: 'Tipo' }, { k: 'grado', label: 'Grado' }],
   datos: db => db.Personajes,
   tarjeta(x, db) {
-    const c = el('div', 'card click ' + claseElem(x.elemento));
+    const c = el('div', 'card click ' + claseGrado(x.grado));
     c.append(el('h3', 0, x.nombre), tags([x.elemento, x.tipo, '★' + x.grado]), el('div', 'mut', x.rango));
     c.onclick = () => abrirDetalle(x, db);
     return c;

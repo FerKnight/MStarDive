@@ -17,6 +17,9 @@ export const rows = (arr, k, v) => (arr || []).filter(r => norm(r[k]) === norm(v
 const ELEMENTOS = ['fuego', 'hielo', 'rayo', 'tierra', 'viento'];
 export const claseElem = s => (ELEMENTOS.includes(norm(s)) ? 'e-' + norm(s) : '');
 
+// Clase de borde según el grado: 4 = lila, 5 = dorado.
+export const claseGrado = g => (Number(g) === 5 ? 'g5' : Number(g) === 4 ? 'g4' : '');
+
 export const tags = lista => {
   const d = el('div');
   lista.filter(Boolean).forEach(t => d.append(el('span', 'tag ' + claseElem(t), t)));
