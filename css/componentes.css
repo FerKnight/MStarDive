@@ -1,0 +1,12 @@
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:8px}
+.grid .card{margin:0}
+.click{cursor:pointer}.click:hover{border-color:var(--ac)}
+.card h3{margin:0 0 4px;font-size:16px}
+.card div{white-space:pre-line}
+.mut{color:var(--mut);font-size:13px}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:6px;padding:0 6px;margin:2px 4px 2px 0;font-size:12px}
+h4{margin:14px 0 6px;color:var(--ac)}
+dialog{background:var(--bg);color:var(--tx);border:1px solid var(--line);border-radius:12px;max-width:640px;width:92%}
+dialog::backdrop{background:#000a}
