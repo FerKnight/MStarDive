@@ -1,0 +1,3985 @@
+{
+ "Personajes": [
+  {
+   "id": "angel",
+   "nombre": "Angel",
+   "grado": 4,
+   "elemento": "Fuego",
+   "tipo": "Asesino",
+   "rango": "A distancia"
+  },
+  {
+   "id": "benjamin",
+   "nombre": "Benjamin",
+   "grado": 4,
+   "elemento": "Rayo",
+   "tipo": "Asesino",
+   "rango": "Cuerpo a cuerpo"
+  },
+  {
+   "id": "bonnie",
+   "nombre": "Bonnie",
+   "grado": 4,
+   "elemento": "Viento",
+   "tipo": "Apoyo",
+   "rango": "A distancia"
+  },
+  {
+   "id": "brisshell",
+   "nombre": "Brisshell",
+   "grado": 5,
+   "elemento": "Tierra",
+   "tipo": "Asesino",
+   "rango": "Cuerpo a cuerpo"
+  },
+  {
+   "id": "chloe",
+   "nombre": "Chloe",
+   "grado": 5,
+   "elemento": "Viento",
+   "tipo": "Luchador",
+   "rango": "Cuerpo a cuerpo"
+  },
+  {
+   "id": "cloud",
+   "nombre": "Cloud",
+   "grado": 4,
+   "elemento": "Hielo",
+   "tipo": "Destructor",
+   "rango": "A distancia"
+  },
+  {
+   "id": "daisy",
+   "nombre": "Daisy",
+   "grado": 4,
+   "elemento": "Tierra",
+   "tipo": "Apoyo",
+   "rango": "A distancia"
+  },
+  {
+   "id": "ellie",
+   "nombre": "Ellie",
+   "grado": 4,
+   "elemento": "Tierra",
+   "tipo": "Destructor",
+   "rango": "A distancia"
+  },
+  {
+   "id": "esther",
+   "nombre": "Esther",
+   "grado": 5,
+   "elemento": "Viento",
+   "tipo": "Asesino",
+   "rango": "Cuerpo a cuerpo"
+  },
+  {
+   "id": "flare",
+   "nombre": "Flare",
+   "grado": 5,
+   "elemento": "Fuego",
+   "tipo": "Destructor",
+   "rango": "A distancia"
+  },
+  {
+   "id": "francis",
+   "nombre": "Francis",
+   "grado": 4,
+   "elemento": "Tierra",
+   "tipo": "Apoyo",
+   "rango": "A distancia"
+  },
+  {
+   "id": "francis_verano",
+   "nombre": "Francis Verano",
+   "grado": 5,
+   "elemento": "Tierra",
+   "tipo": "Apoyo",
+   "rango": "A distancia"
+  },
+  {
+   "id": "gabi",
+   "nombre": "Gabi",
+   "grado": 5,
+   "elemento": "Tierra",
+   "tipo": "Luchador",
+   "rango": "Cuerpo a cuerpo"
+  },
+  {
+   "id": "isabella",
+   "nombre": "Isabella",
+   "grado": 5,
+   "elemento": "Hielo",
+   "tipo": "Destructor",
+   "rango": "A distancia"
+  },
+  {
+   "id": "jiwon",
+   "nombre": "Jiwon",
+   "grado": 5,
+   "elemento": "Viento",
+   "tipo": "Apoyo",
+   "rango": "A distancia"
+  },
+  {
+   "id": "leeho",
+   "nombre": "Leeho",
+   "grado": 4,
+   "elemento": "Fuego",
+   "tipo": "Asesino",
+   "rango": "Cuerpo a cuerpo"
+  },
+  {
+   "id": "m_a_d_",
+   "nombre": "M.A.D.",
+   "grado": 5,
+   "elemento": "Fuego",
+   "tipo": "Asesino",
+   "rango": "A distancia"
+  },
+  {
+   "id": "mabel",
+   "nombre": "Mabel",
+   "grado": 5,
+   "elemento": "Rayo",
+   "tipo": "Destructor",
+   "rango": "A distancia"
+  },
+  {
+   "id": "mina",
+   "nombre": "Mina",
+   "grado": 5,
+   "elemento": "Fuego",
+   "tipo": "Luchador",
+   "rango": "A distancia"
+  },
+  {
+   "id": "nagi",
+   "nombre": "Nagi",
+   "grado": 5,
+   "elemento": "Viento",
+   "tipo": "Destructor",
+   "rango": "A distancia"
+  },
+  {
+   "id": "narae",
+   "nombre": "Narae",
+   "grado": 5,
+   "elemento": "Hielo",
+   "tipo": "Apoyo",
+   "rango": "A distancia"
+  },
+  {
+   "id": "ophelia",
+   "nombre": "Ophelia",
+   "grado": 5,
+   "elemento": "Hielo",
+   "tipo": "Luchador",
+   "rango": "Cuerpo a cuerpo"
+  },
+  {
+   "id": "penny",
+   "nombre": "Penny",
+   "grado": 5,
+   "elemento": "Rayo",
+   "tipo": "Luchador",
+   "rango": "A distancia"
+  },
+  {
+   "id": "reina",
+   "nombre": "Reina",
+   "grado": 4,
+   "elemento": "Rayo",
+   "tipo": "Destructor",
+   "rango": "Cuerpo a cuerpo"
+  },
+  {
+   "id": "rue",
+   "nombre": "Rue",
+   "grado": 5,
+   "elemento": "Rayo",
+   "tipo": "Apoyo",
+   "rango": "Cuerpo a cuerpo"
+  },
+  {
+   "id": "sangun",
+   "nombre": "Sangun",
+   "grado": 5,
+   "elemento": "Viento",
+   "tipo": "Luchador",
+   "rango": "Cuerpo a cuerpo"
+  },
+  {
+   "id": "sera",
+   "nombre": "Sera",
+   "grado": 4,
+   "elemento": "Hielo",
+   "tipo": "Luchador",
+   "rango": "Cuerpo a cuerpo"
+  },
+  {
+   "id": "verna",
+   "nombre": "Verna",
+   "grado": 4,
+   "elemento": "Fuego",
+   "tipo": "Luchador",
+   "rango": "Cuerpo a cuerpo"
+  },
+  {
+   "id": "verna_verano",
+   "nombre": "Verna Verano",
+   "grado": 5,
+   "elemento": "Fuego",
+   "tipo": "Luchador",
+   "rango": "Cuerpo a cuerpo"
+  },
+  {
+   "id": "vivian",
+   "nombre": "Vivian",
+   "grado": 5,
+   "elemento": "Fuego",
+   "tipo": "Apoyo",
+   "rango": "Cuerpo a cuerpo"
+  },
+  {
+   "id": "yeonhwa",
+   "nombre": "Yeonhwa",
+   "grado": 4,
+   "elemento": "Rayo",
+   "tipo": "Asesino",
+   "rango": "Cuerpo a cuerpo"
+  }
+ ],
+ "Artefactos": [
+  {
+   "id": "adiccion_a_las_explosiones_irreprimible",
+   "nombre": "Adicción a las explosiones irreprimible",
+   "grado": 5,
+   "tipo": "Asesino",
+   "subestadistica": "ATQ 27%",
+   "habilidad": "Atacar a un enemigo con Afliccion de fue concede Oda a las explosiones.\nOda a las explosiones\nAumenta el daño de fuego un 3,6 % y el daño de la habilidad especial un 12%. (Acumulucaiones maximas10m, Duracion: 15 s, las nuevas acumulaciones reinicial la duracion)\nUsar una habilidad especial aumenta el daño de habilidad de apoyo un 80% (Duracion: 15 s.)"
+  },
+  {
+   "id": "amigo_de_la_naturaleza",
+   "nombre": "Amigo de la naturaleza",
+   "grado": 5,
+   "tipo": "Luchador",
+   "subestadistica": "Índice de crítico 21%",
+   "habilidad": "Se obtiene Tigremoto al contratacar.\nTigremoto\nEl daño de viento aumenta un 2.5 % al golpear con un ataque de viento básico 3 vez/veces (acumulaciones máximas: 25, duración: 20 s)."
+  },
+  {
+   "id": "anhelo_monstruoso",
+   "nombre": "Anhelo monstruoso",
+   "grado": 5,
+   "tipo": "Asesino",
+   "subestadistica": "Índice de crítico 21%",
+   "habilidad": "Aumenta el ATQ un 12% cuando el potenciador de daño de contencion esta activo. (duracion: 20 s).\nAumenta la habilidad de apoyo y el daño de habilidad de cambio un 20%\nAumenta el daño de tierra un 20% al usar una habilidad de apoyo o una habilidad de cambio. (acumulaciones maximas:2, duracion: 20 s, las nuevas acumulaciones restablecen la duracion)"
+  },
+  {
+   "id": "aquel_ante_quien_se_arrodillan_los_dokkaebi",
+   "nombre": "Aquel ante quien se arrodillan los dokkaebi",
+   "grado": 5,
+   "tipo": "Luchador",
+   "subestadistica": "Índice de crítico 21%",
+   "habilidad": "El daño de ataque básico aumenta un 10 %.\nEl daño de tierra aumenta un 30 % al usar un ataque de tierra básico (duración: 4 s)."
+  },
+  {
+   "id": "aventurero_sonador",
+   "nombre": "Aventurero soñador",
+   "grado": 4,
+   "tipo": "Destructor",
+   "subestadistica": "Daño crítico 33.75%",
+   "habilidad": "Durante 10 s tras usar una habilidad especial, el daño de hielo del siguiente (y solo del siguiente) ataque de hielo básico aumenta un 18 % (recarga: 30 s)."
+  },
+  {
+   "id": "caballeria_implacable",
+   "nombre": "Caballería implacable",
+   "grado": 4,
+   "tipo": "Destructor",
+   "subestadistica": "PS 2,319",
+   "habilidad": "Espíritu de caballería se concede en las siguientes situaciones (acumulaciones máximas: 3):\n- Al usar una habilidad de relevo\n- Al usar una habilidad de cambio\n- Al usar una habilidad especial\n- Concede 3 acumulaciones al usar una habilidad suprema\nEspíritu de caballería\nTras un ataque básico, se consumen todas las acumulaciones, el daño de rayo aumenta un 3 % y el daño de ataque básico aumenta un 3 % por acumulación (acumulaciones máximas: 3, duración: 4 s, cada acumulación tiene su propio tiempo de recuperación).\nTodas las acumulaciones se eliminan al final del combate."
+  },
+  {
+   "id": "caida_en_desgracia",
+   "nombre": "Caída en desgracia",
+   "grado": 4,
+   "tipo": "Asesino",
+   "subestadistica": "ATQ 20.25%",
+   "habilidad": "El ATQ aumenta un 7 % si el personaje equipado es de tipo a distancia.\nUsar una habilidad especial aumenta el daño de Habilidad de apoyo un 7 % y el daño de Ataques básicos un 7 % (duración: 10 s)."
+  },
+  {
+   "id": "choque_del_tren_desbocado",
+   "nombre": "Choque del tren desbocado",
+   "grado": 5,
+   "tipo": "Luchador",
+   "subestadistica": "Daño crítico 45%",
+   "habilidad": "Al usar una Habilidad especial o Habilidad suprema, el daño de Habilidad especial de Viento aumenta un 74,8% y el daño de ataque basico de Viento aumenta un 49,8% (recarga: 10 s, duracion: 10s)."
+  },
+  {
+   "id": "determinacion_del_cazador_de_tigres",
+   "nombre": "Determinación del cazador de tigres",
+   "grado": 4,
+   "tipo": "Asesino",
+   "subestadistica": "ATQ 20.25%",
+   "habilidad": "Impactar con un ataque de fuego aumenta el daño de ataque básico y el de habilidad de cambio un 2 %, mientras que el daño de habilidad especial disminuye un 10 % (acumulaciones máximas: 5, recarga: 0,02 s, duración: 3 s)."
+  },
+  {
+   "id": "escama_blanca_del_dragon_serpenteante",
+   "nombre": "Escama blanca del Dragón Serpenteante",
+   "grado": 5,
+   "tipo": "Destructor",
+   "subestadistica": "ATQ 27%",
+   "habilidad": "Otorga Escama blanca al usar una habilidad de cambio (Duración: 15 s, Recuperación: 100 s)\nEscama blanca\naumenta el daño de viento un 15 %.\nAumenta el daño de ataque básico un 30 % si se aplica Inmunidad al daño mientras Escama blanca está activa. (Duración: 10 s)"
+  },
+  {
+   "id": "escoba_de_los_vientos",
+   "nombre": "Escoba de los vientos",
+   "grado": 5,
+   "tipo": "Asesino",
+   "subestadistica": "Daño crítico 45%",
+   "habilidad": "Aumenta el ATQ un 10 %.\nUsar una habilidad especial aumenta el daño de viento un 35 % (duración: 10 s)."
+  },
+  {
+   "id": "espada_de_fuego_honesta",
+   "nombre": "Espada de fuego honesta",
+   "grado": 4,
+   "tipo": "Luchador",
+   "subestadistica": "ATQ 20.25%",
+   "habilidad": "Obtener un efecto de conversión de elemento de ataque aumenta el daño de fuego un 4 % (recarga: 10 s, duración: 3 s).\nGolpear a un enemigo con un ataque de fuego restablece la duración del efecto y aumenta el daño de fuego un 1 % (acumulaciones máximas: 5, recarga: 0,2 s, duración: 3 s)."
+  },
+  {
+   "id": "final_sin_fin",
+   "nombre": "Final sin fin",
+   "grado": 5,
+   "tipo": "Apoyo",
+   "subestadistica": "PS 3,091",
+   "habilidad": "Otorga Miedo escenico a todos los compañeros cuando el personaje equipado impacta con ataque de fuego usando su habilidad de apoyo.\nMiedo escenico.\nAumenta el ATQ en una cantidad equivalente al 39% del potenciador de daño de apoyo del personaje equipado, hasta un maximo del 25%. Si el compañero con el efecto es un personaje de tipo Fuego, el daño critico aumentara un 45% adicional (duracion 12 s)."
+  },
+  {
+   "id": "fragancia_forestal",
+   "nombre": "Fragancia forestal",
+   "grado": 4,
+   "tipo": "Apoyo",
+   "subestadistica": "PS 2,319",
+   "habilidad": "Activar una habilidad de apoyo aumenta el daño de tierra de todos los compañeros un 10 % (duración: 7 s)."
+  },
+  {
+   "id": "fuego_de_dragon_exquisito",
+   "nombre": "Fuego de dragón exquisito",
+   "grado": 5,
+   "tipo": "Destructor",
+   "subestadistica": "Potenciador de daño de fuego 27%",
+   "habilidad": "Usar un ataque de cambio otorga Piedra de llama.\nPiedra de llama\nEl daño de neutralización aumenta un 5 % (recarga: 5 s, duración: 5 s).\nMientras Piedra de llama está activa, obtener un potenciador de daño de fuego la mejora a Piedra de llama inscrita.\nPiedra de llama inscrita\nEl daño de neutralización aumenta un 15 % y el ATQ aumenta un 30 % (duración: 10 s)."
+  },
+  {
+   "id": "halo_celestial_de_proteccion",
+   "nombre": "Halo celestial de protección",
+   "grado": 4,
+   "tipo": "Apoyo",
+   "subestadistica": "DEF 15.75%",
+   "habilidad": "Aumenta el ratio de PS base de los escudos que otorga el lanzador un 11 %.\nAdemás, otorgar un escudo también restaura los PS de todos los compañeros el equivalente al 15 % de los PS máx. del lanzador (recarga: 30 s)."
+  },
+  {
+   "id": "halo_celestial_de_sabiduria",
+   "nombre": "Halo celestial de sabiduría",
+   "grado": 4,
+   "tipo": "Apoyo",
+   "subestadistica": "Carga del medidor de suprema 11.25%",
+   "habilidad": "Carga la habilidad suprema un 2 % en los siguientes casos (10 s de recarga en cada caso):\n- Asestar un golpe crítico\n- Usar una habilidad especial\n- Usar un ataque de cambio"
+  },
+  {
+   "id": "halo_celestial_de_vida",
+   "nombre": "Halo celestial de vida",
+   "grado": 5,
+   "tipo": "Apoyo",
+   "subestadistica": "DEF 21%",
+   "habilidad": "Aumenta un 11 % el daño de Habilidad suprema.\nGolpear a un enemigo aumenta el ATQ de todos los compañeros un 6 %. (Recarga: 0,2 s, duración: 15 s)."
+  },
+  {
+   "id": "inversion_inteligente",
+   "nombre": "Inversión inteligente",
+   "grado": 5,
+   "tipo": "Luchador",
+   "subestadistica": "Carga del medidor de suprema 15%",
+   "habilidad": "Aumenta el índice de crítico del personaje equipado un 6 %.\nUsar una habilidad especial aumenta el daño de ataque básico del lanzador un 15 % (duración: 5 s).\nEl daño de rayo aumenta un 40 % al obtener un efecto potenciador de daño de habilidad usando un ataque básico (duración: 3 s)."
+  },
+  {
+   "id": "kumiho_ardiente",
+   "nombre": "Kumiho ardiente",
+   "grado": 5,
+   "tipo": "Luchador",
+   "subestadistica": "Daño crítico 45%",
+   "habilidad": "La carga del medidor de suprema aumenta un 12 %.\nLlama de kumiho se obtiene en las siguientes situaciones:\n- Al usar una habilidad suprema\n- Al invocar a un esbirro\n- Al ejecutar un ataque básico de fuego 4 veces (recarga: 11 s)\nLlama de kumiho\nEl daño de Ataques básicos aumenta un 6 % (acumulaciones máximas: 3, duración: 12 s, cada acumulación tiene su propia duración).\nAl alcanzar 3 acumulaciones, el daño de fuego aumenta un 38 % (duración: 25 s)."
+  },
+  {
+   "id": "la_hoja_de_el_glitch",
+   "nombre": "La hoja de El Glitch",
+   "grado": 5,
+   "tipo": "Apoyo",
+   "subestadistica": "Indice de critico 21%",
+   "habilidad": "Usar una habilidad de relevo de rayo concede a todos los compañeros de equipo de rayo, con exepcion del personaje equipado un 20% de potenciador de ATQ ademas de un 0,1% adicional de potenciador de Daño de rayo y un 0,1% de potenciador de Indice de penetracion por cada 1% de indice de critico del personaje equipado. (Duracion: 15s)\nAsestar un ataque basico de rayo concede Datos con glitch\nDatos con Glitch\nEl daño de rayo aumenta un 20%, el daño critico aumenta un 30% y el indice de penetracion aumenta un 8%. (duracion: 4s)"
+  },
+  {
+   "id": "la_llama_que_suena_con_la_justicia",
+   "nombre": "La llama que sueña con la justicia",
+   "grado": 5,
+   "tipo": "Luchador",
+   "subestadistica": "Daño crítico 45%",
+   "habilidad": "Cada vez que obtienes un efecto de conversión de elemento de ataque ganas una Flor de llama floreciente.\nFlor de llama floreciente\nAumenta el ATQ un 25 % durante 3 s. Cada vez que consigues un potenciador de daño de fuego, la duración se restablece y concede Floración. (Recarga: 0,9 s)\nFloración\nAumenta el daño de Ataques básicos un 30 % y el daño de Habilidad especial un 10 %. (Duración: 3 s)."
+  },
+  {
+   "id": "la_llave_de_futuras_cerraduras",
+   "nombre": "La llave de futuras cerraduras",
+   "grado": 4,
+   "tipo": "Luchador",
+   "subestadistica": "Daño crítico 33.75%",
+   "habilidad": "Usar una habilidad suprema otorga Poder desatado.\nPoder desatado\nEl daño de hielo aumenta un 18 % (recarga: 30 s, duración: 10 s).\nCuando el daño crítico supera el 50 %, el daño de ataque básico y el de habilidad de cambio aumentan un 1 % por cada 1 % por encima del umbral (hasta el 30 %, recarga: 30 s, duración: 10 s)."
+  },
+  {
+   "id": "loto_sombrio",
+   "nombre": "Loto sombrío",
+   "grado": 4,
+   "tipo": "Asesino",
+   "subestadistica": "ATQ 20.25%",
+   "habilidad": "Otorga Asalto cuando el personaje equipado impacta con una habilidad de apoyo, lo que aumenta el daño de rayo un 5 % y el índice de crítico un 3 %. Cambiar al personaje equipado elimina Asalto después de 1 s."
+  },
+  {
+   "id": "lucha_frenetica",
+   "nombre": "Lucha Frenética",
+   "grado": 5,
+   "tipo": "Luchador",
+   "subestadistica": "ATQ 27%",
+   "habilidad": "Aumenta el daño de Habilidad especial un 10 %.\nGolpear a un enemigo aumenta el daño crítico un 4 %. (Acumulaciones máximas: 2, recarga: 0,2 s, duración: 10 s)."
+  },
+  {
+   "id": "lucha_sangrienta",
+   "nombre": "Lucha sangrienta",
+   "grado": 4,
+   "tipo": "Luchador",
+   "subestadistica": "DEF 15.75%",
+   "habilidad": "Golpear a un enemigo aumenta el índice de crítico un 1 %. (Acumulaciones máximas: 10, recarga: 0,1 s, duración: 50 s).\nAsestar un golpe crítico elimina todas las acumulaciones de efectos."
+  },
+  {
+   "id": "melodia_interpretada_con_fibras_del_corazon",
+   "nombre": "Melodía interpretada con fibras del corazón",
+   "grado": 5,
+   "tipo": "Apoyo",
+   "subestadistica": "Carga del medidor de suprema 15%",
+   "habilidad": "Usar una habilidad de cambio otorga Vitalidad al jugador y a los compañeros.\nVitalidad\nAumenta el daño de ataque básico, de habilidad especial y de habilidad suprema un 2.5 % por segundo cuando la resistencia está al 90 % o más (acumulaciones máximas: 20, recarga: 60 s, duración: 30 s)."
+  },
+  {
+   "id": "miembro_descoordinado_de_una_banda_militar",
+   "nombre": "Miembro descoordinado de una banda militar",
+   "grado": 4,
+   "tipo": "Apoyo",
+   "subestadistica": "DEF 15.75%",
+   "habilidad": "Cuando el personaje equipado impacta con una habilidad de relevo, se le concede Escala musical a él y a todos los compañeros (recarga: 0,5 s).\nEscala musical\nEl daño de viento aumenta un 1.5 % (acumulaciones máximas: 7, duración: 2 s)."
+  },
+  {
+   "id": "oscuridad_opresiva",
+   "nombre": "Oscuridad opresiva",
+   "grado": 5,
+   "tipo": "Asesino",
+   "subestadistica": "ATQ 27%",
+   "habilidad": "Usar una habilidad de apoyo o de cambio aumenta el daño crítico un 8 % (acumulaciones máximas: 2, duración: 15 s, las nuevas acumulaciones reinician la duración)."
+  },
+  {
+   "id": "oscuridad_siniestra",
+   "nombre": "Oscuridad siniestra",
+   "grado": 4,
+   "tipo": "Asesino",
+   "subestadistica": "DEF 15.75%",
+   "habilidad": "Usa una Habilidad especial aumenta el daño de ataque basico un 10% (recarga:0,2 s, duracion: 10 s).\nGolpear a un enemigo con un ataque basico aumenta el daño de habilidad suprema un 5% (acumulaciones maximas 2, recarga: 0,2 s, duracion: 10 s, las acumulaciones nuevas reinician la duracion)."
+  },
+  {
+   "id": "plenitud_de_amor",
+   "nombre": "Plenitud de amor",
+   "grado": 4,
+   "tipo": "Apoyo",
+   "subestadistica": "PS 2,319",
+   "habilidad": "El daño de tierra del personaje equipado aumenta un 5 %.\nOtorgar un efecto de mejora a otro compañero también concede Elixir especial al jugador y al compañero.\nElixir especial\nEl daño crítico de los personajes afectados aumenta en una cantidad equivalente al 50 % del potenciador de daño de tierra del personaje equipado hasta un 30 % (duración: 10 s)."
+  },
+  {
+   "id": "presagio_de_despertar",
+   "nombre": "Presagio de despertar",
+   "grado": 4,
+   "tipo": "Destructor",
+   "subestadistica": "PS 2,319",
+   "habilidad": "Recibir un impacto aumenta el daño de neutralización un 5 % (Recarga: 15 s, duración: 10 s)."
+  },
+  {
+   "id": "recompensa_la_bondad_elimina_la_maldad",
+   "nombre": "Recompensa la bondad, elimina la maldad",
+   "grado": 5,
+   "tipo": "Destructor",
+   "subestadistica": "Índice de crítico 21%",
+   "habilidad": "Aumenta el ATQ un 10 %.\nEl daño de rayo se incrementa un 5 % al obtener un potenciador de daño de neutralización. (Acumulaciones máximas: 3, Duración: 3 s, las nuevas acumulaciones restablecen la duración)\nCon las acumulaciones máximas, el daño de rayo aumenta un 35 % y el daño crítico se incrementa un 22 % adicional."
+  },
+  {
+   "id": "rocio_bordador_de_llanuras",
+   "nombre": "Rocío bordador de llanuras",
+   "grado": 5,
+   "tipo": "Apoyo",
+   "subestadistica": "DEF 21%",
+   "habilidad": "Cuando el personaje equipado concede un escudo a un compañero, su daño de ataque básico aumenta un 12 %. (Duración: 14 s).\nSi el compañero en cuestión es un personaje de hielo, el daño infligido con ataques básicos aumenta un 20 % adicional y el daño crítico se incrementa un 25 %. (Duración: 14 s)."
+  },
+  {
+   "id": "subidon_de_azucar",
+   "nombre": "Subidón de azúcar",
+   "grado": 4,
+   "tipo": "Destructor",
+   "subestadistica": "ATQ 20.25%",
+   "habilidad": "Cuando no se controla al personaje equipado, su ATQ aumenta un 4 % cada segundo (duración: 1,1 s).\nCuando el personaje equipado obtiene un potenciador de daño de neutralización, su ATQ aumenta un 2 % (acumulaciones máximas: 3, duración: 5 s, las nuevas acumulaciones reinician la duración)."
+  },
+  {
+   "id": "superconductor_estabilizado",
+   "nombre": "Superconductor estabilizado",
+   "grado": 5,
+   "tipo": "Destructor",
+   "subestadistica": "Potenciador de daño de hielo 27%",
+   "habilidad": "Obtiene Sistema superconductor al activar Congelacion con una habilidad de cambio.\nSistema superconductor\nMientras Sistema superconductor esta activo, el daño critico aumenta un 54% y el daño de ataque basico aumenta un 133,2% del potenciador de daño de neutralizacion (hasta un 60%)(duracion: 12 s).\nAdemas, al usar una habilidad especial mientras Sistema superconductor esta activo, el ATQ aumenta un 81,2% del potenciador de daño de neutralizacion hasta un 35%. Este efecto solo se aplica a las habilidad especiales y despues se elimina."
+  },
+  {
+   "id": "temblores_tronidos",
+   "nombre": "Temblores tronidos",
+   "grado": 5,
+   "tipo": "Destructor",
+   "subestadistica": "ATQ 27%",
+   "habilidad": "Usar una habilidad de cambio aumenta el daño de neutralización un 7 % (recarga: 2 s, duración: 10 s).\nInfligir un ataque contra un enemigo aumenta el ATQ un 3 % (acumulaciones máximas: 3, recarga: 0,2 s, duración: 3 s, las nuevas acumulaciones reinician la duración)."
+  },
+  {
+   "id": "un_verano_empapado_de_amor",
+   "nombre": "Un verano empapado de amor",
+   "grado": 5,
+   "tipo": "Apoyo",
+   "subestadistica": "Potenciador de daño de tierra 27%",
+   "habilidad": "Al usar una habilidad de apoyo, el índice de crítico de todos los compañeros aumenta un 6 %. Si el compañero que recibe el efecto es un personaje de Tierra, su daño de ataque básico aumentará un 20 % adicional. (Duración: 6 s)"
+  },
+  {
+   "id": "veredicto_gelido",
+   "nombre": "Veredicto gélido",
+   "grado": 5,
+   "tipo": "Luchador",
+   "subestadistica": "Daño crítico 45%",
+   "habilidad": "Golpear a un enemigo con una habilidad especial aumenta el daño de hielo un 20 % (duración: 4 s, recarga: 20 s). Golpear a un enemigo con un ataque básico mientras dure el efecto aumenta el daño de habilidad especial un 40 % (duración: 1.8 s)."
+  },
+  {
+   "id": "vuelo_del_halcon",
+   "nombre": "Vuelo del halcón",
+   "grado": 4,
+   "tipo": "Asesino",
+   "subestadistica": "ATQ 20.25%",
+   "habilidad": "Usar una habilidad especial otorga Pesadilla.\nPesadilla\nTras obtener Pesadilla, el daño de rayo aumenta un 3 %. Al usar una habilidad de apoyo o de relevo, el daño de rayo aumenta un 3 % adicional (acumulaciones máximas: 3, duración: 20 s).\nSi se alcanza el máximo de 3 acumulaciones de Pesadilla durante la vigencia del efecto, concede Ritmo.\nRitmo\nEl daño de habilidad especial aumenta un 10 %. Usar una habilidad especial eliminará Ritmo. (Duración: 15 s)."
+  }
+ ],
+ "Equipamientos": [
+  {
+   "id": "abismo",
+   "nombre": "Abismo",
+   "c": "S",
+   "p": "S",
+   "g": "S",
+   "b": "S",
+   "efecto 2p": "Daño de viento +10 % durante 5 s al usar una habilidad especial",
+   "efecto 4p": "Daño de viento +10 % durante 5 s al asestar un golpe crítico"
+  },
+  {
+   "id": "arbol_milenario",
+   "nombre": "Arbol milenario",
+   "c": "S",
+   "p": "S",
+   "efecto 2p": "Daño de fuego de todos los compañeros +7,5% durante 5s al usar una habilidad de apoyo"
+  },
+  {
+   "id": "banquete_grandioso_de_gloton",
+   "nombre": "Banquete grandioso de gloton",
+   "c": "S",
+   "p": "S",
+   "efecto 2p": "Res al fuego del objetivo -6% durante 5s al impactar con una habilidad de relevo"
+  },
+  {
+   "id": "corazon_de_escarcha_eterna",
+   "nombre": "Corazón de escarcha eterna",
+   "c": "S",
+   "g": "S",
+   "efecto 2p": "Daño de aturdimiento de ataque de rayo +7,5%"
+  },
+  {
+   "id": "destructor_implacable",
+   "nombre": "Destructor implacable",
+   "c": "S",
+   "p": "S",
+   "g": "S",
+   "b": "S",
+   "efecto 2p": "Daño de hielo +5% durante 5s al infligir congelacion",
+   "efecto 4p": "Daño de neutralizacion +10% durante 5s al usar una habilidad de relevo"
+  },
+  {
+   "id": "devorador_del_abismo",
+   "nombre": "Devorador del abismo",
+   "g": "S",
+   "b": "S",
+   "efecto 2p": "Daño de neutralización de ataque de hielo +7,5%"
+  },
+  {
+   "id": "ejecutor_sangreferrea",
+   "nombre": "Ejecutor Sangreférrea",
+   "p": "S",
+   "g": "S",
+   "efecto 2p": "Daño de rayo de todos los compañeros +5% durante 10 s al usar una habilidad de relevo.\nIndice de critico +5% durante 10 s al usar una habilidad de apoyo."
+  },
+  {
+   "id": "el_sin_nombre",
+   "nombre": "El sin nombre",
+   "c": "S",
+   "p": "S",
+   "g": "S",
+   "b": "S",
+   "efecto 2p": "Daño de viento de ataque basico +5%",
+   "efecto 4p": "RES al viento del objetivo -10% durante 5s al usar una habilidad suprema"
+  },
+  {
+   "id": "espiritu_de_lucha_zorro_youkai",
+   "nombre": "Espiritu de lucha zorro youkai",
+   "g": "S",
+   "b": "S",
+   "efecto 2p": "Res al rayo -6% durante 5s al usar una habilidad de relevo"
+  },
+  {
+   "id": "flores_en_todo_su_esplendor",
+   "nombre": "Flores en todo su esplendor",
+   "c": "S",
+   "b": "S",
+   "efecto 2p": "Daño de hielo +7,5% durante 5s al usar una habilidad especial"
+  },
+  {
+   "id": "juez",
+   "nombre": "Juez",
+   "c": "S",
+   "p": "S",
+   "g": "S",
+   "b": "S",
+   "efecto 2p": "Daño de hielo +10% durante 5s al usar una habilidad de cambio",
+   "efecto 4p": "Daño de hielo +10% al atacar a un enemigo con aflicción de hielo"
+  },
+  {
+   "id": "nivel_de_gloton",
+   "nombre": "Nivel de gloton",
+   "c": "S",
+   "p": "S",
+   "g": "S",
+   "b": "S",
+   "efecto 2p": "Res de viento del objetivo -6% durante 5s al ejecutar con éxito una habilidad especial",
+   "efecto 4p": "Índice de crítico de todos los compañeros +6% durante 5s al usar una habilidad de relevo"
+  },
+  {
+   "id": "noche_de_luna_llena",
+   "nombre": "Noche de luna llena",
+   "c": "S",
+   "p": "S",
+   "g": "S",
+   "b": "S",
+   "efecto 2p": "Daño de fuego +7,5% durante 5s al usar una habilidad especial",
+   "efecto 4p": "Daño de fuego +7,5% al atacar a un enemigo con aflicción de fuego"
+  },
+  {
+   "id": "piedra_ancestral",
+   "nombre": "Piedra ancestral",
+   "c": "S",
+   "b": "S",
+   "efecto 2p": "Daño de neutralización de ataque de viento +7,5%"
+  },
+  {
+   "id": "poder_imponente_del_monte_tai",
+   "nombre": "Poder imponente del monte tai",
+   "c": "S",
+   "p": "S",
+   "g": "S",
+   "b": "S",
+   "efecto 2p": "Índice de crítico +5% durante 5s al usar una habilidad de cambio",
+   "efecto 4p": "Daño de rayo +7,5% durante 5s al usar una habilidad especial"
+  },
+  {
+   "id": "rey_espiritual",
+   "nombre": "Rey espiritual",
+   "c": "S",
+   "p": "S",
+   "g": "S",
+   "b": "S",
+   "efecto 2p": "Daño de rayo +8 % durante 3 s al usar un ataque básico",
+   "efecto 4p": "Daño de rayo +10 % al atacar a un enemigo con aflicción de rayo"
+  },
+  {
+   "id": "ritos_del_general_victorioso",
+   "nombre": "Ritos del general victorioso",
+   "g": "S",
+   "b": "S",
+   "efecto 2p": "Daño de neutralización de ataque de tierra +7,5%"
+  },
+  {
+   "id": "rugido_de_hanul",
+   "nombre": "Rugido de hanul",
+   "c": "S",
+   "p": "S",
+   "g": "S",
+   "b": "S",
+   "efecto 2p": "Daño de fuego +10 % durante 5 s al usar una habilidad suprema",
+   "efecto 4p": "Daño crítico +10 % al atacar a un enemigo con aflicción de fuego"
+  },
+  {
+   "id": "senor_de_la_chatarra",
+   "nombre": "Señor de la chatarra",
+   "c": "S",
+   "b": "S",
+   "efecto 2p": "ATQ de todos los compañeros +5% durante 10 segundos al usar una habilidad suprema"
+  },
+  {
+   "id": "senor_de_la_cienaga",
+   "nombre": "Señor de la ciénaga",
+   "c": "S",
+   "p": "S",
+   "g": "S",
+   "b": "S",
+   "efecto 2p": "Daño de hielo de todos los compañeros +5% durante 5s al conceder un escudo",
+   "efecto 4p": "Daño de debilidad elemental recibido por el objetivo +10% durante 5s al atacar a un enemigo que sufra aflicción de hielo y aturdimiento"
+  },
+  {
+   "id": "sirius",
+   "nombre": "Sirius",
+   "c": "S",
+   "p": "S",
+   "g": "S",
+   "b": "S",
+   "efecto 2p": "Daño de tierra de todos los compañeros +7,5% durante 5s al usar una habilidad de apoyo",
+   "efecto 4p": "Daño de apoyo +7,5% durante 5s al usar una habilidad de cambio"
+  },
+  {
+   "id": "tirano_del_bosque",
+   "nombre": "Tirano del bosque",
+   "c": "S",
+   "p": "S",
+   "g": "S",
+   "b": "S",
+   "efecto 2p": "Daño de hielo +7,5% durante 3s al usar un ataque básico",
+   "efecto 4p": "Índice de crítico +5% durante 5s al atacar a un enemigo con aflicción de hielo"
+  },
+  {
+   "id": "vanguardia_de_victoria",
+   "nombre": "Vanguardia de victoria",
+   "p": "S",
+   "b": "S",
+   "efecto 2p": "Daño de debilidad elemental del objetivo recibido +10% durante 5s al atacar a un enemigo con aflicción de tierra"
+  },
+  {
+   "id": "viento_de_poniente",
+   "nombre": "Viento de poniente",
+   "c": "S",
+   "p": "S",
+   "g": "S",
+   "b": "S",
+   "efecto 2p": "Daño de tierra +8 % durante 3 s al usar un ataque básico",
+   "efecto 4p": "Daño de tierra +10 % durante 5 s al usar una habilidad de cambio contra un enemigo con aflicción de tierra"
+  }
+ ],
+ "Monsterlings": [
+  {
+   "id": "champi",
+   "nombre": "Champi",
+   "nro": 1,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico de habilidades especiales +6.25 %\n(Recarga: 20 s)"
+  },
+  {
+   "id": "reginula",
+   "nombre": "Reginula",
+   "nro": 1,
+   "tipo": "legendario",
+   "efecto de rango": "Todo el daño elemental +14% durante los 10s al usar la habilidad de cambio\nAl cambiar a otro personaje se obtiene el efecto de Luna creciente, que aumenta el daño de apoyo un 14% durante 7s (Recarga:4s)\nEl efecto Luna llena se obvtiene cuando el medidor de suprema esta al maximo, lo que aumenta el daño de habilidad suprema un 14% durante 7s (Recarga: 7s)"
+  },
+  {
+   "id": "champi_morado",
+   "nombre": "Champi morado",
+   "nro": 2,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico de habilidades especiales +6.57 %\n(Recarga: 20 s)"
+  },
+  {
+   "id": "sorin",
+   "nombre": "Sorin",
+   "nro": 2,
+   "tipo": "legendario",
+   "efecto de rango": "Daño de hielo +21% durante 12s al usar una habilidad de cambio.\nObtiene Ascension al golpear con una habilidad suprema de modo que el daño contra jefes aumente un 14% durante 5s.\nAl infligir daño de hielo al enemigo, inflige un daño de hielo adicional equivalente al 14% del daño base. (recarga:10s)."
+  },
+  {
+   "id": "mama_champi",
+   "nombre": "Mama champi",
+   "nro": 3,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Recupera un 2.4 % del máximo de PS al emplear una habilidad especial\n(Recarga: 15 s)",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Mamá champi está equipado, aparece cuando se cumple su requisito de aparición y salta hacia el enemigo con un poderoso golpe trasero que inflige Daño físico.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "mama_hoji",
+   "nombre": "Mama hoji",
+   "nro": 4,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Recupera un 2.52 % del máximo de PS al usar una habilidad especial\n(Recarga: 15 s)",
+   "link": "Condición: Cuando los PS están al 50 % o menos\nEfecto de habilidad: Si el monstruito Mamá hoji está equipado, aparece cuando se cumple su requisito de aparición. Hace un baile para animar a los aliados cercanos y, al terminarlo, otorga un efecto adicional a los aliados.\n\n[Requisito de aparición]\nCuando los PS están al 50 % o menos\n\n[Información de aparición]\nRecarga: 300 s\n\n[Efecto adicional]\nCura un 10 % de los PS máx.\nTasa de daño: 0%\nTiempo de reaparición: 300 s\nRecupera un {0} % del máximo de PS al emplear una habilidad especial(Recarga: 15 s)"
+  },
+  {
+   "id": "babosin",
+   "nombre": "Babosin",
+   "nro": 5,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico contra enemigos físicos +6.25 %"
+  },
+  {
+   "id": "manchado",
+   "nombre": "Manchado",
+   "nro": 6,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico contra enemigos físicos +6.57 %"
+  },
+  {
+   "id": "recluta_trasgo",
+   "nombre": "Recluta trasgo",
+   "nro": 7,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico +6.25 % durante 5 segundos al ejecutar un ataque básico 10 veces\n(Recarga: 20 s)"
+  },
+  {
+   "id": "teniente_segundo_trasgo",
+   "nombre": "Teniente segundo trasgo",
+   "nro": 8,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico +6.57 % durante 5 segundos al ejecutar un ataque básico 10 veces\n(Recarga: 20 s)"
+  },
+  {
+   "id": "soldado_trasgo",
+   "nombre": "Soldado trasgo",
+   "nro": 9,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño físico +6.25 % durante 5 segundos al usar 10 ataques básicos\n(Recarga: 20 s)"
+  },
+  {
+   "id": "cabo_trasgo",
+   "nombre": "Cabo trasgo",
+   "nro": 10,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño de supresión +6.25 % durante 5 segundos al ejecutar 10 ataques básicos\n(Recarga: 20 s)"
+  },
+  {
+   "id": "guerrero_del_lobo_blanco",
+   "nombre": "Guerrero del lobo blanco",
+   "nro": 11,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño de refriega +6.25 % durante 5 segundos al asestar un golpe crítico\n(Recarga: 20 s)"
+  },
+  {
+   "id": "lobo_negro",
+   "nombre": "Lobo negro",
+   "nro": 12,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño de refriega +6.57 % durante 5 segundos al asestar un golpe crítico\n(Recarga: 20 s)"
+  },
+  {
+   "id": "mandibula_de_escarcha",
+   "nombre": "Mandibula de escarcha",
+   "nro": 13,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño de hielo crítico +6.25 %"
+  },
+  {
+   "id": "mandibula_carmesi",
+   "nombre": "Mandibula carmesi",
+   "nro": 14,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño de hielo crítico +6.57 %"
+  },
+  {
+   "id": "asaltante_tenedor",
+   "nombre": "Asaltante tenedor",
+   "nro": 15,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "RES a físico del objetivo -11 % durante 5 segundos al atacar con debilidad elemental del objetivo\n(Recarga: 15 s)",
+   "link": "Condición: Usar evasión de contrataque\nEfecto de habilidad: Si el monstruito Asaltante tenedor está equipado, aparece cuando se cumple su requisito de aparición. Golpea al enemigo con la patata que lleva clavada en el tenedor, lo que inflige Daño físico.\n\n[Requisito de aparición]\nUsar evasión de contrataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 100 %\nRecarga: 5 s\nTasa de daño: 100%\nTiempo de reaparición: 5 s"
+  },
+  {
+   "id": "rey_baba",
+   "nombre": "Rey baba",
+   "nro": 16,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "DEF de todos los compañeros de grupo +8.25 % durante 5 s al atacar a enemigos de agua\n(Recarga: 10 s",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Rey baba está equipado, aparece cuando se cumple su requisito de aparición y se lanza contra el enemigo con un poderoso golpe que inflige Daño de agua y aplica un efecto adicional.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipe: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n30 % de reducción de velocidad de movimiento (10 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nVelocidad de movimiento -30% (10s)"
+  },
+  {
+   "id": "reina_escarlata",
+   "nombre": "Reina escarlata",
+   "nro": 17,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "ATQ +5.78 % durante 10 s al atacar a enemigos de agua\n(Recarga: 20 s)",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Reina escarlata está equipado, aparece cuando se cumple su requisito de aparición. Se lanza contra el enemigo, salta hacia arriba y golpea su cuerpo contra el de este, lo que inflige Daño de agua y aplica un efecto adicional que lo lanza por los aires.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n50 % de reducción de velocidad de movimiento (10 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nVelocidad de movimiento -50% (10s)"
+  },
+  {
+   "id": "taglock",
+   "nombre": "Taglock",
+   "nro": 18,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "ATQ +5.5 % durante 10 s tras ejecutar con éxito 20 ataques\n(Recarga: 20 s)",
+   "link": "Condición: Usar una habilidad de cambio\nEfecto de habilidad: Si el monstruito Taglock está equipado, aparece cuando se cumple su requisito de aparición. Salta hacia el enemigo y ataca con un golpe de martillo descendente, lo que inflige Daño físico y lanza al enemigo por los aires.\n\n[Requisito de aparición]\nUsar una habilidad de cambio\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "primo_trasgo",
+   "nombre": "Primo trasgo",
+   "nro": 19,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Restablece un 3.47 % de PS a todos los miembros del equipo al ejecutar 10 ataques básicos\n(Recarga: 20 s)",
+   "link": "Condición: Usar una habilidad de cambio\nEfecto de habilidad: Si el monstruito Primo trasgo está equipado, aparece cuando se cumple su requisito de aparición. Ataca dos veces con un golpe de martillo descendente al enemigo, lo que inflige Daño físico y lo lanza por los aires.\n\n[Requisito de aparición]\nUsar una habilidad de cambio\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "luppo",
+   "nombre": "Luppo",
+   "nro": 20,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño de neutralización +11 % durante 10 segundos al asestar un golpe crítico\n(Recarga: 20 s)",
+   "link": "Condición: Impactar con un ataque de hielo\nEfecto de habilidad: Si el monstruito Luppo está equipado, aparece cuando se cumple su requisito de aparición. Se lanza hacia delante para infligir Daño de hielo y aplicar un efecto adicional.\n\n[Requisito de aparición]\nImpactar con un ataque de hielo\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\n\n[Efecto adicional]\nCongelación (2 s)\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "luppo_de_sombra_lunar",
+   "nombre": "Luppo de sombra lunar",
+   "nro": 21,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "RES al hielo del objetivo -11.55 % durante 10 s al asestar un golpe crítico",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Luppo de sombra lunar está equipado, aparece cuando se cumple su requisito de aparición. Se lanza rápidamente hacia delante para asestar un golpe potente. Luego ataca de nuevo con garras afiladas, lo que inflige Daño de hielo y aplica un efecto adicional.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\nCongelación (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nCongelación (5s)"
+  },
+  {
+   "id": "baba_coronada",
+   "nombre": "Baba coronada",
+   "nro": 22,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "ATQ contra enemigos físicos +4 %",
+   "link": "Condición: Impactar con un ataque\nEfecto de habilidad: Si el monstruito Baba coronada está equipado, aparece cuando se cumple su requisito de aparición. Carga contra el enemigo dos veces y asesta un golpe fuerte, lo que inflige Daño de agua.\n\n[Requisito de aparición]\nImpactar con un ataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "tio_champi",
+   "nombre": "Tio champi",
+   "nro": 23,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño de fuego de habilidad especial +8 %\n(Recarga: 15 segundos)",
+   "link": "Condición: Usar una finta\nEfecto de habilidad: Si el monstruito Tío champi está equipado, aparece cuando se cumple su requisito de aparición. Lanza de una patada un champi bomba contra el enemigo, lo que inflige Daño de fuego.\n\n[Requisito de aparición]\nUsar una finta\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "tio_champi_verde",
+   "nombre": "Tio champi verde",
+   "nro": 24,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño de fuego de habilidad especial +8.4 %\n(Recarga: 15 segundos)",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Tío champi verde está equipado, aparece cuando se cumple su requisito de aparición. Genera champis venenosos letales cerca del enemigo, lo que inflige Daño de tierra.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "topo_excavador",
+   "nombre": "Topo excavador",
+   "nro": 25,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico +6.25 % contra objetivos derribados"
+  },
+  {
+   "id": "topo_excavador_dorado",
+   "nombre": "Topo excavador dorado",
+   "nro": 26,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico +6.57 % contra objetivos derribados"
+  },
+  {
+   "id": "topo_tunelador",
+   "nombre": "Topo tunelador",
+   "nro": 27,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño de tierra +6.25 % contra objetivos derribados"
+  },
+  {
+   "id": "champi_marron",
+   "nombre": "Champi marron",
+   "nro": 28,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico de habilidad especial +6.25 %\n(Recarga: 20 segundos)"
+  },
+  {
+   "id": "champi_verde_azulado",
+   "nombre": "Champi verde azulado",
+   "nro": 29,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico de habilidad especial +6.57 %\n(Recarga: 20 segundos)"
+  },
+  {
+   "id": "champi_verde",
+   "nombre": "Champi verde",
+   "nro": 30,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño de neutralización de habilidad especial +6.25 %\n(Recarga: 15 segundos)"
+  },
+  {
+   "id": "champi_naranja",
+   "nombre": "Champi naranja",
+   "nro": 31,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño de neutralización de habilidad especial +6.57 %\n(Recarga: 15 segundos)"
+  },
+  {
+   "id": "baba_de_chispas",
+   "nombre": "Baba de chispas",
+   "nro": 32,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico contra enemigos eléctricos +6.25 %"
+  },
+  {
+   "id": "baba_de_chispas_dorada",
+   "nombre": "Baba de chispas dorada",
+   "nro": 33,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico contra enemigos eléctricos +6.57 %"
+  },
+  {
+   "id": "fulminador_del_lobo_blanco",
+   "nombre": "Fulminador del lobo blanco",
+   "nro": 34,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño de rayo de golpe crítico +8 %",
+   "link": "Condición: Usar evasión de contrataque\nEfecto de habilidad: Si el monstruito Fulminador del Lobo Blanco está equipado, aparece cuando se cumple su requisito de aparición. Salta hacia el enemigo y lo golpea con su bastón, lo que provoca una explosión que inflige Daño de rayo.\n\n[Requisito de aparición]\nUsar evasión de contrataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 100 %\nRecarga: 5 s\nTasa de daño: 100%\nTiempo de reaparición: 5 s"
+  },
+  {
+   "id": "topo_gigante",
+   "nombre": "Topo gigante",
+   "nro": 35,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño de supresión +8 % contra objetivos derribados",
+   "link": "Condición: Lanzar al enemigo por los aires\nEfecto de habilidad: Si el monstruito Topo gigante está equipado, aparece cuando se cumple su requisito de aparición. Carga contra el enemigo mientras blande la pala, lo que inflige Daño físico.\n\n[Requisito de aparición]\nLanzar al enemigo por los aires\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "topo_gigante_excavador_dorado",
+   "nombre": "Topo gigante excavador dorado",
+   "nro": 36,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño de supresión +8.4 % contra objetivos derribados",
+   "link": "Condición: Lanzar al enemigo por los aires\nEfecto de habilidad: Si el monstruito Topo gigante excavador dorado está equipado, aparece cuando se cumple su requisito de aparición. Golpea fuerte al enemigo dos veces, lo que inflige Daño físico y lanza al enemigo por los aires.\n\n[Requisito de aparición]\nLanzar al enemigo por los aires\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "papa_champi_verde",
+   "nombre": "Papa champi verde",
+   "nro": 37,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "ATQ de habilidades especiales +4 %\n(Recarga: 15 s)",
+   "link": "Condición: Al recibir daño\nEfecto de habilidad: Si el monstruito Papá champi verde está equipado, aparece cuando se cumple su requisito de aparición. Gira una vez, lo que provoca una explosión de esporas de un champi que inflige Daño de tierra.\n\n[Requisito de aparición]\nAl recibir daño\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "custos",
+   "nombre": "Custos",
+   "nro": 38,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "DEF del objetivo -8.25 % durante 5 s al asestar un golpe crítico con un ataque de tierra",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Custos está equipado, aparece cuando se cumple su requisito de aparición. Lanza la energía condensada de la naturaleza, lo que inflige Daño de tierra y arrastra al enemigo hacia su posición. A continuación, aplica un efecto adicional que lanza al enemigo por los aires.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n15 % de reducción de RES a neutralización (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "guardian_de_el_dorado",
+   "nombre": "Guardian de el dorado",
+   "nro": 39,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "ATQ +5.78 % para todos los compañeros durante 10 s al atacar a un jefe enemigo con su debilidad elemental\n(Recarga: 20 s)",
+   "link": "Condición: Atacar a un objetivo aturdido\nEfecto de habilidad: Si el monstruito Guardián de El Dorado está equipado, aparece cuando se cumple su requisito de aparición. Libera una energía feroz contra el enemigo, lo que inflige Daño de tierra y aplica un efecto adicional.\n\n[Requisito de aparición]\nAtacar a un objetivo aturdido\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 200 %\nRecarga: 5 s\n\n[Efecto adicional]\n30 % de potenciador de daño recibido por debilidad elemental (5 s)\nTasa de daño: 200%\nTiempo de reaparición: 5 s"
+  },
+  {
+   "id": "secuaz_de_piedra",
+   "nombre": "Secuaz de piedra",
+   "nro": 40,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño de tierra del ataque +11 % al atacar con debilidad elemental",
+   "link": "Condición: Usar una habilidad de cambio\nEfecto de habilidad: Si el monstruito Secuaz de piedra está equipado, aparece cuando se cumple su requisito de aparición. Libera energía contra el enemigo, lo que inflige Daño de tierra y aplica un efecto adicional.\n\n[Requisito de aparición]\nUsar una habilidad de cambio\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n5 % Reducción de RES a Tierra (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "secuaz_dorado",
+   "nombre": "Secuaz dorado",
+   "nro": 41,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño de neutralización de ataque +11.55 % al atacar con debilidad elemental",
+   "link": "Condición: Usar una habilidad de cambio\nEfecto de habilidad: Si el monstruito Secuaz dorado está equipado, aparece con una postura defensiva cuando se cumple su requisito de aparición. Otorga un efecto adicional a los aliados cercanos.\n\n[Requisito de aparición]\nUsar una habilidad de cambio\n\n[Información de aparición]\nRecarga: 15 s\n\n[Efecto adicional]\nOtorga Superarmadura al personaje (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "guerrero_orco",
+   "nombre": "Guerrero orco",
+   "nro": 42,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño físico +6.25 % contra enemigos normales\n(Recarga: 20 segundos)"
+  },
+  {
+   "id": "secuaz_orco_rosa",
+   "nombre": "Secuaz orco rosa",
+   "nro": 43,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño físico +6.57 % contra enemigos normales\n(Recarga: 20 segundos)"
+  },
+  {
+   "id": "asaltante_orco",
+   "nombre": "Asaltante orco",
+   "nro": 44,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico +6.25 % contra enemigos normales\n(Recarga: 20 s)"
+  },
+  {
+   "id": "dragon_petreo",
+   "nombre": "Dragon petreo",
+   "nro": 45,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico +6.25 % durante 5 segundos al recibir 10 golpes"
+  },
+  {
+   "id": "dragon_ermitano_hojudo",
+   "nombre": "Dragon ermitaño hojudo",
+   "nro": 46,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico +6.57 % durante 5 segundos al recibir 10 golpes"
+  },
+  {
+   "id": "dragon_penasco",
+   "nombre": "Dragon peñasco",
+   "nro": 47,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño de habilidad especial +6.25 % durante 5 segundos al recibir 10 golpes"
+  },
+  {
+   "id": "dragon_ermitano_vikingo",
+   "nombre": "Dragon ermitaño vikingo",
+   "nro": 48,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño de habilidad especial +6.57 % durante 5 segundos al recibir 10 golpes"
+  },
+  {
+   "id": "trol",
+   "nombre": "Trol",
+   "nro": 49,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño de neutralización de habilidad suprema +6.25 %"
+  },
+  {
+   "id": "trol_danino",
+   "nombre": "Trol dañino",
+   "nro": 50,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño de neutralización de habilidad suprema +6.57 %"
+  },
+  {
+   "id": "urgash",
+   "nombre": "Urgash",
+   "nro": 51,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño de debilidad elemental de habilidad suprema +8 %",
+   "link": "Condición: Cuando se activa una ráfaga\nEfecto de habilidad: Si el monstruito Urgash está equipado, aparece cuando se cumple su requisito de aparición. Salta hacia el enemigo y lo golpea en numerosas ocasiones, lo que inflige Daño físico.\n\n[Requisito de aparición]\nCuando se activa una ráfaga\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 200 %\nRecarga: 5 s\nTasa de daño: 200%\nTiempo de reaparición: 5 s"
+  },
+  {
+   "id": "lobo",
+   "nombre": "Lobo",
+   "nro": 52,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño físico +6.25 % durante 5 segundos al asestar un golpe crítico"
+  },
+  {
+   "id": "lobo_albino",
+   "nombre": "Lobo albino",
+   "nro": 53,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño físico +6.57 % durante 5 segundos al asestar un golpe crítico"
+  },
+  {
+   "id": "lobomoth",
+   "nombre": "Lobomoth",
+   "nro": 54,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño de contención +8 % durante 10 segundos al asestar un golpe crítico",
+   "link": "Condición: Impactar con un ataque\nEfecto de habilidad: Si el monstruito Lobomoth está equipado, aparece cuando se cumple su requisito de aparición. Salta hacia el enemigo y ruge, lo que inflige Daño físico a los objetivos cercanos.\n\n[Requisito de aparición]\nImpactar con un ataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "scar",
+   "nombre": "Scar",
+   "nro": 55,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño +8 % contra los jefes enemigos durante 5 segundos al asestar un golpe crítico",
+   "link": "Condición: Asestar un golpe crítico\nEfecto de habilidad: Si el monstruito Scar está equipado, aparece cuando se cumple su requisito de aparición. Carga contra el enemigo con golpes consecutivos rápidos y libera un alma de lobo que inflige Daño oscuro.\n\n[Requisito de aparición]\nAsestar un golpe crítico\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "lobo_gelido",
+   "nombre": "Lobo gelido",
+   "nro": 56,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño de habilidad especial +8.4 % durante 10 segundos al asestar un golpe crítico",
+   "link": "Condición: Asestar un golpe crítico\nEfecto de habilidad: Si el monstruito Lobo gélido está equipado, aparece cuando se cumple su requisito de aparición. Emerge de un salto de una grieta del Vacío y ataca al enemigo. A continuación, le asesta varios tajos con una espada imbuida de energía del Vacío, lo que inflige Daño oscuro y lanza al enemigo por los aires.\n\n[Requisito de aparición]\nAsestar un golpe crítico\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "dragon_ermitano",
+   "nombre": "Dragon ermitaño",
+   "nro": 57,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño físico +6.25 % durante 5 segundos al recibir 10 golpes"
+  },
+  {
+   "id": "dragon_ermitano_azulin",
+   "nombre": "Dragon ermitaño azulin",
+   "nro": 58,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño físico +6.57 % durante 5 segundos al recibir 10 golpes"
+  },
+  {
+   "id": "dragon_ermitano_gigante",
+   "nombre": "Dragon ermitaño gigante",
+   "nro": 59,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño de ataque básico +6.25 % durante 5 segundos al recibir 10 golpes"
+  },
+  {
+   "id": "cosechador",
+   "nombre": "Cosechador",
+   "nro": 60,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico +6.25 % durante 5 s al recibir un impacto\n(Recarga: 20 s)"
+  },
+  {
+   "id": "ejecutor",
+   "nombre": "Ejecutor",
+   "nro": 61,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "DEF +4.69 % durante 5 s al recibir un impacto\n(Recarga: 20 s)"
+  },
+  {
+   "id": "fraile_del_vacio",
+   "nombre": "Fraile del vacio",
+   "nro": 62,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño de debilidad elemental +6.25 % durante 5 segundos al recibir un impacto\n(Recarga: 20 segundos)"
+  },
+  {
+   "id": "sombra_del_monje",
+   "nombre": "Sombra del monje",
+   "nro": 63,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño de debilidad elemental +6.57 % durante 5 segundos al recibir un impacto\n(Recarga: 20 segundos)"
+  },
+  {
+   "id": "vectus",
+   "nombre": "Vectus",
+   "nro": 64,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "ATQ +4 % durante 10 segundos al recibir un impacto\n(Recarga: 20 s)",
+   "link": "Condición: Asestar un golpe crítico\nEfecto de habilidad: Si el monstruito Vectus está equipado, aparece cuando se cumple su requisito de aparición. Invoca una corona de espinas imbuida de energía del Vacío y la detona, lo que inflige Daño oscuro y lanza al enemigo por los aires.\n\n[Requisito de aparición]\nAsestar un golpe crítico\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "cimatauro",
+   "nombre": "Cimatauro",
+   "nro": 65,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico +11 % contra jefes enemigos aturdidos",
+   "link": "Condición: Usar una habilidad de cambio\nEfecto de habilidad: Si el monstruito Cimatauro está equipado, aparece cuando se cumple su requisito de aparición. Lanza llamas contra el enemigo, lo que inflige Daño de fuego y aplica un efecto adicional.\n\n[Requisito de aparición]\nUsar una habilidad de cambio\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n5 % Reducción de RES a Fuego (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nRES Fuego -5% (5s)"
+  },
+  {
+   "id": "trol_azulado",
+   "nombre": "Trol azulado",
+   "nro": 66,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño de fuego +11.55 % contra jefes enemigos aturdidos",
+   "link": "Condición: Usar una habilidad de cambio\nEfecto de habilidad: Si el monstruito Trol azulado está equipado, aparece cuando se cumple su requisito de aparición. Golpea al enemigo dos veces con su hacha, lo que inflige Daño de fuego y lo lanza por los aires.\n\n[Requisito de aparición]\nUsar una habilidad de cambio\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n10 % Reducción de RES a Fuego (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nRES Fuego -10% (5s)"
+  },
+  {
+   "id": "amon",
+   "nombre": "Amon",
+   "nro": 67,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "El índice de crítico de todos los compañeros +11 % durante 10 segundos al atacar a un jefe enemigo 10 veces",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Amón está equipado, aparece cuando se cumple su requisito de aparición. Salta hacia el enemigo y asesta un golpe con la espada, lo que inflige Daño oscuro, aplica un efecto adicional y lanza al enemigo por los aires.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n5 % de potenciador de daño recibido por debilidad elemental(5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "sombra_de_amon",
+   "nombre": "Sombra de amon",
+   "nro": 68,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico de todos los compañeros +11.55 % durante 10 s al usar un contrataque con evasión",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Sombra de Amón está equipado, aparece cuando se cumple su requisito de aparición. Asesta tajos al enemigo con sus espadas dobles. A continuación, salta y asesta un golpe descendente, lo que inflige Daño oscuro, aplica un efecto adicional y lanza al enemigo por los aires.\n\n[Requisito de aparición]\nUsar una habilidad especial\nImpactar con una habilidad suprema\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n15 % de potenciador de daño recibido por debilidad elemental (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nDaño elemental débil recibido +15% (5s)"
+  },
+  {
+   "id": "gorrik",
+   "nombre": "Gorrik",
+   "nro": 69,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Recupera un 2.4 % del máximo de PS al ejecutar 10 ataques básicos",
+   "link": "Condición: Impactar con un ataque\nEfecto de habilidad: Si el monstruito Gorrik está equipado, aparece cuando se cumple su requisito de aparición. Salta hacia el enemigo y lo ataca. A continuación, asesta dos golpes con la espada, lo que inflige Daño físico.\n\n[Requisito de aparición]\nImpactar con un ataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "baba_de_hielo",
+   "nombre": "Baba de hielo",
+   "nro": 70,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Daño de debilidad elemental +6.25 % contra enemigos de hielo"
+  },
+  {
+   "id": "baba_triston",
+   "nombre": "Baba triston",
+   "nro": 71,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico contra enemigos físicos +6.57 %"
+  },
+  {
+   "id": "baba_de_fuego",
+   "nombre": "Baba de fuego",
+   "nro": 72,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Daño de debilidad elemental +6.25 % contra enemigos de fuego"
+  },
+  {
+   "id": "reina_baba",
+   "nombre": "Reina baba",
+   "nro": 73,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Daño físico +8 % durante 5 segundos al atacar a un enemigo físico",
+   "link": "Condición: Usar evasión de contrataque\nEfecto de habilidad: Si el monstruito Reina baba está equipado, aparece cuando se cumple su requisito de aparición. Golpea al enemigo, lo que inflige Daño físico y lanza al enemigo por los aires.\n\n[Requisito de aparición]\nUsar evasión de contrataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 100 %\nRecarga: 5 s\nTasa de daño: 100%\nTiempo de reaparición: 5 s"
+  },
+  {
+   "id": "emperatriz_baba",
+   "nombre": "Emperatriz baba",
+   "nro": 74,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "ATQ +4.2 % durante 10 segundos al atacar a enemigos físicos\n(Recarga: 20 segundos)",
+   "link": "Condición: Usar evasión de contrataque\nEfecto de habilidad: Si el monstruito Emperatriz baba está equipado, aparece cuando se cumple su requisito de aparición. Asesta una ráfaga de puñetazos a gran velocidad contra el enemigo, lo que inflige Daño físico y aplica un efecto adicional que lanza al enemigo por los aires.\n\n[Requisito de aparición]\nUsar evasión de contrataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 100 %\nRecarga: 5 s\n\n[Efecto adicional]\n15 % de reducción de RES a neutralización (10 s)\nTasa de daño: 100%\nTiempo de reaparición: 5 s"
+  },
+  {
+   "id": "aracnida",
+   "nombre": "Aracnida",
+   "nro": 75,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "DEF +4.69 % durante 5 segundos al derrotar a 10 enemigos"
+  },
+  {
+   "id": "boscaracnida",
+   "nombre": "Boscaracnida",
+   "nro": 76,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Daño +6.25 % contra los enemigos normales durante 5 segundos al derrotar a 10 enemigos."
+  },
+  {
+   "id": "arani_explorador",
+   "nombre": "Arañi explorador",
+   "nro": 77,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Daño +6.57 % contra los enemigos normales durante 5 segundos al derrotar a 10 enemigos."
+  },
+  {
+   "id": "montarana",
+   "nombre": "Montaraña",
+   "nro": 78,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico +6.25 % durante 5 segundos al derrotar a 10 enemigos"
+  },
+  {
+   "id": "aranuca",
+   "nombre": "Arañuca",
+   "nro": 79,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Daño de tierra +8 % durante 10 segundos al derrotar a 10 enemigos",
+   "link": "Condición: Usar un contrataque aéreo\nEfecto de habilidad: Si el monstruito Arañuca está equipado, aparece cuando se cumple su requisito de aparición. Lanza seda de araña contra el enemigo, lo que inflige Daño de tierra y aplica un efecto adicional.\n\n[Requisito de aparición]\nUsar un contrataque aéreo\nUsar evasión de contrataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 100 %\nRecarga: 5 s\n\n[Efecto adicional]\n30 % de reducción de velocidad de movimiento (10 s)\nTasa de daño: 100%\nTiempo de reaparición: 5 s\nVelocidad de movimiento -30% (10s)"
+  },
+  {
+   "id": "padupa_verde",
+   "nombre": "Padupa verde",
+   "nro": 80,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "DEF +4.2 % durante 10 s al derrotar a 10 enemigos",
+   "link": "Condición: Usar un contrataque aéreo\nEfecto de habilidad: Si el monstruito Padupa verde está equipado, aparece cuando se cumple su requisito de aparición. Lanza seda de araña contra el enemigo mientras está suspendido en el aire, lo que inflige Daño de tierra y aplica un efecto adicional.\n\n[Requisito de aparición]\nUsar un contrataque aéreo\nUsar evasión de contrataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 100 %\nRecarga: 5 s\n\n[Efecto adicional]\n50 % de reducción de velocidad de movimiento (10 s)\nTasa de daño: 100%\nTiempo de reaparición: 5 s\nVelocidad de movimiento -50% (10s)"
+  },
+  {
+   "id": "gargola",
+   "nombre": "Gargola",
+   "nro": 81,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "DEF del objetivo -4.69 % durante 5 s al usar un contrataque aéreo"
+  },
+  {
+   "id": "gargola_herbosa",
+   "nombre": "Gargola herbosa",
+   "nro": 82,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Daño físico de contraataque aéreo +6.25 %"
+  },
+  {
+   "id": "gargola_de_barro",
+   "nombre": "Gargola de barro",
+   "nro": 83,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Daño físico de contraataque aéreo +6.57 %"
+  },
+  {
+   "id": "silfo",
+   "nombre": "Silfo",
+   "nro": 84,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Daño de tierra +6.25 % contra objetivos aéreos"
+  },
+  {
+   "id": "vampi",
+   "nombre": "Vampi",
+   "nro": 85,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Daño de tierra +6.57 % contra objetivos aéreos"
+  },
+  {
+   "id": "silfo_lenoso",
+   "nombre": "Silfo leñoso",
+   "nro": 86,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico +6.25 % contra objetivos aéreos"
+  },
+  {
+   "id": "silfo_sanador",
+   "nombre": "Silfo sanador",
+   "nro": 87,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Daño de hielo +6.25 % contra objetivos aéreos"
+  },
+  {
+   "id": "silfo_lenoso_jefe",
+   "nombre": "Silfo leñoso jefe",
+   "nro": 88,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico +6.25 % contra objetivos aéreos"
+  },
+  {
+   "id": "vampi_de_luna_llena",
+   "nombre": "Vampi de luna llena",
+   "nro": 89,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico +6.57 % contra objetivos aéreos"
+  },
+  {
+   "id": "secuaz_de_hielo",
+   "nombre": "Secuaz de hielo",
+   "nro": 90,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico de ataque de debilidad elemental +11 %",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Secuaz de hielo está equipado, aparece cuando se cumple su requisito de aparición. Se pone a dar vueltas y lanza fragmentos de hielo en múltiples ocasiones, lo que inflige Daño de hielo y aplica efectos adicionales.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efectos adicionales]\n5 % de aflicción de hielo (5 s)\nCongelación (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "minotauro_de_las_llanuras",
+   "nombre": "Minotauro de las llanuras",
+   "nro": 91,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Daño de viento +11 % contra jefes enemigos aturdidos",
+   "link": "Condición: Usar una habilidad de cambio\nEfecto de habilidad: Si el monstruito Minotauro de las llanuras está equipado, aparece cuando se cumple su requisito de aparición. Blande su hacha con agresividad, lo que inflige Daño de viento y genera un torbellino que ataca al enemigo y aplica un efecto adicional.\n\n[Requisito de aparición]\nUsar una habilidad de cambio\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n5 % Reducción de RES a Viento (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nRES Viento -5% (5s)"
+  },
+  {
+   "id": "asaltante_cuchara",
+   "nombre": "Asaltante cuchara",
+   "nro": 92,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "RES al rayo del objetivo -11 % durante 5 segundos al atacar con debilidad elemental",
+   "link": "Condición: Cuando se agota toda la resistencia\nEfecto de habilidad: Si el monstruito Asaltante cuchara está equipado, aparece cuando se cumple su requisito de aparición. Anima a los aliados con movimientos deslumbrantes y otorga un efecto adicional beneficioso.\n\n[Requisito de aparición]\nCuando se agota toda la resistencia\n\n[Información de aparición]\nRecarga: 300 s\n\n[Efecto adicional]\nRecupera 40 de resistencia\nTasa de daño: 0%\nTiempo de reaparición: 300 s\nBaja resist. neutral."
+  },
+  {
+   "id": "lechona",
+   "nombre": "Lechona",
+   "nro": 93,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Daño de rayo +11.55 % durante 10 segundos al atacar con debilidad elemental",
+   "link": "Condición: Cuando se agota toda la resistencia\nEfecto de habilidad: Si el monstruito Lechona está equipado, aparece cuando se cumple su requisito de aparición. Anima a los aliados con movimientos deslumbrantes y otorga un efecto adicional beneficioso.\n\n[Requisito de aparición]\nCuando se agota toda la resistencia\n\n[Información de aparición]\nRecarga: 300 s\n\n[Efecto adicional]\nRecupera 80 de resistencia\nTasa de daño: 0%\nTiempo de reaparición: 300 s\nBaja resist. neutral."
+  },
+  {
+   "id": "avardan",
+   "nombre": "Avardan",
+   "nro": 94,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Daño de habilidad suprema de todos los compañeros de grupo +11 % durante 10 s al recibir un impacto de un jefe enemigo",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Avardan está equipado, aparece cuando se cumple su requisito de aparición. Impacta contra el enemigo con su cuerpo, lo que inflige Daño de tierra y aplica efectos adicionales que lanzan al enemigo por los aires.\n\n[Requisito de aparición]\nUsar una habilidad especial\nImpactar con una habilidad suprema\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efectos adicionales]\n10 % de reducción de RES a la tierra (5 s)\n15 % de reducción de RES a neutralización (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nRES Tierra -10% (5s)\nRES Neutralización -15% (5s)"
+  },
+  {
+   "id": "mana_de_avardan",
+   "nombre": "Mana de avardan",
+   "nro": 95,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Restablece un 3.47 % de PS para todos los miembros del equipo al atacar a un jefe enemigo aturdido\n(Recarga: 10 segundos)",
+   "link": "Condición: Atacar a un objetivo aturdido\nEfecto de habilidad: Si el monstruito Maná de Avardan está equipado, aparece cuando se cumple su requisito de aparición. Libera energía terrestre contra el enemigo, lo que inflige Daño de tierra y aplica un efecto adicional.\n\n[Requisito de aparición]\nAtacar a un objetivo aturdido\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 200 %\nRecarga: 5 s\n\n[Efecto adicional]\n30 % de potenciador de daño recibido por debilidad elemental (5 s)\nTasa de daño: 200%\nTiempo de reaparición: 5 s"
+  },
+  {
+   "id": "junquito_espectral",
+   "nombre": "Junquito espectral",
+   "nro": 96,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico de habilidad de cambio +6.25 %"
+  },
+  {
+   "id": "junco_espectral_sagrado",
+   "nombre": "Junco espectral sagrado",
+   "nro": 97,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico de habilidad de cambio +6.57 %"
+  },
+  {
+   "id": "junco_espectral",
+   "nombre": "Junco espectral",
+   "nro": 98,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico de habilidad de cambio +6.25 %"
+  },
+  {
+   "id": "junco_espectral_de_maleza",
+   "nombre": "Junco espectral de maleza",
+   "nro": 99,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Daño de hielo +6.57 % contra jefes enemigos aturdidos"
+  },
+  {
+   "id": "kkaebi_azul",
+   "nombre": "Kkaebi azul",
+   "nro": 100,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico de habilidad suprema +6.25 %"
+  },
+  {
+   "id": "kkaebi_verde",
+   "nombre": "Kkaebi verde",
+   "nro": 101,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Daño de fuego de habilidad suprema +6.25 %"
+  },
+  {
+   "id": "jefe_espectral",
+   "nombre": "Jefe espectral",
+   "nro": 102,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Daño +6.25 % contra los enemigos normales durante 5 segundos al usar la habilidad suprema"
+  },
+  {
+   "id": "semilla_de_odong",
+   "nombre": "Semilla de odong",
+   "nro": 103,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Daño de tierra de habilidad de cambio +6.25 %"
+  },
+  {
+   "id": "odong",
+   "nombre": "Odong",
+   "nro": 104,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "ATQ de habilidad de cambio +5.5 %",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Odong está equipado, aparece cuando se cumple su requisito de aparición. Envuelve al enemigo en raíces de árbol, lo que inflige Daño de tierra y aplica un efecto adicional.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\nGrilletes (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nAtadura (5s)"
+  },
+  {
+   "id": "odong_del_arce",
+   "nombre": "Odong del arce",
+   "nro": 105,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "ATQ de habilidad de cambio +5.78 %",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Odong del arce está equipado, aparece cuando se cumple su requisito de aparición. Ata al enemigo con sus raíces de árbol y genera una zona venenosa letal, lo que inflige Daño de tierra y aplica efectos adicionales.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efectos adicionales]\n10 % Reducción de RES a Tierra (5 s)\nGrilletes (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nRES Tierra -10% (5s)\nAtadura (5s)"
+  },
+  {
+   "id": "youkai_arboreo",
+   "nombre": "Youkai arboreo",
+   "nro": 106,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Daño de fuego de habilidad de cambio +6.25 %"
+  },
+  {
+   "id": "arremetida",
+   "nombre": "Arremetida",
+   "nro": 107,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Daño de fuego de habilidad de cambio +6.57 %"
+  },
+  {
+   "id": "coneji",
+   "nombre": "Coneji",
+   "nro": 108,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Daño físico +6.25 % durante 5 s al usar un contrataque con evasión"
+  },
+  {
+   "id": "coneji_enmascarado",
+   "nombre": "Coneji enmascarado",
+   "nro": 109,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Daño físico +6.57 % durante 5 s al usar una evasión de contrataque"
+  },
+  {
+   "id": "mapachi",
+   "nombre": "Mapachi",
+   "nro": 110,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "RES a físico del objetivo -6.25 % durante 5 s al usar un contrataque con evasión"
+  },
+  {
+   "id": "mapachi_enmascarado",
+   "nombre": "Mapachi enmascarado",
+   "nro": 111,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "RES a físico del objetivo -6.57 % durante 5 s al usar un contrataque con evasión"
+  },
+  {
+   "id": "espiritu_de_batalla",
+   "nombre": "Espiritu de batalla",
+   "nro": 112,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Daño de fuego +6.25 % contra jefes enemigos"
+  },
+  {
+   "id": "espectro_blanco",
+   "nombre": "Espectro blanco",
+   "nro": 113,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Daño de fuego +6.57 % contra jefes enemigos"
+  },
+  {
+   "id": "mascara_sombria",
+   "nombre": "Mascara sombria",
+   "nro": 114,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "ATQ del objetivo +4 % durante 10 s al atacar a un jefe enemigo\n(Recarga: 20 s)",
+   "link": "Condición: Impactar con un ataque\nEfecto de habilidad: Si el monstruito Máscara sombría está equipado, aparece cuando se cumple su requisito de aparición. Salta hacia el enemigo y luego lo golpea en numerosas ocasiones, lo que inflige Daño de fuego.\n\n[Requisito de aparición]\nImpactar con un ataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "mascara_cenicienta",
+   "nombre": "Mascara cenicienta",
+   "nro": 115,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "ATQ del objetivo -4 % durante 10 s al atacar a un jefe enemigo\n(Recarga: 20 s)",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Máscara cenicienta está equipado, aparece cuando se cumple su requisito de aparición. Dispara una bola de fuego hacia el enemigo, lo que inflige Daño de fuego, genera zonas elementales y aplica efectos adicionales.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efectos adicionales]\nDuración de la zona elemental (5 s)\n3 % Reducción de RES a Fuego\n3 % Reducción de RES a Tierra\n3 % Reducción de RES a Hielo\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "tortugui",
+   "nombre": "Tortugui",
+   "nro": 116,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Daño de habilidad de apoyo de todos los compañeros de grupo +6.25 % durante 5 s al recibir un impacto de un jefe enemigo"
+  },
+  {
+   "id": "argenteo",
+   "nombre": "Argenteo",
+   "nro": 117,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Daño de habilidad de apoyo de todos los compañeros de grupo +6.57 % durante 5 s al recibir un impacto de un jefe enemigo"
+  },
+  {
+   "id": "odong_de_la_cienaga",
+   "nombre": "Odong de la cienaga",
+   "nro": 118,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "RES a la tierra del objetivo -8 % durante 10 s al usar una habilidad de cambio",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Odong de la ciénaga está equipado, aparece cuando se cumple su requisito de aparición. Genera una zona venenosa letal, lo que inflige Daño de tierra y aplica un efecto adicional.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n3 % Reducción de RES a Tierra (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "duoxini",
+   "nombre": "Duoxini",
+   "nro": 119,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "RES a fuego del objetivo -11 % durante 10 s al atacar con una habilidad especial de fuego",
+   "link": "Condición: Usar una habilidad de cambio\nEfecto de habilidad: Si el monstruito Duoxini está equipado, aparece cuando se cumple su requisito de aparición. Impacta con su tótem contra el enemigo y a continuación atrae a los enemigos cercanos y provoca una explosión gigantesca, lo que inflige Daño de fuego y aplica efectos adicionales que lanzan al enemigo por los aires.\n\n[Requisito de aparición]\nUsar una habilidad de cambio\nUsar una habilidad suprema\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efectos adicionales]\n10 % de reducción de RES al fuego (5 s)\n15 % de reducción de RES a neutralización (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nRES Fuego -10% (5s)\nRES Neutralización -15% (5s)"
+  },
+  {
+   "id": "demonio",
+   "nombre": "Demonio",
+   "nro": 120,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Daño de fuego de habilidad especial +11.55 % al atacar con una habilidad especial de fuego",
+   "link": "Condición: Usar una habilidad de cambio\nEfecto de habilidad: Si el monstruito Demonio está equipado, aparece cuando se cumple su requisito de aparición. Lanza un tótem contra el suelo, lo que inflige Daño de fuego. A continuación, se sube al tótem y aplica efectos adicionales que lanzan al enemigo por los aires.\n\n[Requisito de aparición]\nUsar una habilidad de cambio\nUsar una habilidad suprema\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efectos adicionales]\nDuración del tótem (10 s)\nOtorga Superarmadura al personaje\n15 % de potenciador de daño recibido por debilidad elemental\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "junco_espectral_negro",
+   "nombre": "Junco espectral negro",
+   "nro": 121,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño de hielo +8 % contra jefes enemigos aturdidos",
+   "link": "Condición: Impactar con un ataque\nEfecto de habilidad: Si el monstruito Junco espectral negro está equipado, aparece cuando se cumple su requisito de aparición. Se convierte en un torbellino y ataca a los enemigos cercanos, lo que inflige Daño de agua y lanza al enemigo alcanzado por su último ataque descendiente por los aires.\n\n[Requisito de aparición]\nImpactar con un ataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "coneji_ronin",
+   "nombre": "Coneji ronin",
+   "nro": 122,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño de viento +6.25 % durante 5 s al usar un contrataque con evasión"
+  },
+  {
+   "id": "coneji_blanqueador",
+   "nombre": "Coneji blanqueador",
+   "nro": 123,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño de viento +6.57 % durante 5 s al usar un contrataque con evasión"
+  },
+  {
+   "id": "mapachi_ronin",
+   "nombre": "Mapachi ronin",
+   "nro": 124,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño +6.25 % contra jefes enemigos durante 5 s al usar un contrataque con evasión"
+  },
+  {
+   "id": "mapachi_blanqueador",
+   "nombre": "Mapachi blanqueador",
+   "nro": 125,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño +6.57 % contra jefes enemigos durante 5 s al usar un contrataque con evasión"
+  },
+  {
+   "id": "tortugui_ronin",
+   "nombre": "Tortugui ronin",
+   "nro": 126,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño físico +6.25 % durante 5 s al recibir un impacto de un jefe enemigo\n(Recarga: 20 s)"
+  },
+  {
+   "id": "rana_saltarina",
+   "nombre": "Rana saltarina",
+   "nro": 127,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico de contrataque aéreo +6.25 %"
+  },
+  {
+   "id": "rana_de_sal",
+   "nombre": "Rana de sal",
+   "nro": 128,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico de contrataque aéreo +6.57 %"
+  },
+  {
+   "id": "rana_bestial",
+   "nombre": "Rana bestial",
+   "nro": 129,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico de contrataque aéreo +6.25 %"
+  },
+  {
+   "id": "borborg",
+   "nombre": "Borborg",
+   "nro": 130,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "DEF +6 % durante 5 s al atacar a un jefe enemigo 10 veces",
+   "link": "Condición: Impactar con un ataque\nEfecto de habilidad: Si el monstruito Borborg está equipado, aparece cuando se cumple su requisito de aparición. Gira rápidamente hacia el enemigo mientras ataca, lo que inflige Daño físico.\n\n[Requisito de aparición]\nImpactar con un ataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "saporo",
+   "nombre": "Saporo",
+   "nro": 131,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "DEF +6.3 % durante 5 s al atacar a un jefe enemigo 10 veces",
+   "link": "Condición: Impactar con un ataque de fuego\nEfecto de habilidad: Si el monstruito Saporo está equipado, aparece cuando se cumple su requisito de aparición. Ataca mientras gira rápidamente hacia el enemigo, lo que inflige Daño físico y aplica efectos adicionales.\n\n[Requisito de aparición]\nImpactar con un ataque de fuego\nImpactar con un ataque de hielo\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\n\n[Efectos adicionales]\n5 % Reducción de RES a Fuego (5 s)\n5 % Reducción de RES a Hielo (5 s)\nTasa de daño: 20%\nTiempo de reaparición: 15 s\nRES Fuego -5% (5s)"
+  },
+  {
+   "id": "rerepollo",
+   "nombre": "Rerepollo",
+   "nro": 132,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño de tierra +6.25 % contra enemigos normales\n(Recarga: 20 s)"
+  },
+  {
+   "id": "kimkimchi",
+   "nombre": "Kimkimchi",
+   "nro": 133,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño de tierra +6.57 % contra enemigos normales\n(Recarga: 20 s)"
+  },
+  {
+   "id": "mamaiz",
+   "nombre": "Mamaiz",
+   "nro": 134,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico +6.25 % contra enemigos normales\n(Recarga: 20 s)"
+  },
+  {
+   "id": "romamaiz",
+   "nombre": "Romamaiz",
+   "nro": 135,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico +6.57 % contra enemigos normales\n(Recarga: 20 s)"
+  },
+  {
+   "id": "flor_de_espino_retorcida",
+   "nombre": "Flor de espino retorcida",
+   "nro": 136,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño de rayo +6.25 % al atacar a un enemigo de rayo 10 veces"
+  },
+  {
+   "id": "flor_de_sangre_retorcida",
+   "nombre": "Flor de sangre retorcida",
+   "nro": 137,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "RES al rayo del objetivo -6.25 % durante 5 s al atacar a un enemigo de rayo 5 veces\n(Recarga: 20 s)"
+  },
+  {
+   "id": "flor_de_sangre_magullada",
+   "nombre": "Flor de sangre magullada",
+   "nro": 138,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "RES al rayo del objetivo -6.57 % durante 5 s al atacar a un enemigo de rayo 5 veces"
+  },
+  {
+   "id": "manwol",
+   "nombre": "Manwol",
+   "nro": 139,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico +11 % durante 5 s al usar una evasión de contrataque",
+   "link": "Condición: Impactar con un ataque de viento\nEfecto de habilidad: Si el monstruito Manwol está equipado, aparece cuando se cumple su requisito de aparición. Lanza plumas hacia delante y a continuación genera un torbellino que ataca al enemigo, inflige Daño de viento, lo atrae hacia sí, aplica un efecto adicional y lo lanza por los aires.\n\n[Requisito de aparición]\nImpactar con un ataque de viento\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\n\n[Efecto adicional]\n5 % de reducción de RES al viento (5 s)\nTasa de daño: 20%\nTiempo de reaparición: 15 s\nRES Viento -5% (5s)"
+  },
+  {
+   "id": "nokjung",
+   "nombre": "Nokjung",
+   "nro": 140,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico +11.55 % durante 5 s al usar una evasión de contrataque",
+   "link": "Condición: Impactar con un ataque de viento\nEfecto de habilidad: Si el monstruito Nokjung está equipado, aparece cuando se cumple su requisito de aparición. Lanza plumas dos veces hacia delante para atacar al enemigo y a continuación carga contra él, lo que inflige Daño de viento y aplica un efecto adicional que lo lanza por los aires.\n\n[Requisito de aparición]\nImpactar con un ataque de viento\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\n\n[Efecto adicional]\n10 % Reducción de RES a Viento (5 s)\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "onsae",
+   "nombre": "Onsae",
+   "nro": 141,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico +11 % durante 5 s al asestar un golpe crítico con una habilidad suprema",
+   "link": "Condición: Impactar con un ataque de fuego\nEfecto de habilidad: Si el monstruito Onsae está equipado, aparece cuando se cumple su requisito de aparición. Gira en múltiples ocasiones hacia el enemigo, lo que inflige Daño de fuego y aplica un efecto adicional.\n\n[Requisito de aparición]\nImpactar con un ataque de fuego\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\n\n[Efecto adicional]\n5 % Reducción de RES a Fuego (5 s)\nTasa de daño: 20%\nTiempo de reaparición: 15 s\nRES Fuego -5% (5s)"
+  },
+  {
+   "id": "ceniza",
+   "nombre": "Ceniza",
+   "nro": 142,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico +11.55 % durante 5 s al asestar un golpe crítico con una habilidad suprema",
+   "link": "Condición: Impactar con un ataque de fuego\nEfecto de habilidad: Si el monstruito Ceniza está equipado, aparece cuando se cumple su requisito de aparición. Escupe fuego contra el enemigo, lo que inflige Daño de fuego y aplica un efecto adicional.\n\n[Requisito de aparición]\nImpactar con un ataque de fuego\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\n\n[Efecto adicional]\n10 % Reducción de RES a Fuego (5 s)\nTasa de daño: 20%\nTiempo de reaparición: 15 s\nRES Fuego -10% (5s)"
+  },
+  {
+   "id": "hanul",
+   "nombre": "Hanul",
+   "nro": 143,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño de habilidad de cambio de todos los compañeros de grupo +11 % durante 10 segundos al asestar un golpe crítico contra un jefe enemigo",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Hanul está equipado, aparece cuando se cumple su requisito de aparición. Salta hacia el enemigo y lo golpea con el pie envuelto en rayos, lo que inflige Daño de rayo y aplica efectos adicionales que lanzan al enemigo por los aires.\n\n[Requisito de aparición]\nUsar una habilidad especial\nImpactar con una habilidad suprema\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efectos adicionales]\n10 % de reducción de RES al rayo (5 s)\n15 % de reducción de RES a neutralización (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "gulgak",
+   "nombre": "Gulgak",
+   "nro": 144,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "DEF del objetivo -8.67 % durante 5 s al asestar un golpe crítico a un enemigo jefe",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Gulgak está equipado, aparece cuando se cumple su requisito de aparición. Golpea con fuerza el suelo con el pie envuelto en rayos y ruge, lo que inflige Daño de rayo, aplica efectos adicionales y lanza al enemigo por los aires.\n\n[Requisito de aparición]\nUsar una habilidad especial\nImpactar con una habilidad suprema\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efectos adicionales]\n5 % de reducción de RES al rayo (5 s)\n15 % de potenciador de daño recibido por debilidad elemental(5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "cria_de_espiritu",
+   "nombre": "Cria de espiritu",
+   "nro": 145,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "Daño +6,25% contra enemigos normales durante 5s al atacar a un enemigo de viento 10 veces"
+  },
+  {
+   "id": "espiritu_ardilloso",
+   "nombre": "Espiritu ardilloso",
+   "nro": 146,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "Daño +6,57% contra enemigos normales durante 5s al atacar a un enemigo de viento 10 veces"
+  },
+  {
+   "id": "espiritu_ventoso",
+   "nombre": "Espiritu ventoso",
+   "nro": 147,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "ATQ +3,13% al atcar a un emigo de viento 10 veces"
+  },
+  {
+   "id": "espiritu_rencoroso",
+   "nombre": "Espiritu rencoroso",
+   "nro": 148,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "Daño de habilidad de apoyo de todos los compañeros +6,25% durante 5s al golpear con una habilidad de cambio"
+  },
+  {
+   "id": "espiritu_resentido",
+   "nombre": "Espiritu resentido",
+   "nro": 149,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "Daño de habilidad de apoyo de todos los compañeros +6,57% durante 5s al golpear con una habilidad de cambio"
+  },
+  {
+   "id": "tigre_de_nieve_fantasmal",
+   "nombre": "Tigre de nieve fantasmal",
+   "nro": 150,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "Daño de contencion +6,25% durante 5s al golpear con una habilidad de cambio"
+  },
+  {
+   "id": "tigre_de_piedra_fantasmal",
+   "nombre": "Tigre de piedra fantasmal",
+   "nro": 151,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "Daño de contencion +8,4% durante 5s al golpear con una habilidad de cambio"
+  },
+  {
+   "id": "lagarto_arquero",
+   "nombre": "Lagarto arquero",
+   "nro": 152,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "DEF +4,69% durante 5s al atacar a un enemigo de fuego 10 veces"
+  },
+  {
+   "id": "lagarto_arquero_soleado",
+   "nombre": "Lagarto arquero soleado",
+   "nro": 153,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "DEF +4,93% durante 5s al atacar a un enemigo de fuego 10 veces"
+  },
+  {
+   "id": "lagarto_guerrero",
+   "nombre": "Lagarto guerrero",
+   "nro": 154,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "ATQ  de tierra +6,25% durante 10s al sufrir un impacto\n(Recarga: 20 s)"
+  },
+  {
+   "id": "lagarto_guerrero_jefe",
+   "nombre": "Lagarto guerrero jefe",
+   "nro": 155,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "ATQ  de tierra +6,57% durante 10s al sufrir un impacto\n(Recarga: 20 s)"
+  },
+  {
+   "id": "croco",
+   "nombre": "Croco",
+   "nro": 156,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "DEF +4,69% durante 5s al atacar a enemigos normales 10 veces"
+  },
+  {
+   "id": "dragon_croco",
+   "nombre": "Dragon croco",
+   "nro": 157,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "DEF +4,69% durante 5s al atacar a enemigos normales 10 veces"
+  },
+  {
+   "id": "espadachin_coneji",
+   "nombre": "Espadachin coneji",
+   "nro": 158,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "RES al viento del objetivo -5% durante 5s al usar un contrataque con evasion"
+  },
+  {
+   "id": "sapo_blindado",
+   "nombre": "Sapo blindado",
+   "nro": 159,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "DEF de todos los compañeros +6% durante 5s al recibir un impacto de jefe enemigo (Recarga: 20s)"
+  },
+  {
+   "id": "guerrero_quelonio",
+   "nombre": "Guerrero quelonio",
+   "nro": 160,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "DEF +6% durante 10s al asestar un golpe crítico a un enemigo jefe"
+  },
+  {
+   "id": "tortarbol",
+   "nombre": "Tortarbol",
+   "nro": 161,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "DEF +6% durante 10s al asestar un golpe crítico a un enemigo jefe"
+  },
+  {
+   "id": "sunek",
+   "nombre": "Sunek",
+   "nro": 162,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "DEF +4.7 % durante 5 s al atacar enemigo viento10 veces"
+  },
+  {
+   "id": "suhwa",
+   "nombre": "Suhwa",
+   "nro": 163,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "DEF +4.7 % durante 5 s al atacar enemigo viento10 veces"
+  },
+  {
+   "id": "sombra_roja",
+   "nombre": "Sombra roja",
+   "nro": 164,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "Daño critico +11% durante 4s al usar una habilidad especial de hielo"
+  },
+  {
+   "id": "sombra_azul",
+   "nombre": "Sombra azul",
+   "nro": 165,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "Daño de hielo de habilidad especial +11,55% al atacr con una habilidad especial de hielo"
+  },
+  {
+   "id": "nagi",
+   "nombre": "Nagi",
+   "nro": 166,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "Daño de viento +11% durante 10s al golpear con una habilidad de cambio"
+  },
+  {
+   "id": "ochob",
+   "nombre": "OchoB",
+   "nro": 167,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Daño de rayo +6.25 % al atacar a un enemigo de rayo 10 veces"
+  },
+  {
+   "id": "rojob",
+   "nombre": "RojoB",
+   "nro": 168,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Daño de rayo +6.57 % al atacar a un enemigo de rayo 10 veces"
+  },
+  {
+   "id": "hak_yu",
+   "nombre": "Hak-yu",
+   "nro": 169,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Daño de soporte +6.25 % durante 5 s al atacar a enemigos físicos"
+  },
+  {
+   "id": "capq",
+   "nombre": "CapQ",
+   "nro": 170,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Daño de soporte +6.57 % durante 5 s al atacar a enemigos físicos"
+  },
+  {
+   "id": "promo",
+   "nombre": "Promo",
+   "nro": 171,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Daño de supresión +6.25 % durante 5s al recibir 10 golpes"
+  },
+  {
+   "id": "bizpomo",
+   "nombre": "Bizpomo",
+   "nro": 172,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Daño de supresión +6.57 % durante 5s al recibir 10 golpes"
+  },
+  {
+   "id": "piiipo",
+   "nombre": "Piiipo",
+   "nro": 173,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "DEF +4.69% for 5s upon attacking Ice enemy 10 time"
+  },
+  {
+   "id": "coloso",
+   "nombre": "Coloso",
+   "nro": 174,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Daño de tierra +8% durante 10s al asestar un golpe crítico con un ataque tierra"
+  },
+  {
+   "id": "coloso_ajustado",
+   "nombre": "Coloso ajustado",
+   "nro": 175,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Daño de tierra +8.4% durante 10s al atacar 10 veces con debilidad elemental del objetivo"
+  },
+  {
+   "id": "horda_de_chatarra",
+   "nombre": "Horda de chatarra",
+   "nro": 176,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "El daño de los ataques básicos aumenta un +11 % durante 10 s al ejecutar una Habilidad de cambio."
+  },
+  {
+   "id": "horda_limpia",
+   "nombre": "Horda limpia",
+   "nro": 177,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "RES Viento +11,55 % durante 10 segundos al atacar a un enemigo jefe 10 veces."
+  },
+  {
+   "id": "basurator",
+   "nombre": "Basurator",
+   "nro": 178,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Daño de Habilidad de Cambio +11 % al usar una Habilidad de Cambio para atacar a un enemigo con la Aflicción de Rayo"
+  },
+  {
+   "id": "silbinator",
+   "nombre": "Silbinator",
+   "nro": 179,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Daño Crítico +11,55 % durante 10 s tras atacar a un enemigo jefe 10 veces."
+  },
+  {
+   "id": "agarrin",
+   "nombre": "Agarrin",
+   "nro": 180,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Daño de refriega +6,25 % al atacar a un objetivo con Debilidad elemental"
+  },
+  {
+   "id": "felicin",
+   "nombre": "Felicin",
+   "nro": 181,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Daño de refriega +6,57 % al atacar a un objetivo con Debilidad elemental"
+  },
+  {
+   "id": "machacador",
+   "nombre": "Machacador",
+   "nro": 182,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "PS +4,69 % durante 5 s al atacar a un enemigo de tipo Rayo 10 veces"
+  },
+  {
+   "id": "titus",
+   "nombre": "Titus",
+   "nro": 183,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "DEF +4,69 % durante 5 s al atacar a un enemigo de tipo Rayo 10 veces"
+  },
+  {
+   "id": "mechrodon",
+   "nombre": "Mechrodon",
+   "nro": 184,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Daño de Hielo +8 % durante 10 s al ejecutar una Habilidad suprema"
+  },
+  {
+   "id": "blanquin",
+   "nombre": "Blanquin",
+   "nro": 185,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "RES al hielo -8.4% durante 10 s tras acertar con una Habilidad suprema"
+  },
+  {
+   "id": "temerario",
+   "nombre": "Temerario",
+   "nro": 186,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Daño de neutralización +6,25 % durante 5 s al atacar a un enemigo de tipo Hielo"
+  },
+  {
+   "id": "temible",
+   "nombre": "Temible",
+   "nro": 187,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Daño de neutralización +6,57 % durante 5 s al atacar a un enemigo de tipo Hielo"
+  },
+  {
+   "id": "lodo",
+   "nombre": "Lodo",
+   "nro": 188,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Daño de tierra +6,25 % durante 5 s tras recibir 10 golpes."
+  },
+  {
+   "id": "ragnadon",
+   "nombre": "Ragnadon",
+   "nro": 189,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "RES al Fuego -8 % durante 10 s tras atacar a un enemigo de tipo jefe 10 veces"
+  },
+  {
+   "id": "raptor_fidelis",
+   "nombre": "Raptor fidelis",
+   "nro": 190,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Probabilidad de crítico +11 % al usar ataques de elemento Rayo contra un enemigo que sufre el estado Rayo"
+  },
+  {
+   "id": "raptor_altus",
+   "nombre": "Raptor altus",
+   "nro": 191,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Daño de Rayo +11,55 % durante 10 s al usar una Habilidad suprema"
+  },
+  {
+   "id": "el_mas_alla",
+   "nombre": "El mas alla",
+   "nro": 192,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Probabilidad de crítico +11 % durante 10 s tras utilizar una Habilidad suprema"
+  },
+  {
+   "id": "olvido",
+   "nombre": "Olvido",
+   "nro": 193,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "RES Viento -11,55 % durante 10 s al atacar con una Habilidad Especial de tipo Viento"
+  }
+ ],
+ "P+A": [
+  {
+   "nombre": "Angel",
+   "artefacto principal": "Caída en desgracia",
+   "alternativa": "Oscuridad siniestra"
+  },
+  {
+   "nombre": "Benjamin",
+   "artefacto principal": "Vuelo del halcón",
+   "alternativa": "Oscuridad siniestra"
+  },
+  {
+   "nombre": "Bonnie",
+   "artefacto principal": "Miembro descoordinado de una banda militar",
+   "alternativa": "Halo celestial de sabiduría"
+  },
+  {
+   "nombre": "Brisshell",
+   "artefacto principal": "Anhelo monstruoso",
+   "alternativa": "Oscuridad siniestra"
+  },
+  {
+   "nombre": "Chloe",
+   "artefacto principal": "Choque del tren desbocado",
+   "alternativa": "Lucha sangrienta"
+  },
+  {
+   "nombre": "Cloud",
+   "artefacto principal": "Aventurero soñador",
+   "alternativa": "Presagio de despertar"
+  },
+  {
+   "nombre": "Daisy",
+   "artefacto principal": "Fragancia forestal",
+   "alternativa": "Halo celestial de sabiduría"
+  },
+  {
+   "nombre": "Ellie",
+   "artefacto principal": "Subidón de azúcar",
+   "alternativa": "Presagio de despertar"
+  },
+  {
+   "nombre": "Esther",
+   "artefacto principal": "Escoba de los vientos",
+   "alternativa": "Oscuridad siniestra"
+  },
+  {
+   "nombre": "Flare",
+   "artefacto principal": "Fuego de dragón exquisito",
+   "alternativa": "Presagio de despertar"
+  },
+  {
+   "nombre": "Francis",
+   "artefacto principal": "Plenitud de amor",
+   "alternativa": "Halo celestial de sabiduría"
+  },
+  {
+   "nombre": "Francis Verano",
+   "artefacto principal": "Un verano empapado de amor",
+   "alternativa": "Halo celestial de sabiduría"
+  },
+  {
+   "nombre": "Gabi",
+   "artefacto principal": "Aquel ante quien se arrodillan los dokkaebi",
+   "alternativa": "Lucha sangrienta"
+  },
+  {
+   "nombre": "Isabella",
+   "artefacto principal": "Superconductor estabilizado",
+   "alternativa": "Presagio de despertar"
+  },
+  {
+   "nombre": "Jiwon",
+   "artefacto principal": "Melodía interpretada con fibras del corazón",
+   "alternativa": "Halo celestial de sabiduría"
+  },
+  {
+   "nombre": "Leeho",
+   "artefacto principal": "Determinación del cazador de tigres",
+   "alternativa": "Oscuridad siniestra"
+  },
+  {
+   "nombre": "M.A.D.",
+   "artefacto principal": "Adicción a las explosiones irreprimible",
+   "alternativa": "Oscuridad siniestra"
+  },
+  {
+   "nombre": "Mabel",
+   "artefacto principal": "Recompensa la bondad, elimina la maldad",
+   "alternativa": "Presagio de despertar"
+  },
+  {
+   "nombre": "Mina",
+   "artefacto principal": "Kumiho ardiente",
+   "alternativa": "Lucha sangrienta"
+  },
+  {
+   "nombre": "Nagi",
+   "artefacto principal": "Escama blanca del Dragón Serpenteante",
+   "alternativa": "Presagio de despertar"
+  },
+  {
+   "nombre": "Narae",
+   "artefacto principal": "Rocío bordador de llanuras",
+   "alternativa": "Halo celestial de sabiduría"
+  },
+  {
+   "nombre": "Ophelia",
+   "artefacto principal": "Veredicto gélido",
+   "alternativa": "Lucha sangrienta"
+  },
+  {
+   "nombre": "Penny",
+   "artefacto principal": "Inversión inteligente",
+   "alternativa": "Lucha sangrienta"
+  },
+  {
+   "nombre": "Reina",
+   "artefacto principal": "Caballería implacable",
+   "alternativa": "Presagio de despertar"
+  },
+  {
+   "nombre": "Rue",
+   "artefacto principal": "La hoja de El Glitch",
+   "alternativa": "Halo celestial de sabiduría"
+  },
+  {
+   "nombre": "Sangun",
+   "artefacto principal": "Amigo de la naturaleza",
+   "alternativa": "Lucha sangrienta"
+  },
+  {
+   "nombre": "Sera",
+   "artefacto principal": "La llave de futuras cerraduras",
+   "alternativa": "Lucha sangrienta"
+  },
+  {
+   "nombre": "Verna",
+   "artefacto principal": "Espada de fuego honesta",
+   "alternativa": "Lucha sangrienta"
+  },
+  {
+   "nombre": "Verna Verano",
+   "artefacto principal": "La llama que sueña con la justicia",
+   "alternativa": "Lucha sangrienta"
+  },
+  {
+   "nombre": "Vivian",
+   "artefacto principal": "Final sin fin",
+   "alternativa": "Halo celestial de sabiduría"
+  },
+  {
+   "nombre": "Yeonhwa",
+   "artefacto principal": "Loto sombrío",
+   "alternativa": "Oscuridad siniestra"
+  }
+ ],
+ "P+R": [
+  {
+   "nombre": "Angel",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Recarga"
+  },
+  {
+   "nombre": "Benjamin",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Recarga"
+  },
+  {
+   "nombre": "Bonnie",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Recarga"
+  },
+  {
+   "nombre": "Brisshell",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Recarga"
+  },
+  {
+   "nombre": "Chloe",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Recarga"
+  },
+  {
+   "nombre": "Cloud",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Neutralizacion"
+  },
+  {
+   "nombre": "Daisy",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Recarga"
+  },
+  {
+   "nombre": "Ellie",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Neutralizacion"
+  },
+  {
+   "nombre": "Esther",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Recarga"
+  },
+  {
+   "nombre": "Flare",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Neutralizacion"
+  },
+  {
+   "nombre": "Francis",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Recarga"
+  },
+  {
+   "nombre": "Francis Verano",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Recarga"
+  },
+  {
+   "nombre": "Gabi",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Tierra"
+  },
+  {
+   "nombre": "Isabella",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Neutralizacion"
+  },
+  {
+   "nombre": "Jiwon",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Recarga"
+  },
+  {
+   "nombre": "Leeho",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Recarga"
+  },
+  {
+   "nombre": "M.A.D.",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Recarga"
+  },
+  {
+   "nombre": "Mabel",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Rayo"
+  },
+  {
+   "nombre": "Mina",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Recarga"
+  },
+  {
+   "nombre": "Nagi",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Neutralizacion"
+  },
+  {
+   "nombre": "Narae",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Recarga"
+  },
+  {
+   "nombre": "Ophelia",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Recarga"
+  },
+  {
+   "nombre": "Penny",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Rayo"
+  },
+  {
+   "nombre": "Reina",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Neutralizacion"
+  },
+  {
+   "nombre": "Rue",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Rayo"
+  },
+  {
+   "nombre": "Sangun",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Recarga"
+  },
+  {
+   "nombre": "Sera",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Recarga"
+  },
+  {
+   "nombre": "Verna",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Recarga"
+  },
+  {
+   "nombre": "Verna Verano",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Recarga"
+  },
+  {
+   "nombre": "Vivian",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Apoyo",
+   "rasgo 4": "Recarga"
+  },
+  {
+   "nombre": "Yeonhwa",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Rayo"
+  }
+ ],
+ "P+E": [
+  {
+   "nombre": "Angel",
+   "rol": "DPS",
+   "equipo1": "noche_de_luna_llena",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Angel",
+   "rol": "SUB/APOYO",
+   "equipo1": "arbol_milenario",
+   "piezas1": "C-P",
+   "equipo2": "noche_de_luna_llena",
+   "piezas2": "G-B"
+  },
+  {
+   "nombre": "Benjamin",
+   "rol": "DPS",
+   "equipo1": "rey_espiritual",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Bonnie",
+   "rol": "APOYO",
+   "equipo1": "nivel_de_gloton",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Brisshell",
+   "rol": "DPS",
+   "equipo1": "viento_de_poniente",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Brisshell",
+   "rol": "SUB/APOYO",
+   "equipo1": "sirius",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Chloe",
+   "rol": "DPS",
+   "equipo1": "abismo",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Cloud",
+   "rol": "DPS",
+   "equipo1": "juez",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Cloud",
+   "rol": "SUBDPS",
+   "equipo1": "flores_en_todo_su_esplendor",
+   "piezas1": "C-B",
+   "equipo2": "tirano_del_bosque",
+   "piezas2": "P-G"
+  },
+  {
+   "nombre": "Daisy",
+   "rol": "APOYO",
+   "equipo1": "sirius",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Ellie",
+   "rol": "DPS",
+   "equipo1": "viento_de_poniente",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Esther",
+   "rol": "DPS",
+   "equipo1": "abismo",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Flare",
+   "rol": "DPS",
+   "equipo1": "noche_de_luna_llena",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Flare",
+   "rol": "SUBDPS",
+   "equipo1": "banquete_grandioso_de_gloton",
+   "piezas1": "C-P",
+   "equipo2": "noche_de_luna_llena",
+   "piezas2": "G-B"
+  },
+  {
+   "nombre": "Francis",
+   "rol": "APOYO",
+   "equipo1": "sirius",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Francis Verano",
+   "rol": "APOYO",
+   "equipo1": "sirius",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Gabi",
+   "rol": "DPS",
+   "equipo1": "viento_de_poniente",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Isabella",
+   "rol": "DPS",
+   "equipo1": "juez",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Jiwon",
+   "rol": "APOYO",
+   "equipo1": "nivel_de_gloton",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Leeho",
+   "rol": "DPS",
+   "equipo1": "noche_de_luna_llena",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Leeho",
+   "rol": "SUBDPS",
+   "equipo1": "arbol_milenario",
+   "piezas1": "C-P",
+   "equipo2": "noche_de_luna_llena",
+   "piezas2": "G-B"
+  },
+  {
+   "nombre": "M.A.D.",
+   "rol": "DPS",
+   "equipo1": "noche_de_luna_llena",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "M.A.D.",
+   "rol": "SUB/APOYO",
+   "equipo1": "arbol_milenario",
+   "piezas1": "C-P",
+   "equipo2": "noche_de_luna_llena",
+   "piezas2": "G-B"
+  },
+  {
+   "nombre": "Mabel",
+   "rol": "DPS",
+   "equipo1": "rey_espiritual",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Mina",
+   "rol": "DPS",
+   "equipo1": "noche_de_luna_llena",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Nagi",
+   "rol": "DPS",
+   "equipo1": "abismo",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Nagi",
+   "rol": "SUBDPS",
+   "equipo1": "senor_de_la_chatarra",
+   "piezas1": "C-B",
+   "equipo2": "nivel_de_gloton",
+   "piezas2": "P-G"
+  },
+  {
+   "nombre": "Narae",
+   "rol": "APOYO",
+   "equipo1": "senor_de_la_chatarra",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Ophelia",
+   "rol": "DPS",
+   "equipo1": "juez",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Ophelia",
+   "rol": "SUBDPS",
+   "equipo1": "flores_en_todo_su_esplendor",
+   "piezas1": "C-B",
+   "equipo2": "tirano_del_bosque",
+   "piezas2": "P-G"
+  },
+  {
+   "nombre": "Penny",
+   "rol": "DPS",
+   "equipo1": "rey_espiritual",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Reina",
+   "rol": "DPS",
+   "equipo1": "rey_espiritual",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Rue",
+   "rol": "APOYO",
+   "equipo1": "ejecutor_sangreferrea",
+   "piezas1": "P-G",
+   "equipo2": "rey_espiritual",
+   "piezas2": "C-B"
+  },
+  {
+   "nombre": "Rue",
+   "rol": "DPS",
+   "equipo1": "rey_espiritual",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Sangun",
+   "rol": "DPS",
+   "equipo1": "abismo",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Sera",
+   "rol": "DPS",
+   "equipo1": "juez",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Sera",
+   "rol": "SUBDPS",
+   "equipo1": "flores_en_todo_su_esplendor",
+   "piezas1": "C-B",
+   "equipo2": "tirano_del_bosque",
+   "piezas2": "P-G"
+  },
+  {
+   "nombre": "Verna",
+   "rol": "DPS",
+   "equipo1": "noche_de_luna_llena",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Verna Verano",
+   "rol": "DPS",
+   "equipo1": "noche_de_luna_llena",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Vivian",
+   "rol": "APOYO",
+   "equipo1": "arbol_milenario",
+   "piezas1": "C-P",
+   "equipo2": "noche_de_luna_llena",
+   "piezas2": "G-B"
+  },
+  {
+   "nombre": "Yeonhwa",
+   "rol": "DPS/SUB",
+   "equipo1": "rey_espiritual",
+   "piezas1": "C-P-G-B"
+  }
+ ],
+ "P+M": [
+  {
+   "nombre": "Angel",
+   "rol": "SUB/APOYO",
+   "link": "Guardian de El Dorado",
+   "e2": "Gulgak",
+   "e3": "Amon"
+  },
+  {
+   "nombre": "Angel",
+   "rol": "SUB/APOYO",
+   "link": "Demonio",
+   "e2": "Gulgak",
+   "e3": "Amon"
+  },
+  {
+   "nombre": "Angel",
+   "rol": "SUB/APOYO",
+   "link": "Guardian de El Dorado",
+   "e2": "Gulgak",
+   "e3": "Secuaz de hielo"
+  },
+  {
+   "nombre": "Angel",
+   "rol": "SUB/APOYO",
+   "link": "Demonio",
+   "e2": "Gulgak",
+   "e3": "Secuaz de hielo"
+  },
+  {
+   "nombre": "Benjamin",
+   "rol": "DPS",
+   "link": "Raptor Fidelis",
+   "e2": "Gulgak",
+   "e3": "Lechona"
+  },
+  {
+   "nombre": "Bonnie",
+   "rol": "APOYO",
+   "link": "Guardian de El Dorado",
+   "e2": "Gulgak",
+   "e3": "Amon"
+  },
+  {
+   "nombre": "Bonnie",
+   "rol": "APOYO",
+   "link": "Guardian de El Dorado",
+   "e2": "Gulgak",
+   "e3": "Horda limpia"
+  },
+  {
+   "nombre": "Brisshell",
+   "rol": "SUB/APOYO",
+   "link": "Guardian de El Dorado",
+   "e2": "Gulgak",
+   "e3": "Amon"
+  },
+  {
+   "nombre": "Brisshell",
+   "rol": "DPS",
+   "link": "Secuaz de piedra",
+   "e2": "Scar",
+   "e3": "Coloso ajustado"
+  },
+  {
+   "nombre": "Chloe",
+   "rol": "DPS",
+   "link": "Nagi",
+   "e2": "Scar",
+   "e3": "Secuaz de hielo"
+  },
+  {
+   "nombre": "Chloe",
+   "rol": "DPS",
+   "link": "Olvido",
+   "e2": "Scar",
+   "e3": "Secuaz de hielo"
+  },
+  {
+   "nombre": "Cloud",
+   "rol": "DPS",
+   "link": "Sombra roja",
+   "e2": "Scar",
+   "e3": "Secuaz de hielo"
+  },
+  {
+   "nombre": "Daisy",
+   "rol": "APOYO",
+   "link": "Guardian de El Dorado",
+   "e2": "Custos",
+   "e3": "Odong de la cienaga"
+  },
+  {
+   "nombre": "Ellie",
+   "rol": "SUB/APOYO",
+   "link": "Guardian de El Dorado",
+   "e2": "Gulgak",
+   "e3": "Amon"
+  },
+  {
+   "nombre": "Ellie",
+   "rol": "DPS",
+   "link": "Secuaz de piedra",
+   "e2": "Secuaz de hielo",
+   "e3": "Odong de la cienaga"
+  },
+  {
+   "nombre": "Ellie",
+   "rol": "DPS",
+   "link": "Secuaz de piedra",
+   "e2": "Secuaz de hielo",
+   "e3": "Scar"
+  },
+  {
+   "nombre": "Esther",
+   "rol": "DPS",
+   "link": "Nagi",
+   "e2": "Secuaz de hielo",
+   "e3": "Horda de chatarra"
+  },
+  {
+   "nombre": "Flare",
+   "rol": "SUB/APOYO",
+   "link": "Guardian de El Dorado",
+   "e2": "Gulgak",
+   "e3": "Secuaz de hielo"
+  },
+  {
+   "nombre": "Flare",
+   "rol": "SUB/APOYO",
+   "link": "Demonio",
+   "e2": "Gulgak",
+   "e3": "Secuaz de hielo"
+  },
+  {
+   "nombre": "Francis",
+   "rol": "APOYO",
+   "link": "Guardian de El Dorado",
+   "e2": "Custos",
+   "e3": "Odong de la cienaga"
+  },
+  {
+   "nombre": "Francis Verano",
+   "rol": "APOYO",
+   "link": "Guardian de El Dorado",
+   "e2": "Custos",
+   "e3": "Odong de la cienaga"
+  },
+  {
+   "nombre": "Gabi",
+   "rol": "DPS",
+   "link": "Secuaz de piedra",
+   "e2": "Scar",
+   "e3": "Coloso ajustado"
+  },
+  {
+   "nombre": "Isabella",
+   "rol": "SUBDPS",
+   "link": "Guardian de El Dorado",
+   "e2": "Custos",
+   "e3": "Luppo de sombra lunar"
+  },
+  {
+   "nombre": "Isabella",
+   "rol": "SUBDPS",
+   "link": "Guardian de El Dorado",
+   "e2": "Secuaz de hielo",
+   "e3": "Luppo de sombra lunar"
+  },
+  {
+   "nombre": "Isabella",
+   "rol": "DPS",
+   "link": "Sombra azul",
+   "e2": "Secuaz de hielo",
+   "e3": "Scar"
+  },
+  {
+   "nombre": "Jiwon",
+   "rol": "APOYO",
+   "link": "Guardian de El Dorado",
+   "e2": "Gulgak",
+   "e3": "Amon"
+  },
+  {
+   "nombre": "Jiwon",
+   "rol": "APOYO",
+   "link": "Guardian de El Dorado",
+   "e2": "Gulgak",
+   "e3": "Horda limpia"
+  },
+  {
+   "nombre": "Leeho",
+   "rol": "DPS",
+   "link": "Duoxini",
+   "e2": "Secuaz de hielo",
+   "e3": "Ragnadon"
+  },
+  {
+   "nombre": "M.A.D.",
+   "rol": "SUB/APOYO",
+   "link": "Guardian de El Dorado",
+   "e2": "Gulgak",
+   "e3": "Amon"
+  },
+  {
+   "nombre": "M.A.D.",
+   "rol": "SUB/APOYO",
+   "link": "Demonio",
+   "e2": "Gulgak",
+   "e3": "Amon"
+  },
+  {
+   "nombre": "M.A.D.",
+   "rol": "SUB/APOYO",
+   "link": "Guardian de El Dorado",
+   "e2": "Gulgak",
+   "e3": "Secuaz de hielo"
+  },
+  {
+   "nombre": "M.A.D.",
+   "rol": "SUB/APOYO",
+   "link": "Demonio",
+   "e2": "Gulgak",
+   "e3": "Secuaz de hielo"
+  },
+  {
+   "nombre": "Mabel",
+   "rol": "DPS",
+   "link": "Gulgak",
+   "e2": "Scar",
+   "e3": "Lechona"
+  },
+  {
+   "nombre": "Mabel",
+   "rol": "DPS",
+   "link": "Horda de chatarra",
+   "e2": "Gulgak",
+   "e3": "Lechona"
+  },
+  {
+   "nombre": "Mabel",
+   "rol": "SUB/APOYO",
+   "link": "Hanul",
+   "e2": "Scar",
+   "e3": "Lechona"
+  },
+  {
+   "nombre": "Mina",
+   "rol": "DPS",
+   "link": "Duoxini",
+   "e2": "Secuaz de hielo",
+   "e3": "Ragnadon"
+  },
+  {
+   "nombre": "Nagi",
+   "rol": "SUB/APOYO",
+   "link": "Guardian de El Dorado",
+   "e2": "Olvido",
+   "e3": "Amon"
+  },
+  {
+   "nombre": "Nagi",
+   "rol": "DPS",
+   "link": "Nagi",
+   "e2": "Secuaz de hielo",
+   "e3": "Horda de chatarra"
+  },
+  {
+   "nombre": "Narae",
+   "rol": "APOYO",
+   "link": "Blanquin",
+   "e2": "Gulgak",
+   "e3": "Amon"
+  },
+  {
+   "nombre": "Ophelia",
+   "rol": "DPS",
+   "link": "Sombra roja",
+   "e2": "Secuaz de hielo",
+   "e3": "Scar"
+  },
+  {
+   "nombre": "Penny",
+   "rol": "DPS",
+   "link": "Horda de chatarra",
+   "e2": "Scar",
+   "e3": "Lechona"
+  },
+  {
+   "nombre": "Reina",
+   "rol": "DPS",
+   "link": "Gulgak",
+   "e2": "Secuaz de hielo",
+   "e3": "Lechona"
+  },
+  {
+   "nombre": "Rue",
+   "rol": "APOYO",
+   "link": "Hanul",
+   "e2": "Scar",
+   "e3": "Lechona"
+  },
+  {
+   "nombre": "Rue",
+   "rol": "DPS",
+   "link": "Gulgak",
+   "e2": "Scar",
+   "e3": "Lechona"
+  },
+  {
+   "nombre": "Sangun",
+   "rol": "DPS",
+   "link": "Nagi",
+   "e2": "Secuaz de hielo",
+   "e3": "Horda de chatarra"
+  },
+  {
+   "nombre": "Sera",
+   "rol": "DPS",
+   "link": "Sombra azul",
+   "e2": "Secuaz de hielo",
+   "e3": "Scar"
+  },
+  {
+   "nombre": "Verna",
+   "rol": "DPS",
+   "link": "Duoxini",
+   "e2": "Secuaz de hielo",
+   "e3": "Scar"
+  },
+  {
+   "nombre": "Verna Verano",
+   "rol": "DPS",
+   "link": "Duoxini",
+   "e2": "Secuaz de hielo",
+   "e3": "Scar"
+  },
+  {
+   "nombre": "Vivian",
+   "rol": "APOYO",
+   "link": "Guardian de El Dorado",
+   "e2": "Amon",
+   "e3": "Ragnadon"
+  },
+  {
+   "nombre": "Vivian",
+   "rol": "APOYO",
+   "link": "Demonio",
+   "e2": "Amon",
+   "e3": "Ragnadon"
+  },
+  {
+   "nombre": "Yeonhwa",
+   "rol": "SUB/APOYO",
+   "link": "Guardian de El Dorado",
+   "e2": "Lechona",
+   "e3": "Amon"
+  }
+ ],
+ "Equipos": [
+  {
+   "elemento": "Hielo",
+   "equipo": [
+    {
+     "personaje": "Narae",
+     "monsterlings": [
+      "Blanquin",
+      "Gulgak",
+      "Amon"
+     ]
+    },
+    {
+     "personaje": "Isabella",
+     "monsterlings": [
+      "Guardian de El Dorado",
+      "Secuaz de hielo",
+      "Luppo de Sombra Lunar"
+     ]
+    },
+    {
+     "personaje": "Ophelia",
+     "monsterlings": [
+      "Sombra Roja",
+      "Secuaz de hielo",
+      "Scar"
+     ]
+    }
+   ]
+  },
+  {
+   "elemento": "Hielo",
+   "equipo": [
+    {
+     "personaje": "Narae",
+     "monsterlings": [
+      "Blanquin",
+      "Gulgak",
+      "Amon"
+     ]
+    },
+    {
+     "personaje": "Isabella",
+     "monsterlings": [
+      "Guardian de El Dorado",
+      "Secuaz de hielo",
+      "Luppo de Sombra Lunar"
+     ]
+    },
+    {
+     "personaje": "Cloud",
+     "monsterlings": [
+      "Sombra Roja",
+      "Secuaz de hielo",
+      "Scar"
+     ]
+    }
+   ]
+  },
+  {
+   "elemento": "Hielo",
+   "equipo": [
+    {
+     "personaje": "Narae",
+     "monsterlings": [
+      "Blanquin",
+      "Gulgak",
+      "Amon"
+     ]
+    },
+    {
+     "personaje": "Isabella",
+     "monsterlings": [
+      "Guardian de El Dorado",
+      "Secuaz de hielo",
+      "Luppo de Sombra Lunar"
+     ]
+    },
+    {
+     "personaje": "Sera",
+     "monsterlings": [
+      "Sombra azul",
+      "Secuaz de hielo",
+      "Scar"
+     ]
+    }
+   ]
+  },
+  {
+   "elemento": "Fuego",
+   "equipo": [
+    {
+     "personaje": "Flare",
+     "monsterlings": [
+      "Demonio",
+      "Secuaz de hielo",
+      "Gulgak"
+     ]
+    },
+    {
+     "personaje": "Vivian",
+     "monsterlings": [
+      "Guardian de El Dorado",
+      "Amon",
+      "Ragnadon"
+     ]
+    },
+    {
+     "personaje": "Mina",
+     "monsterlings": [
+      "Duoxini",
+      "Secuaz de hielo",
+      "Scar"
+     ]
+    }
+   ]
+  },
+  {
+   "elemento": "Fuego",
+   "equipo": [
+    {
+     "personaje": "Flare",
+     "monsterlings": [
+      "Demonio",
+      "Secuaz de hielo",
+      "Gulgak"
+     ]
+    },
+    {
+     "personaje": "Vivian",
+     "monsterlings": [
+      "Guardian de El Dorado",
+      "Amon",
+      "Ragnadon"
+     ]
+    },
+    {
+     "personaje": "Verna V.",
+     "monsterlings": [
+      "Duoxini",
+      "Secuaz de hielo",
+      "Scar"
+     ]
+    }
+   ]
+  },
+  {
+   "elemento": "Fuego",
+   "equipo": [
+    {
+     "personaje": "M.A.D.",
+     "monsterlings": [
+      "Demonio",
+      "Secuaz de hielo",
+      "Gulgak"
+     ]
+    },
+    {
+     "personaje": "Vivian",
+     "monsterlings": [
+      "Guardian de El Dorado",
+      "Amon",
+      "Ragnadon"
+     ]
+    },
+    {
+     "personaje": "Mina",
+     "monsterlings": [
+      "Duoxini",
+      "Secuaz de hielo",
+      "Scar"
+     ]
+    }
+   ]
+  },
+  {
+   "elemento": "Fuego",
+   "equipo": [
+    {
+     "personaje": "M.A.D.",
+     "monsterlings": [
+      "Demonio",
+      "Secuaz de hielo",
+      "Gulgak"
+     ]
+    },
+    {
+     "personaje": "Vivian",
+     "monsterlings": [
+      "Guardian de El Dorado",
+      "Amon",
+      "Ragnadon"
+     ]
+    },
+    {
+     "personaje": "Verna V.",
+     "monsterlings": [
+      "Duoxini",
+      "Secuaz de hielo",
+      "Scar"
+     ]
+    }
+   ]
+  },
+  {
+   "elemento": "Tierra",
+   "equipo": [
+    {
+     "personaje": "Brisshell",
+     "monsterlings": [
+      "Guardian de El Dorado",
+      "Gulgak",
+      "Amon"
+     ]
+    },
+    {
+     "personaje": "Francis V.",
+     "monsterlings": [
+      "Demonio",
+      "Custos",
+      "Odong de la Cienaga"
+     ]
+    },
+    {
+     "personaje": "Gabi",
+     "monsterlings": [
+      "Secuaz de piedra",
+      "Scar",
+      "Coloso ajustado"
+     ]
+    }
+   ]
+  },
+  {
+   "elemento": "Tierra",
+   "equipo": [
+    {
+     "personaje": "Brisshell",
+     "monsterlings": [
+      "Guardian de El Dorado",
+      "Gulgak",
+      "Amon"
+     ]
+    },
+    {
+     "personaje": "Francis V.",
+     "monsterlings": [
+      "Demonio",
+      "Custos",
+      "Odong de la Cienaga"
+     ]
+    },
+    {
+     "personaje": "Ellie",
+     "monsterlings": [
+      "Secuaz de piedra",
+      "Scar",
+      "Coloso ajustado"
+     ]
+    }
+   ]
+  },
+  {
+   "elemento": "Tierra",
+   "equipo": [
+    {
+     "personaje": "Brisshell",
+     "monsterlings": [
+      "Guardian de El Dorado",
+      "Gulgak",
+      "Amon"
+     ]
+    },
+    {
+     "personaje": "Francis",
+     "monsterlings": [
+      "Demonio",
+      "Custos",
+      "Odong de la Cienaga"
+     ]
+    },
+    {
+     "personaje": "Ellie",
+     "monsterlings": [
+      "Secuaz de piedra",
+      "Scar",
+      "Coloso ajustado"
+     ]
+    }
+   ]
+  },
+  {
+   "elemento": "Tierra",
+   "equipo": [
+    {
+     "personaje": "Brisshell",
+     "monsterlings": [
+      "Guardian de El Dorado",
+      "Gulgak",
+      "Amon"
+     ]
+    },
+    {
+     "personaje": "Francis",
+     "monsterlings": [
+      "Demonio",
+      "Custos",
+      "Odong de la Cienaga"
+     ]
+    },
+    {
+     "personaje": "Gabi",
+     "monsterlings": [
+      "Secuaz de piedra",
+      "Scar",
+      "Coloso ajustado"
+     ]
+    }
+   ]
+  },
+  {
+   "elemento": "Rayo",
+   "equipo": [
+    {
+     "personaje": "Yeonhwa",
+     "monsterlings": [
+      "Guardian de El Dorado",
+      "Asaltante cuchara",
+      "Amon"
+     ]
+    },
+    {
+     "personaje": "Rue",
+     "monsterlings": [
+      "Hanul",
+      "Custos",
+      "Lechona"
+     ]
+    },
+    {
+     "personaje": "Mabel",
+     "monsterlings": [
+      "Gulgak",
+      "Secuaz de piedra",
+      "Lechona"
+     ]
+    }
+   ]
+  },
+  {
+   "elemento": "Rayo",
+   "equipo": [
+    {
+     "personaje": "Yeonhwa",
+     "monsterlings": [
+      "Guardian de El Dorado",
+      "Asaltante cuchara",
+      "Amon"
+     ]
+    },
+    {
+     "personaje": "Mabel",
+     "monsterlings": [
+      "Hanul",
+      "Scar",
+      "Lechona"
+     ]
+    },
+    {
+     "personaje": "Rue",
+     "monsterlings": [
+      "Gulgak",
+      "Scar",
+      "Lechona"
+     ]
+    }
+   ]
+  },
+  {
+   "elemento": "Rayo",
+   "equipo": [
+    {
+     "personaje": "Yeonhwa",
+     "monsterlings": [
+      "Guardian de El Dorado",
+      "Asaltante cuchara",
+      "Amon"
+     ]
+    },
+    {
+     "personaje": "Rue",
+     "monsterlings": [
+      "Hanul",
+      "Custos",
+      "Lechona"
+     ]
+    },
+    {
+     "personaje": "Benjamin",
+     "monsterlings": [
+      "Raptor fidelis",
+      "Gulgak",
+      "Lechona"
+     ]
+    }
+   ]
+  },
+  {
+   "elemento": "Rayo",
+   "equipo": [
+    {
+     "personaje": "Yeonhwa",
+     "monsterlings": [
+      "Guardian de El Dorado",
+      "Asaltante cuchara",
+      "Silbinator"
+     ]
+    },
+    {
+     "personaje": "Rue",
+     "monsterlings": [
+      "Hanul",
+      "Custos",
+      "Lechona"
+     ]
+    },
+    {
+     "personaje": "Penny",
+     "monsterlings": [
+      "Horda de chatarra",
+      "Scar",
+      "Lechona"
+     ]
+    }
+   ]
+  },
+  {
+   "elemento": "Rayo",
+   "equipo": [
+    {
+     "personaje": "Yeonhwa",
+     "monsterlings": [
+      "Guardian de El Dorado",
+      "Asaltante cuchara",
+      "Amon"
+     ]
+    },
+    {
+     "personaje": "Francis",
+     "monsterlings": [
+      "Hanul",
+      "Silbinator",
+      "Amon"
+     ]
+    },
+    {
+     "personaje": "Benjamin",
+     "monsterlings": [
+      "Raptor fidelis",
+      "Gulgak",
+      "Lechona"
+     ]
+    }
+   ]
+  },
+  {
+   "elemento": "Viento",
+   "equipo": [
+    {
+     "personaje": "Jiwon",
+     "monsterlings": [
+      "Guardian de El Dorado",
+      "Horda limpia",
+      "Gulgak"
+     ]
+    },
+    {
+     "personaje": "Nagi",
+     "monsterlings": [
+      "Demonio",
+      "Olvido",
+      "Amon"
+     ]
+    },
+    {
+     "personaje": "Esther",
+     "monsterlings": [
+      "Nagi",
+      "Secuaz de hielo",
+      "Horda de chatarra"
+     ]
+    }
+   ]
+  },
+  {
+   "elemento": "Viento",
+   "equipo": [
+    {
+     "personaje": "Jiwon",
+     "monsterlings": [
+      "Guardian de El Dorado",
+      "Horda limpia",
+      "Gulgak"
+     ]
+    },
+    {
+     "personaje": "Nagi",
+     "monsterlings": [
+      "Demonio",
+      "Olvido",
+      "Amon"
+     ]
+    },
+    {
+     "personaje": "Chloe",
+     "monsterlings": [
+      "Nagi",
+      "Secuaz de hielo",
+      "Scar"
+     ]
+    }
+   ]
+  },
+  {
+   "elemento": "Viento",
+   "equipo": [
+    {
+     "personaje": "Jiwon",
+     "monsterlings": [
+      "Guardian de El Dorado",
+      "Horda limpia",
+      "Gulgak"
+     ]
+    },
+    {
+     "personaje": "Nagi",
+     "monsterlings": [
+      "Nagi",
+      "Silbinator",
+      "Amon"
+     ]
+    },
+    {
+     "personaje": "Chloe",
+     "monsterlings": [
+      "Olvido",
+      "Secuaz de hielo",
+      "Scar"
+     ]
+    }
+   ]
+  },
+  {
+   "elemento": "Viento",
+   "equipo": [
+    {
+     "personaje": "Jiwon",
+     "monsterlings": [
+      "Guardian de El Dorado",
+      "Horda limpia",
+      "Gulgak"
+     ]
+    },
+    {
+     "personaje": "Nagi",
+     "monsterlings": [
+      "Demonio",
+      "Olvido",
+      "Amon"
+     ]
+    },
+    {
+     "personaje": "Sangun",
+     "monsterlings": [
+      "Nagi",
+      "Secuaz de hielo",
+      "Horda de chatarra"
+     ]
+    }
+   ]
+  }
+ ],
+ "_actualizado": "2026-12-06T19:41:49.847Z"
+}
