@@ -1,12 +1,27 @@
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:8px}
-.grid .card{margin:0}
-.click{cursor:pointer}.click:hover{border-color:var(--ac)}
-.card h3{margin:0 0 4px;font-size:16px}
+.e-fuego{--e:var(--fuego)}.e-hielo{--e:var(--hielo)}.e-rayo{--e:var(--rayo)}
+.e-tierra{--e:var(--tierra)}.e-viento{--e:var(--viento)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(172px,1fr));gap:12px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+
+.card{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--e,var(--line));
+  border-radius:var(--radio);padding:14px;margin-bottom:10px;transition:transform .15s,background .15s,border-color .15s}
+.grid .card,.cols .card{margin:0}
+.click{cursor:pointer}
+.click:hover{background:var(--card-h);transform:translateY(-2px);border-color:var(--e,var(--ac))}
+.card h3{margin:0 0 6px;font-size:17px}
 .card div{white-space:pre-line}
 .mut{color:var(--mut);font-size:13px}
-.tag{display:inline-block;border:1px solid var(--line);border-radius:6px;padding:0 6px;margin:2px 4px 2px 0;font-size:12px}
-h4{margin:14px 0 6px;color:var(--ac)}
-dialog{background:var(--bg);color:var(--tx);border:1px solid var(--line);border-radius:12px;max-width:640px;width:92%}
-dialog::backdrop{background:#000a}
+
+.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:1px 10px;margin:2px 4px 2px 0;
+  font-size:12px;background:rgba(255,255,255,.04)}
+.tag[class*="e-"]{color:var(--e);border-color:var(--e);background:transparent}
+
+h4{margin:22px 0 10px;font-size:15px;letter-spacing:.8px;text-transform:uppercase;color:var(--e,var(--ac))}
+h4::before{content:"";display:inline-block;width:8px;height:8px;margin-right:8px;border-radius:50%;background:var(--e,var(--ac))}
+
+dialog{background:#10152e;color:var(--tx);border:1px solid var(--line);border-radius:18px;padding:22px;
+  max-width:660px;width:92%;max-height:88vh;overflow:auto;box-shadow:0 20px 60px #000a;animation:pop .18s ease-out}
+dialog::backdrop{background:rgba(5,7,16,.72);backdrop-filter:blur(3px)}
+dialog h2{margin:0 0 6px;font-size:24px}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
