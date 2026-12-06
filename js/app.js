@@ -1,4 +1,5 @@
-// Punto de entrada: navegación, barra de búsqueda/filtros y render de la vista activa.
+// Punto de entrada: navegación, filtros y render de la vista activa.
+// El buscador (#q) está en el encabezado; las pestañas (#nav) y los filtros (#filtros) van debajo.
 import { $, el } from './utils.js';
 import { cargarDB } from './datos.js';
 import { VISTAS } from './vistas/index.js';
@@ -11,18 +12,14 @@ function nav() {
   n.replaceChildren();
   VISTAS.forEach(v => {
     const b = el('button', v === vista ? 'on' : '', v.nombre);
-    b.onclick = () => { vista = v; f = { q: '' }; dibujar(); };
+    b.onclick = () => { vista = v; f = { q: '' }; $('#q').value = ''; dibujar(); };
     n.append(b);
   });
 }
 
-function barra() {
-  const bar = el('div', 'bar');
-  const q = el('input');
-  q.placeholder = 'Buscar…';
-  q.value = f.q;
-  q.oninput = () => { f.q = q.value; contenido(); };
-  bar.append(q);
+function filtros() {
+  const bar = $('#filtros');
+  bar.replaceChildren();
   (vista.filtros || []).forEach(({ k, label }) => {
     const s = el('select');
     s.append(new Option(label + ': todos', ''));
@@ -31,21 +28,19 @@ function barra() {
     s.onchange = () => { f[k] = s.value; contenido(); };
     bar.append(s);
   });
-  return bar;
 }
 
 function contenido() {
-  $('#out').replaceChildren(vista.render ? vista.render(db, f) : renderLista(vista, db, f));
+  $('#main').replaceChildren(vista.render ? vista.render(db, f) : renderLista(vista, db, f));
 }
 
 function dibujar() {
   nav();
-  const out = el('div');
-  out.id = 'out';
-  $('#main').replaceChildren(barra(), out);
+  filtros();
   contenido();
 }
 
+$('#q').oninput = () => { f.q = $('#q').value; if (db) contenido(); };
 $('#dlgc').onclick = () => $('#dlg').close();
 
 cargarDB().then(d => { db = d; dibujar(); })

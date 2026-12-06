@@ -1,16 +1,25 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0a0d1c">
-<title>MStarDive · Guía de Mongil Star Dive</title>
+<title>StarDive</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="128x128" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/favicon.png">
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/componentes.css">
 </head><body>
 <header>
-  <div class="marca"><h1><span>M</span>StarDive</h1><small>Guía de Mongil Star Dive</small></div>
-  <nav id="nav"></nav>
+  <div class="marca">
+    <img class="logo" src="img/estrella.png" alt="">
+    <h1>StarDive</h1>
+  </div>
+  <input id="q" type="search" placeholder="Buscar…" aria-label="Buscar">
 </header>
-<main id="main">Cargando…</main>
-<footer>Guía no oficial de Mongil Star Dive · datos desde Google Sheets</footer>
+<div class="pagina">
+  <nav id="nav"></nav>
+  <div id="filtros" class="bar"></div>
+  <main id="main">Cargando…</main>
+</div>
 <dialog id="dlg"><div id="dlgb"></div><p><button id="dlgc" class="primario">Cerrar</button></p></dialog>
 <script type="module" src="js/app.js"></script>
 </body></html>
