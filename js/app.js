@@ -4,15 +4,22 @@ import { $, el } from './utils.js';
 import { cargarDB } from './datos.js';
 import { VISTAS } from './vistas/index.js';
 import { renderLista, contar } from './vistas/lista.js';
+import { recargaTotal } from './refrescar.js';
 
-let db, vista = VISTAS[0], f = { q: '' };
+// La pestaña activa se recuerda mientras la pestaña del navegador siga abierta:
+// al recargar se mantiene; al cerrar y volver a abrir la web se empieza en Personajes.
+const CLAVE = 'stardive.pestana';
+const guardada = () => { try { return sessionStorage.getItem(CLAVE); } catch (e) { return null; } };
+const guardar = n => { try { sessionStorage.setItem(CLAVE, n); } catch (e) {} };
+
+let db, vista = VISTAS.find(v => v.nombre === guardada()) || VISTAS[0], f = { q: '' };
 
 function nav() {
   const n = $('#nav');
   n.replaceChildren();
   VISTAS.forEach(v => {
     const b = el('button', v === vista ? 'on' : '', v.nombre);
-    b.onclick = () => { vista = v; f = { q: '' }; $('#q').value = ''; dibujar(); };
+    b.onclick = () => { vista = v; guardar(v.nombre); f = { q: '' }; $('#q').value = ''; dibujar(); };
     n.append(b);
   });
 }
@@ -58,6 +65,7 @@ function dibujar() {
 
 $('#q').oninput = () => { f.q = $('#q').value.trim(); if (db) contenido(); };
 $('#dlgc').onclick = () => $('#dlg').close();
+$('#marca').onclick = () => { $('#main').textContent = 'Actualizando…'; recargaTotal(); };
 
 cargarDB().then(d => { db = d; dibujar(); })
   .catch(() => { $('#main').textContent = 'No se pudo cargar data/db.json. Publica la base de datos y abre la web desde GitHub Pages.'; });
