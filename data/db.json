@@ -515,6 +515,10 @@
    "habilidad": "Recibir un impacto aumenta el daño de neutralización un 5 % (Recarga: 15 s, duración: 10 s)."
   },
   {
+   "id": "prueba2",
+   "nombre": "Prueba2"
+  },
+  {
    "id": "recompensa_la_bondad_elimina_la_maldad",
    "nombre": "Recompensa la bondad, elimina la maldad",
    "grado": 5,
@@ -3989,5 +3993,5 @@
    ]
   }
  ],
- "_actualizado": "2026-12-06T20:01:37.889Z"
+ "_actualizado": "2026-12-06T20:10:00.647Z"
 }
