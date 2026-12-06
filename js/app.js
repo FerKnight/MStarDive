@@ -1,9 +1,9 @@
 // Punto de entrada: navegación, filtros y render de la vista activa.
-// El buscador (#q) está en el encabezado; las pestañas (#nav) y los filtros (#filtros) van debajo.
+// El buscador (#q) está en el encabezado y es global: con texto escrito busca en todas las pestañas.
 import { $, el } from './utils.js';
 import { cargarDB } from './datos.js';
 import { VISTAS } from './vistas/index.js';
-import { renderLista } from './vistas/lista.js';
+import { renderLista, contar } from './vistas/lista.js';
 
 let db, vista = VISTAS[0], f = { q: '' };
 
@@ -30,8 +30,24 @@ function filtros() {
   });
 }
 
+// Búsqueda global: una sección por pestaña con sus coincidencias (los filtros no se aplican).
+function resultadosGlobales() {
+  const g = { q: f.q }, cont = el('div');
+  let total = 0;
+  VISTAS.forEach(v => {
+    const n = contar(v, db, g);
+    if (!n) return;
+    total += n;
+    cont.append(el('h4', 0, v.nombre + ' (' + n + ')'), v.render ? v.render(db, g) : renderLista(v, db, g));
+  });
+  if (!total) cont.append(el('p', 'mut', 'Sin resultados.'));
+  return cont;
+}
+
 function contenido() {
-  $('#main').replaceChildren(vista.render ? vista.render(db, f) : renderLista(vista, db, f));
+  $('#filtros').style.display = f.q ? 'none' : '';
+  $('#main').replaceChildren(f.q ? resultadosGlobales()
+    : vista.render ? vista.render(db, f) : renderLista(vista, db, f));
 }
 
 function dibujar() {
@@ -40,7 +56,7 @@ function dibujar() {
   contenido();
 }
 
-$('#q').oninput = () => { f.q = $('#q').value; if (db) contenido(); };
+$('#q').oninput = () => { f.q = $('#q').value.trim(); if (db) contenido(); };
 $('#dlgc').onclick = () => $('#dlg').close();
 
 cargarDB().then(d => { db = d; dibujar(); })
