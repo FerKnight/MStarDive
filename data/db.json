@@ -782,132 +782,79 @@
  ],
  "Monsterlings": [
   {
-   "id": "champi",
-   "nombre": "Champi",
-   "nro": 1,
-   "region": "Elendor",
+   "id": "agarrin",
+   "nombre": "Agarrin",
+   "nro": 180,
+   "region": "Sector 3",
    "tipo": "normal",
-   "efecto de rango": "Índice de crítico de habilidades especiales +6.25 %\n(Recarga: 20 s)"
+   "efecto de rango": "Daño de refriega +6,25 % al atacar a un objetivo con Debilidad elemental"
   },
   {
-   "id": "reginula",
-   "nombre": "Reginula",
-   "nro": 1,
-   "tipo": "legendario",
-   "efecto de rango": "Todo el daño elemental +14% durante los 10s al usar la habilidad de cambio\nAl cambiar a otro personaje se obtiene el efecto de Luna creciente, que aumenta el daño de apoyo un 14% durante 7s (Recarga:4s)\nEl efecto Luna llena se obvtiene cuando el medidor de suprema esta al maximo, lo que aumenta el daño de habilidad suprema un 14% durante 7s (Recarga: 7s)"
-  },
-  {
-   "id": "champi_morado",
-   "nombre": "Champi morado",
-   "nro": 2,
-   "region": "Elendor",
+   "id": "amon",
+   "nombre": "Amon",
+   "nro": 67,
+   "region": "Varhine",
    "tipo": "normal",
-   "efecto de rango": "Índice de crítico de habilidades especiales +6.57 %\n(Recarga: 20 s)"
+   "efecto de rango": "El índice de crítico de todos los compañeros +11 % durante 10 segundos al atacar a un jefe enemigo 10 veces",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Amón está equipado, aparece cuando se cumple su requisito de aparición. Salta hacia el enemigo y asesta un golpe con la espada, lo que inflige Daño oscuro, aplica un efecto adicional y lanza al enemigo por los aires.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n5 % de potenciador de daño recibido por debilidad elemental(5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
   },
   {
-   "id": "sorin",
-   "nombre": "Sorin",
-   "nro": 2,
-   "tipo": "legendario",
-   "efecto de rango": "Daño de hielo +21% durante 12s al usar una habilidad de cambio.\nObtiene Ascension al golpear con una habilidad suprema de modo que el daño contra jefes aumente un 14% durante 5s.\nAl infligir daño de hielo al enemigo, inflige un daño de hielo adicional equivalente al 14% del daño base. (recarga:10s)."
-  },
-  {
-   "id": "mama_champi",
-   "nombre": "Mama champi",
-   "nro": 3,
-   "region": "Elendor",
+   "id": "aracnida",
+   "nombre": "Aracnida",
+   "nro": 75,
+   "region": "Serenia",
    "tipo": "normal",
-   "efecto de rango": "Recupera un 2.4 % del máximo de PS al emplear una habilidad especial\n(Recarga: 15 s)",
-   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Mamá champi está equipado, aparece cuando se cumple su requisito de aparición y salta hacia el enemigo con un poderoso golpe trasero que inflige Daño físico.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
+   "efecto de rango": "DEF +4.69 % durante 5 segundos al derrotar a 10 enemigos"
   },
   {
-   "id": "mama_hoji",
-   "nombre": "Mama hoji",
-   "nro": 4,
-   "region": "Elendor",
+   "id": "arani_explorador",
+   "nombre": "Arañi explorador",
+   "nro": 77,
+   "region": "Serenia",
    "tipo": "normal",
-   "efecto de rango": "Recupera un 2.52 % del máximo de PS al usar una habilidad especial\n(Recarga: 15 s)",
-   "link": "Condición: Cuando los PS están al 50 % o menos\nEfecto de habilidad: Si el monstruito Mamá hoji está equipado, aparece cuando se cumple su requisito de aparición. Hace un baile para animar a los aliados cercanos y, al terminarlo, otorga un efecto adicional a los aliados.\n\n[Requisito de aparición]\nCuando los PS están al 50 % o menos\n\n[Información de aparición]\nRecarga: 300 s\n\n[Efecto adicional]\nCura un 10 % de los PS máx.\nTasa de daño: 0%\nTiempo de reaparición: 300 s\nRecupera un {0} % del máximo de PS al emplear una habilidad especial(Recarga: 15 s)"
+   "efecto de rango": "Daño +6.57 % contra los enemigos normales durante 5 segundos al derrotar a 10 enemigos."
   },
   {
-   "id": "babosin",
-   "nombre": "Babosin",
-   "nro": 5,
-   "region": "Elendor",
+   "id": "aranuca",
+   "nombre": "Arañuca",
+   "nro": 79,
+   "region": "Serenia",
    "tipo": "normal",
-   "efecto de rango": "Daño crítico contra enemigos físicos +6.25 %"
+   "efecto de rango": "Daño de tierra +8 % durante 10 segundos al derrotar a 10 enemigos",
+   "link": "Condición: Usar un contrataque aéreo\nEfecto de habilidad: Si el monstruito Arañuca está equipado, aparece cuando se cumple su requisito de aparición. Lanza seda de araña contra el enemigo, lo que inflige Daño de tierra y aplica un efecto adicional.\n\n[Requisito de aparición]\nUsar un contrataque aéreo\nUsar evasión de contrataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 100 %\nRecarga: 5 s\n\n[Efecto adicional]\n30 % de reducción de velocidad de movimiento (10 s)\nTasa de daño: 100%\nTiempo de reaparición: 5 s\nVelocidad de movimiento -30% (10s)"
   },
   {
-   "id": "manchado",
-   "nombre": "Manchado",
-   "nro": 6,
-   "region": "Elendor",
+   "id": "argenteo",
+   "nombre": "Argenteo",
+   "nro": 117,
+   "region": "Surah",
    "tipo": "normal",
-   "efecto de rango": "Daño crítico contra enemigos físicos +6.57 %"
+   "efecto de rango": "Daño de habilidad de apoyo de todos los compañeros de grupo +6.57 % durante 5 s al recibir un impacto de un jefe enemigo"
   },
   {
-   "id": "recluta_trasgo",
-   "nombre": "Recluta trasgo",
-   "nro": 7,
-   "region": "Elendor",
+   "id": "arremetida",
+   "nombre": "Arremetida",
+   "nro": 107,
+   "region": "Surah",
    "tipo": "normal",
-   "efecto de rango": "Daño crítico +6.25 % durante 5 segundos al ejecutar un ataque básico 10 veces\n(Recarga: 20 s)"
+   "efecto de rango": "Daño de fuego de habilidad de cambio +6.57 %"
   },
   {
-   "id": "teniente_segundo_trasgo",
-   "nombre": "Teniente segundo trasgo",
-   "nro": 8,
-   "region": "Elendor",
+   "id": "asaltante_cuchara",
+   "nombre": "Asaltante cuchara",
+   "nro": 92,
+   "region": "Serenia",
    "tipo": "normal",
-   "efecto de rango": "Daño crítico +6.57 % durante 5 segundos al ejecutar un ataque básico 10 veces\n(Recarga: 20 s)"
+   "efecto de rango": "RES al rayo del objetivo -11 % durante 5 segundos al atacar con debilidad elemental",
+   "link": "Condición: Cuando se agota toda la resistencia\nEfecto de habilidad: Si el monstruito Asaltante cuchara está equipado, aparece cuando se cumple su requisito de aparición. Anima a los aliados con movimientos deslumbrantes y otorga un efecto adicional beneficioso.\n\n[Requisito de aparición]\nCuando se agota toda la resistencia\n\n[Información de aparición]\nRecarga: 300 s\n\n[Efecto adicional]\nRecupera 40 de resistencia\nTasa de daño: 0%\nTiempo de reaparición: 300 s\nBaja resist. neutral."
   },
   {
-   "id": "soldado_trasgo",
-   "nombre": "Soldado trasgo",
-   "nro": 9,
-   "region": "Elendor",
+   "id": "asaltante_orco",
+   "nombre": "Asaltante orco",
+   "nro": 44,
+   "region": "Varhine",
    "tipo": "normal",
-   "efecto de rango": "Daño físico +6.25 % durante 5 segundos al usar 10 ataques básicos\n(Recarga: 20 s)"
-  },
-  {
-   "id": "cabo_trasgo",
-   "nombre": "Cabo trasgo",
-   "nro": 10,
-   "region": "Elendor",
-   "tipo": "normal",
-   "efecto de rango": "Daño de supresión +6.25 % durante 5 segundos al ejecutar 10 ataques básicos\n(Recarga: 20 s)"
-  },
-  {
-   "id": "guerrero_del_lobo_blanco",
-   "nombre": "Guerrero del lobo blanco",
-   "nro": 11,
-   "region": "Elendor",
-   "tipo": "normal",
-   "efecto de rango": "Daño de refriega +6.25 % durante 5 segundos al asestar un golpe crítico\n(Recarga: 20 s)"
-  },
-  {
-   "id": "lobo_negro",
-   "nombre": "Lobo negro",
-   "nro": 12,
-   "region": "Elendor",
-   "tipo": "normal",
-   "efecto de rango": "Daño de refriega +6.57 % durante 5 segundos al asestar un golpe crítico\n(Recarga: 20 s)"
-  },
-  {
-   "id": "mandibula_de_escarcha",
-   "nombre": "Mandibula de escarcha",
-   "nro": 13,
-   "region": "Elendor",
-   "tipo": "normal",
-   "efecto de rango": "Daño de hielo crítico +6.25 %"
-  },
-  {
-   "id": "mandibula_carmesi",
-   "nombre": "Mandibula carmesi",
-   "nro": 14,
-   "region": "Elendor",
-   "tipo": "normal",
-   "efecto de rango": "Daño de hielo crítico +6.57 %"
+   "efecto de rango": "Índice de crítico +6.25 % contra enemigos normales\n(Recarga: 20 s)"
   },
   {
    "id": "asaltante_tenedor",
@@ -919,58 +866,13 @@
    "link": "Condición: Usar evasión de contrataque\nEfecto de habilidad: Si el monstruito Asaltante tenedor está equipado, aparece cuando se cumple su requisito de aparición. Golpea al enemigo con la patata que lleva clavada en el tenedor, lo que inflige Daño físico.\n\n[Requisito de aparición]\nUsar evasión de contrataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 100 %\nRecarga: 5 s\nTasa de daño: 100%\nTiempo de reaparición: 5 s"
   },
   {
-   "id": "rey_baba",
-   "nombre": "Rey baba",
-   "nro": 16,
-   "region": "Elendor",
+   "id": "avardan",
+   "nombre": "Avardan",
+   "nro": 94,
+   "region": "Serenia",
    "tipo": "normal",
-   "efecto de rango": "DEF de todos los compañeros de grupo +8.25 % durante 5 s al atacar a enemigos de agua\n(Recarga: 10 s",
-   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Rey baba está equipado, aparece cuando se cumple su requisito de aparición y se lanza contra el enemigo con un poderoso golpe que inflige Daño de agua y aplica un efecto adicional.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipe: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n30 % de reducción de velocidad de movimiento (10 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nVelocidad de movimiento -30% (10s)"
-  },
-  {
-   "id": "reina_escarlata",
-   "nombre": "Reina escarlata",
-   "nro": 17,
-   "region": "Elendor",
-   "tipo": "normal",
-   "efecto de rango": "ATQ +5.78 % durante 10 s al atacar a enemigos de agua\n(Recarga: 20 s)",
-   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Reina escarlata está equipado, aparece cuando se cumple su requisito de aparición. Se lanza contra el enemigo, salta hacia arriba y golpea su cuerpo contra el de este, lo que inflige Daño de agua y aplica un efecto adicional que lo lanza por los aires.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n50 % de reducción de velocidad de movimiento (10 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nVelocidad de movimiento -50% (10s)"
-  },
-  {
-   "id": "taglock",
-   "nombre": "Taglock",
-   "nro": 18,
-   "region": "Elendor",
-   "tipo": "normal",
-   "efecto de rango": "ATQ +5.5 % durante 10 s tras ejecutar con éxito 20 ataques\n(Recarga: 20 s)",
-   "link": "Condición: Usar una habilidad de cambio\nEfecto de habilidad: Si el monstruito Taglock está equipado, aparece cuando se cumple su requisito de aparición. Salta hacia el enemigo y ataca con un golpe de martillo descendente, lo que inflige Daño físico y lanza al enemigo por los aires.\n\n[Requisito de aparición]\nUsar una habilidad de cambio\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
-  },
-  {
-   "id": "primo_trasgo",
-   "nombre": "Primo trasgo",
-   "nro": 19,
-   "region": "Elendor",
-   "tipo": "normal",
-   "efecto de rango": "Restablece un 3.47 % de PS a todos los miembros del equipo al ejecutar 10 ataques básicos\n(Recarga: 20 s)",
-   "link": "Condición: Usar una habilidad de cambio\nEfecto de habilidad: Si el monstruito Primo trasgo está equipado, aparece cuando se cumple su requisito de aparición. Ataca dos veces con un golpe de martillo descendente al enemigo, lo que inflige Daño físico y lo lanza por los aires.\n\n[Requisito de aparición]\nUsar una habilidad de cambio\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
-  },
-  {
-   "id": "luppo",
-   "nombre": "Luppo",
-   "nro": 20,
-   "region": "Elendor",
-   "tipo": "normal",
-   "efecto de rango": "Daño de neutralización +11 % durante 10 segundos al asestar un golpe crítico\n(Recarga: 20 s)",
-   "link": "Condición: Impactar con un ataque de hielo\nEfecto de habilidad: Si el monstruito Luppo está equipado, aparece cuando se cumple su requisito de aparición. Se lanza hacia delante para infligir Daño de hielo y aplicar un efecto adicional.\n\n[Requisito de aparición]\nImpactar con un ataque de hielo\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\n\n[Efecto adicional]\nCongelación (2 s)\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
-  },
-  {
-   "id": "luppo_de_sombra_lunar",
-   "nombre": "Luppo de sombra lunar",
-   "nro": 21,
-   "region": "Elendor",
-   "tipo": "normal",
-   "efecto de rango": "RES al hielo del objetivo -11.55 % durante 10 s al asestar un golpe crítico",
-   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Luppo de sombra lunar está equipado, aparece cuando se cumple su requisito de aparición. Se lanza rápidamente hacia delante para asestar un golpe potente. Luego ataca de nuevo con garras afiladas, lo que inflige Daño de hielo y aplica un efecto adicional.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\nCongelación (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nCongelación (5s)"
+   "efecto de rango": "Daño de habilidad suprema de todos los compañeros de grupo +11 % durante 10 s al recibir un impacto de un jefe enemigo",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Avardan está equipado, aparece cuando se cumple su requisito de aparición. Impacta contra el enemigo con su cuerpo, lo que inflige Daño de tierra y aplica efectos adicionales que lanzan al enemigo por los aires.\n\n[Requisito de aparición]\nUsar una habilidad especial\nImpactar con una habilidad suprema\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efectos adicionales]\n10 % de reducción de RES a la tierra (5 s)\n15 % de reducción de RES a neutralización (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nRES Tierra -10% (5s)\nRES Neutralización -15% (5s)"
   },
   {
    "id": "baba_coronada",
@@ -980,80 +882,6 @@
    "tipo": "normal",
    "efecto de rango": "ATQ contra enemigos físicos +4 %",
    "link": "Condición: Impactar con un ataque\nEfecto de habilidad: Si el monstruito Baba coronada está equipado, aparece cuando se cumple su requisito de aparición. Carga contra el enemigo dos veces y asesta un golpe fuerte, lo que inflige Daño de agua.\n\n[Requisito de aparición]\nImpactar con un ataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
-  },
-  {
-   "id": "tio_champi",
-   "nombre": "Tio champi",
-   "nro": 23,
-   "region": "Elendor",
-   "tipo": "normal",
-   "efecto de rango": "Daño de fuego de habilidad especial +8 %\n(Recarga: 15 segundos)",
-   "link": "Condición: Usar una finta\nEfecto de habilidad: Si el monstruito Tío champi está equipado, aparece cuando se cumple su requisito de aparición. Lanza de una patada un champi bomba contra el enemigo, lo que inflige Daño de fuego.\n\n[Requisito de aparición]\nUsar una finta\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
-  },
-  {
-   "id": "tio_champi_verde",
-   "nombre": "Tio champi verde",
-   "nro": 24,
-   "region": "Elendor",
-   "tipo": "normal",
-   "efecto de rango": "Daño de fuego de habilidad especial +8.4 %\n(Recarga: 15 segundos)",
-   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Tío champi verde está equipado, aparece cuando se cumple su requisito de aparición. Genera champis venenosos letales cerca del enemigo, lo que inflige Daño de tierra.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
-  },
-  {
-   "id": "topo_excavador",
-   "nombre": "Topo excavador",
-   "nro": 25,
-   "region": "Elendor",
-   "tipo": "normal",
-   "efecto de rango": "Índice de crítico +6.25 % contra objetivos derribados"
-  },
-  {
-   "id": "topo_excavador_dorado",
-   "nombre": "Topo excavador dorado",
-   "nro": 26,
-   "region": "Elendor",
-   "tipo": "normal",
-   "efecto de rango": "Índice de crítico +6.57 % contra objetivos derribados"
-  },
-  {
-   "id": "topo_tunelador",
-   "nombre": "Topo tunelador",
-   "nro": 27,
-   "region": "Elendor",
-   "tipo": "normal",
-   "efecto de rango": "Daño de tierra +6.25 % contra objetivos derribados"
-  },
-  {
-   "id": "champi_marron",
-   "nombre": "Champi marron",
-   "nro": 28,
-   "region": "Elendor",
-   "tipo": "normal",
-   "efecto de rango": "Daño crítico de habilidad especial +6.25 %\n(Recarga: 20 segundos)"
-  },
-  {
-   "id": "champi_verde_azulado",
-   "nombre": "Champi verde azulado",
-   "nro": 29,
-   "region": "Elendor",
-   "tipo": "normal",
-   "efecto de rango": "Daño crítico de habilidad especial +6.57 %\n(Recarga: 20 segundos)"
-  },
-  {
-   "id": "champi_verde",
-   "nombre": "Champi verde",
-   "nro": 30,
-   "region": "Elendor",
-   "tipo": "normal",
-   "efecto de rango": "Daño de neutralización de habilidad especial +6.25 %\n(Recarga: 15 segundos)"
-  },
-  {
-   "id": "champi_naranja",
-   "nombre": "Champi naranja",
-   "nro": 31,
-   "region": "Elendor",
-   "tipo": "normal",
-   "efecto de rango": "Daño de neutralización de habilidad especial +6.57 %\n(Recarga: 15 segundos)"
   },
   {
    "id": "baba_de_chispas",
@@ -1072,40 +900,231 @@
    "efecto de rango": "Índice de crítico contra enemigos eléctricos +6.57 %"
   },
   {
-   "id": "fulminador_del_lobo_blanco",
-   "nombre": "Fulminador del lobo blanco",
-   "nro": 34,
-   "region": "Elendor",
+   "id": "baba_de_fuego",
+   "nombre": "Baba de fuego",
+   "nro": 72,
+   "region": "Serenia",
    "tipo": "normal",
-   "efecto de rango": "Daño de rayo de golpe crítico +8 %",
-   "link": "Condición: Usar evasión de contrataque\nEfecto de habilidad: Si el monstruito Fulminador del Lobo Blanco está equipado, aparece cuando se cumple su requisito de aparición. Salta hacia el enemigo y lo golpea con su bastón, lo que provoca una explosión que inflige Daño de rayo.\n\n[Requisito de aparición]\nUsar evasión de contrataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 100 %\nRecarga: 5 s\nTasa de daño: 100%\nTiempo de reaparición: 5 s"
+   "efecto de rango": "Daño de debilidad elemental +6.25 % contra enemigos de fuego"
   },
   {
-   "id": "topo_gigante",
-   "nombre": "Topo gigante",
-   "nro": 35,
-   "region": "Elendor",
+   "id": "baba_de_hielo",
+   "nombre": "Baba de hielo",
+   "nro": 70,
+   "region": "Serenia",
    "tipo": "normal",
-   "efecto de rango": "Daño de supresión +8 % contra objetivos derribados",
-   "link": "Condición: Lanzar al enemigo por los aires\nEfecto de habilidad: Si el monstruito Topo gigante está equipado, aparece cuando se cumple su requisito de aparición. Carga contra el enemigo mientras blande la pala, lo que inflige Daño físico.\n\n[Requisito de aparición]\nLanzar al enemigo por los aires\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+   "efecto de rango": "Daño de debilidad elemental +6.25 % contra enemigos de hielo"
   },
   {
-   "id": "topo_gigante_excavador_dorado",
-   "nombre": "Topo gigante excavador dorado",
-   "nro": 36,
-   "region": "Elendor",
+   "id": "baba_triston",
+   "nombre": "Baba triston",
+   "nro": 71,
+   "region": "Serenia",
    "tipo": "normal",
-   "efecto de rango": "Daño de supresión +8.4 % contra objetivos derribados",
-   "link": "Condición: Lanzar al enemigo por los aires\nEfecto de habilidad: Si el monstruito Topo gigante excavador dorado está equipado, aparece cuando se cumple su requisito de aparición. Golpea fuerte al enemigo dos veces, lo que inflige Daño físico y lanza al enemigo por los aires.\n\n[Requisito de aparición]\nLanzar al enemigo por los aires\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+   "efecto de rango": "Daño crítico contra enemigos físicos +6.57 %"
   },
   {
-   "id": "papa_champi_verde",
-   "nombre": "Papa champi verde",
-   "nro": 37,
+   "id": "babosin",
+   "nombre": "Babosin",
+   "nro": 5,
    "region": "Elendor",
    "tipo": "normal",
-   "efecto de rango": "ATQ de habilidades especiales +4 %\n(Recarga: 15 s)",
-   "link": "Condición: Al recibir daño\nEfecto de habilidad: Si el monstruito Papá champi verde está equipado, aparece cuando se cumple su requisito de aparición. Gira una vez, lo que provoca una explosión de esporas de un champi que inflige Daño de tierra.\n\n[Requisito de aparición]\nAl recibir daño\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+   "efecto de rango": "Daño crítico contra enemigos físicos +6.25 %"
+  },
+  {
+   "id": "basurator",
+   "nombre": "Basurator",
+   "nro": 178,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Daño de Habilidad de Cambio +11 % al usar una Habilidad de Cambio para atacar a un enemigo con la Aflicción de Rayo"
+  },
+  {
+   "id": "bizpomo",
+   "nombre": "Bizpomo",
+   "nro": 172,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Daño de supresión +6.57 % durante 5s al recibir 10 golpes"
+  },
+  {
+   "id": "blanquin",
+   "nombre": "Blanquin",
+   "nro": 185,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "RES al hielo -8.4% durante 10 s tras acertar con una Habilidad suprema"
+  },
+  {
+   "id": "borborg",
+   "nombre": "Borborg",
+   "nro": 130,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "DEF +6 % durante 5 s al atacar a un jefe enemigo 10 veces",
+   "link": "Condición: Impactar con un ataque\nEfecto de habilidad: Si el monstruito Borborg está equipado, aparece cuando se cumple su requisito de aparición. Gira rápidamente hacia el enemigo mientras ataca, lo que inflige Daño físico.\n\n[Requisito de aparición]\nImpactar con un ataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "boscaracnida",
+   "nombre": "Boscaracnida",
+   "nro": 76,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Daño +6.25 % contra los enemigos normales durante 5 segundos al derrotar a 10 enemigos."
+  },
+  {
+   "id": "cabo_trasgo",
+   "nombre": "Cabo trasgo",
+   "nro": 10,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño de supresión +6.25 % durante 5 segundos al ejecutar 10 ataques básicos\n(Recarga: 20 s)"
+  },
+  {
+   "id": "capq",
+   "nombre": "CapQ",
+   "nro": 170,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Daño de soporte +6.57 % durante 5 s al atacar a enemigos físicos"
+  },
+  {
+   "id": "ceniza",
+   "nombre": "Ceniza",
+   "nro": 142,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico +11.55 % durante 5 s al asestar un golpe crítico con una habilidad suprema",
+   "link": "Condición: Impactar con un ataque de fuego\nEfecto de habilidad: Si el monstruito Ceniza está equipado, aparece cuando se cumple su requisito de aparición. Escupe fuego contra el enemigo, lo que inflige Daño de fuego y aplica un efecto adicional.\n\n[Requisito de aparición]\nImpactar con un ataque de fuego\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\n\n[Efecto adicional]\n10 % Reducción de RES a Fuego (5 s)\nTasa de daño: 20%\nTiempo de reaparición: 15 s\nRES Fuego -10% (5s)"
+  },
+  {
+   "id": "champi",
+   "nombre": "Champi",
+   "nro": 1,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico de habilidades especiales +6.25 %\n(Recarga: 20 s)"
+  },
+  {
+   "id": "champi_marron",
+   "nombre": "Champi marron",
+   "nro": 28,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico de habilidad especial +6.25 %\n(Recarga: 20 segundos)"
+  },
+  {
+   "id": "champi_morado",
+   "nombre": "Champi morado",
+   "nro": 2,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico de habilidades especiales +6.57 %\n(Recarga: 20 s)"
+  },
+  {
+   "id": "champi_naranja",
+   "nombre": "Champi naranja",
+   "nro": 31,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño de neutralización de habilidad especial +6.57 %\n(Recarga: 15 segundos)"
+  },
+  {
+   "id": "champi_verde",
+   "nombre": "Champi verde",
+   "nro": 30,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño de neutralización de habilidad especial +6.25 %\n(Recarga: 15 segundos)"
+  },
+  {
+   "id": "champi_verde_azulado",
+   "nombre": "Champi verde azulado",
+   "nro": 29,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico de habilidad especial +6.57 %\n(Recarga: 20 segundos)"
+  },
+  {
+   "id": "cimatauro",
+   "nombre": "Cimatauro",
+   "nro": 65,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico +11 % contra jefes enemigos aturdidos",
+   "link": "Condición: Usar una habilidad de cambio\nEfecto de habilidad: Si el monstruito Cimatauro está equipado, aparece cuando se cumple su requisito de aparición. Lanza llamas contra el enemigo, lo que inflige Daño de fuego y aplica un efecto adicional.\n\n[Requisito de aparición]\nUsar una habilidad de cambio\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n5 % Reducción de RES a Fuego (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nRES Fuego -5% (5s)"
+  },
+  {
+   "id": "coloso",
+   "nombre": "Coloso",
+   "nro": 174,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Daño de tierra +8% durante 10s al asestar un golpe crítico con un ataque tierra"
+  },
+  {
+   "id": "coloso_ajustado",
+   "nombre": "Coloso ajustado",
+   "nro": 175,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Daño de tierra +8.4% durante 10s al atacar 10 veces con debilidad elemental del objetivo"
+  },
+  {
+   "id": "coneji",
+   "nombre": "Coneji",
+   "nro": 108,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Daño físico +6.25 % durante 5 s al usar un contrataque con evasión"
+  },
+  {
+   "id": "coneji_blanqueador",
+   "nombre": "Coneji blanqueador",
+   "nro": 123,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño de viento +6.57 % durante 5 s al usar un contrataque con evasión"
+  },
+  {
+   "id": "coneji_enmascarado",
+   "nombre": "Coneji enmascarado",
+   "nro": 109,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Daño físico +6.57 % durante 5 s al usar una evasión de contrataque"
+  },
+  {
+   "id": "coneji_ronin",
+   "nombre": "Coneji ronin",
+   "nro": 122,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño de viento +6.25 % durante 5 s al usar un contrataque con evasión"
+  },
+  {
+   "id": "cosechador",
+   "nombre": "Cosechador",
+   "nro": 60,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico +6.25 % durante 5 s al recibir un impacto\n(Recarga: 20 s)"
+  },
+  {
+   "id": "cria_de_espiritu",
+   "nombre": "Cria de espiritu",
+   "nro": 145,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "Daño +6,25% contra enemigos normales durante 5s al atacar a un enemigo de viento 10 veces"
+  },
+  {
+   "id": "croco",
+   "nombre": "Croco",
+   "nro": 156,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "DEF +4,69% durante 5s al atacar a enemigos normales 10 veces"
   },
   {
    "id": "custos",
@@ -1117,155 +1136,21 @@
    "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Custos está equipado, aparece cuando se cumple su requisito de aparición. Lanza la energía condensada de la naturaleza, lo que inflige Daño de tierra y arrastra al enemigo hacia su posición. A continuación, aplica un efecto adicional que lanza al enemigo por los aires.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n15 % de reducción de RES a neutralización (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
   },
   {
-   "id": "guardian_de_el_dorado",
-   "nombre": "Guardian de el dorado",
-   "nro": 39,
-   "region": "Elendor",
+   "id": "demonio",
+   "nombre": "Demonio",
+   "nro": 120,
+   "region": "Surah",
    "tipo": "normal",
-   "efecto de rango": "ATQ +5.78 % para todos los compañeros durante 10 s al atacar a un jefe enemigo con su debilidad elemental\n(Recarga: 20 s)",
-   "link": "Condición: Atacar a un objetivo aturdido\nEfecto de habilidad: Si el monstruito Guardián de El Dorado está equipado, aparece cuando se cumple su requisito de aparición. Libera una energía feroz contra el enemigo, lo que inflige Daño de tierra y aplica un efecto adicional.\n\n[Requisito de aparición]\nAtacar a un objetivo aturdido\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 200 %\nRecarga: 5 s\n\n[Efecto adicional]\n30 % de potenciador de daño recibido por debilidad elemental (5 s)\nTasa de daño: 200%\nTiempo de reaparición: 5 s"
+   "efecto de rango": "Daño de fuego de habilidad especial +11.55 % al atacar con una habilidad especial de fuego",
+   "link": "Condición: Usar una habilidad de cambio\nEfecto de habilidad: Si el monstruito Demonio está equipado, aparece cuando se cumple su requisito de aparición. Lanza un tótem contra el suelo, lo que inflige Daño de fuego. A continuación, se sube al tótem y aplica efectos adicionales que lanzan al enemigo por los aires.\n\n[Requisito de aparición]\nUsar una habilidad de cambio\nUsar una habilidad suprema\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efectos adicionales]\nDuración del tótem (10 s)\nOtorga Superarmadura al personaje\n15 % de potenciador de daño recibido por debilidad elemental\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
   },
   {
-   "id": "secuaz_de_piedra",
-   "nombre": "Secuaz de piedra",
-   "nro": 40,
-   "region": "Varhine",
+   "id": "dragon_croco",
+   "nombre": "Dragon croco",
+   "nro": 157,
+   "region": "Muwon",
    "tipo": "normal",
-   "efecto de rango": "Daño de tierra del ataque +11 % al atacar con debilidad elemental",
-   "link": "Condición: Usar una habilidad de cambio\nEfecto de habilidad: Si el monstruito Secuaz de piedra está equipado, aparece cuando se cumple su requisito de aparición. Libera energía contra el enemigo, lo que inflige Daño de tierra y aplica un efecto adicional.\n\n[Requisito de aparición]\nUsar una habilidad de cambio\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n5 % Reducción de RES a Tierra (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
-  },
-  {
-   "id": "secuaz_dorado",
-   "nombre": "Secuaz dorado",
-   "nro": 41,
-   "region": "Varhine",
-   "tipo": "normal",
-   "efecto de rango": "Daño de neutralización de ataque +11.55 % al atacar con debilidad elemental",
-   "link": "Condición: Usar una habilidad de cambio\nEfecto de habilidad: Si el monstruito Secuaz dorado está equipado, aparece con una postura defensiva cuando se cumple su requisito de aparición. Otorga un efecto adicional a los aliados cercanos.\n\n[Requisito de aparición]\nUsar una habilidad de cambio\n\n[Información de aparición]\nRecarga: 15 s\n\n[Efecto adicional]\nOtorga Superarmadura al personaje (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
-  },
-  {
-   "id": "guerrero_orco",
-   "nombre": "Guerrero orco",
-   "nro": 42,
-   "region": "Varhine",
-   "tipo": "normal",
-   "efecto de rango": "Daño físico +6.25 % contra enemigos normales\n(Recarga: 20 segundos)"
-  },
-  {
-   "id": "secuaz_orco_rosa",
-   "nombre": "Secuaz orco rosa",
-   "nro": 43,
-   "region": "Varhine",
-   "tipo": "normal",
-   "efecto de rango": "Daño físico +6.57 % contra enemigos normales\n(Recarga: 20 segundos)"
-  },
-  {
-   "id": "asaltante_orco",
-   "nombre": "Asaltante orco",
-   "nro": 44,
-   "region": "Varhine",
-   "tipo": "normal",
-   "efecto de rango": "Índice de crítico +6.25 % contra enemigos normales\n(Recarga: 20 s)"
-  },
-  {
-   "id": "dragon_petreo",
-   "nombre": "Dragon petreo",
-   "nro": 45,
-   "region": "Varhine",
-   "tipo": "normal",
-   "efecto de rango": "Daño crítico +6.25 % durante 5 segundos al recibir 10 golpes"
-  },
-  {
-   "id": "dragon_ermitano_hojudo",
-   "nombre": "Dragon ermitaño hojudo",
-   "nro": 46,
-   "region": "Varhine",
-   "tipo": "normal",
-   "efecto de rango": "Daño crítico +6.57 % durante 5 segundos al recibir 10 golpes"
-  },
-  {
-   "id": "dragon_penasco",
-   "nombre": "Dragon peñasco",
-   "nro": 47,
-   "region": "Varhine",
-   "tipo": "normal",
-   "efecto de rango": "Daño de habilidad especial +6.25 % durante 5 segundos al recibir 10 golpes"
-  },
-  {
-   "id": "dragon_ermitano_vikingo",
-   "nombre": "Dragon ermitaño vikingo",
-   "nro": 48,
-   "region": "Varhine",
-   "tipo": "normal",
-   "efecto de rango": "Daño de habilidad especial +6.57 % durante 5 segundos al recibir 10 golpes"
-  },
-  {
-   "id": "trol",
-   "nombre": "Trol",
-   "nro": 49,
-   "region": "Varhine",
-   "tipo": "normal",
-   "efecto de rango": "Daño de neutralización de habilidad suprema +6.25 %"
-  },
-  {
-   "id": "trol_danino",
-   "nombre": "Trol dañino",
-   "nro": 50,
-   "region": "Varhine",
-   "tipo": "normal",
-   "efecto de rango": "Daño de neutralización de habilidad suprema +6.57 %"
-  },
-  {
-   "id": "urgash",
-   "nombre": "Urgash",
-   "nro": 51,
-   "region": "Varhine",
-   "tipo": "normal",
-   "efecto de rango": "Daño de debilidad elemental de habilidad suprema +8 %",
-   "link": "Condición: Cuando se activa una ráfaga\nEfecto de habilidad: Si el monstruito Urgash está equipado, aparece cuando se cumple su requisito de aparición. Salta hacia el enemigo y lo golpea en numerosas ocasiones, lo que inflige Daño físico.\n\n[Requisito de aparición]\nCuando se activa una ráfaga\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 200 %\nRecarga: 5 s\nTasa de daño: 200%\nTiempo de reaparición: 5 s"
-  },
-  {
-   "id": "lobo",
-   "nombre": "Lobo",
-   "nro": 52,
-   "region": "Varhine",
-   "tipo": "normal",
-   "efecto de rango": "Daño físico +6.25 % durante 5 segundos al asestar un golpe crítico"
-  },
-  {
-   "id": "lobo_albino",
-   "nombre": "Lobo albino",
-   "nro": 53,
-   "region": "Varhine",
-   "tipo": "normal",
-   "efecto de rango": "Daño físico +6.57 % durante 5 segundos al asestar un golpe crítico"
-  },
-  {
-   "id": "lobomoth",
-   "nombre": "Lobomoth",
-   "nro": 54,
-   "region": "Varhine",
-   "tipo": "normal",
-   "efecto de rango": "Daño de contención +8 % durante 10 segundos al asestar un golpe crítico",
-   "link": "Condición: Impactar con un ataque\nEfecto de habilidad: Si el monstruito Lobomoth está equipado, aparece cuando se cumple su requisito de aparición. Salta hacia el enemigo y ruge, lo que inflige Daño físico a los objetivos cercanos.\n\n[Requisito de aparición]\nImpactar con un ataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
-  },
-  {
-   "id": "scar",
-   "nombre": "Scar",
-   "nro": 55,
-   "region": "Varhine",
-   "tipo": "normal",
-   "efecto de rango": "Daño +8 % contra los jefes enemigos durante 5 segundos al asestar un golpe crítico",
-   "link": "Condición: Asestar un golpe crítico\nEfecto de habilidad: Si el monstruito Scar está equipado, aparece cuando se cumple su requisito de aparición. Carga contra el enemigo con golpes consecutivos rápidos y libera un alma de lobo que inflige Daño oscuro.\n\n[Requisito de aparición]\nAsestar un golpe crítico\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
-  },
-  {
-   "id": "lobo_gelido",
-   "nombre": "Lobo gelido",
-   "nro": 56,
-   "region": "Varhine",
-   "tipo": "normal",
-   "efecto de rango": "Daño de habilidad especial +8.4 % durante 10 segundos al asestar un golpe crítico",
-   "link": "Condición: Asestar un golpe crítico\nEfecto de habilidad: Si el monstruito Lobo gélido está equipado, aparece cuando se cumple su requisito de aparición. Emerge de un salto de una grieta del Vacío y ataca al enemigo. A continuación, le asesta varios tajos con una espada imbuida de energía del Vacío, lo que inflige Daño oscuro y lanza al enemigo por los aires.\n\n[Requisito de aparición]\nAsestar un golpe crítico\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+   "efecto de rango": "DEF +4,69% durante 5s al atacar a enemigos normales 10 veces"
   },
   {
    "id": "dragon_ermitano",
@@ -1292,497 +1177,36 @@
    "efecto de rango": "Daño de ataque básico +6.25 % durante 5 segundos al recibir 10 golpes"
   },
   {
-   "id": "cosechador",
-   "nombre": "Cosechador",
-   "nro": 60,
+   "id": "dragon_ermitano_hojudo",
+   "nombre": "Dragon ermitaño hojudo",
+   "nro": 46,
    "region": "Varhine",
    "tipo": "normal",
-   "efecto de rango": "Índice de crítico +6.25 % durante 5 s al recibir un impacto\n(Recarga: 20 s)"
+   "efecto de rango": "Daño crítico +6.57 % durante 5 segundos al recibir 10 golpes"
   },
   {
-   "id": "ejecutor",
-   "nombre": "Ejecutor",
-   "nro": 61,
+   "id": "dragon_ermitano_vikingo",
+   "nombre": "Dragon ermitaño vikingo",
+   "nro": 48,
    "region": "Varhine",
    "tipo": "normal",
-   "efecto de rango": "DEF +4.69 % durante 5 s al recibir un impacto\n(Recarga: 20 s)"
+   "efecto de rango": "Daño de habilidad especial +6.57 % durante 5 segundos al recibir 10 golpes"
   },
   {
-   "id": "fraile_del_vacio",
-   "nombre": "Fraile del vacio",
-   "nro": 62,
+   "id": "dragon_penasco",
+   "nombre": "Dragon peñasco",
+   "nro": 47,
    "region": "Varhine",
    "tipo": "normal",
-   "efecto de rango": "Daño de debilidad elemental +6.25 % durante 5 segundos al recibir un impacto\n(Recarga: 20 segundos)"
+   "efecto de rango": "Daño de habilidad especial +6.25 % durante 5 segundos al recibir 10 golpes"
   },
   {
-   "id": "sombra_del_monje",
-   "nombre": "Sombra del monje",
-   "nro": 63,
+   "id": "dragon_petreo",
+   "nombre": "Dragon petreo",
+   "nro": 45,
    "region": "Varhine",
    "tipo": "normal",
-   "efecto de rango": "Daño de debilidad elemental +6.57 % durante 5 segundos al recibir un impacto\n(Recarga: 20 segundos)"
-  },
-  {
-   "id": "vectus",
-   "nombre": "Vectus",
-   "nro": 64,
-   "region": "Varhine",
-   "tipo": "normal",
-   "efecto de rango": "ATQ +4 % durante 10 segundos al recibir un impacto\n(Recarga: 20 s)",
-   "link": "Condición: Asestar un golpe crítico\nEfecto de habilidad: Si el monstruito Vectus está equipado, aparece cuando se cumple su requisito de aparición. Invoca una corona de espinas imbuida de energía del Vacío y la detona, lo que inflige Daño oscuro y lanza al enemigo por los aires.\n\n[Requisito de aparición]\nAsestar un golpe crítico\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
-  },
-  {
-   "id": "cimatauro",
-   "nombre": "Cimatauro",
-   "nro": 65,
-   "region": "Varhine",
-   "tipo": "normal",
-   "efecto de rango": "Daño crítico +11 % contra jefes enemigos aturdidos",
-   "link": "Condición: Usar una habilidad de cambio\nEfecto de habilidad: Si el monstruito Cimatauro está equipado, aparece cuando se cumple su requisito de aparición. Lanza llamas contra el enemigo, lo que inflige Daño de fuego y aplica un efecto adicional.\n\n[Requisito de aparición]\nUsar una habilidad de cambio\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n5 % Reducción de RES a Fuego (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nRES Fuego -5% (5s)"
-  },
-  {
-   "id": "trol_azulado",
-   "nombre": "Trol azulado",
-   "nro": 66,
-   "region": "Varhine",
-   "tipo": "normal",
-   "efecto de rango": "Daño de fuego +11.55 % contra jefes enemigos aturdidos",
-   "link": "Condición: Usar una habilidad de cambio\nEfecto de habilidad: Si el monstruito Trol azulado está equipado, aparece cuando se cumple su requisito de aparición. Golpea al enemigo dos veces con su hacha, lo que inflige Daño de fuego y lo lanza por los aires.\n\n[Requisito de aparición]\nUsar una habilidad de cambio\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n10 % Reducción de RES a Fuego (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nRES Fuego -10% (5s)"
-  },
-  {
-   "id": "amon",
-   "nombre": "Amon",
-   "nro": 67,
-   "region": "Varhine",
-   "tipo": "normal",
-   "efecto de rango": "El índice de crítico de todos los compañeros +11 % durante 10 segundos al atacar a un jefe enemigo 10 veces",
-   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Amón está equipado, aparece cuando se cumple su requisito de aparición. Salta hacia el enemigo y asesta un golpe con la espada, lo que inflige Daño oscuro, aplica un efecto adicional y lanza al enemigo por los aires.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n5 % de potenciador de daño recibido por debilidad elemental(5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
-  },
-  {
-   "id": "sombra_de_amon",
-   "nombre": "Sombra de amon",
-   "nro": 68,
-   "region": "Varhine",
-   "tipo": "normal",
-   "efecto de rango": "Índice de crítico de todos los compañeros +11.55 % durante 10 s al usar un contrataque con evasión",
-   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Sombra de Amón está equipado, aparece cuando se cumple su requisito de aparición. Asesta tajos al enemigo con sus espadas dobles. A continuación, salta y asesta un golpe descendente, lo que inflige Daño oscuro, aplica un efecto adicional y lanza al enemigo por los aires.\n\n[Requisito de aparición]\nUsar una habilidad especial\nImpactar con una habilidad suprema\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n15 % de potenciador de daño recibido por debilidad elemental (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nDaño elemental débil recibido +15% (5s)"
-  },
-  {
-   "id": "gorrik",
-   "nombre": "Gorrik",
-   "nro": 69,
-   "region": "Serenia",
-   "tipo": "normal",
-   "efecto de rango": "Recupera un 2.4 % del máximo de PS al ejecutar 10 ataques básicos",
-   "link": "Condición: Impactar con un ataque\nEfecto de habilidad: Si el monstruito Gorrik está equipado, aparece cuando se cumple su requisito de aparición. Salta hacia el enemigo y lo ataca. A continuación, asesta dos golpes con la espada, lo que inflige Daño físico.\n\n[Requisito de aparición]\nImpactar con un ataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
-  },
-  {
-   "id": "baba_de_hielo",
-   "nombre": "Baba de hielo",
-   "nro": 70,
-   "region": "Serenia",
-   "tipo": "normal",
-   "efecto de rango": "Daño de debilidad elemental +6.25 % contra enemigos de hielo"
-  },
-  {
-   "id": "baba_triston",
-   "nombre": "Baba triston",
-   "nro": 71,
-   "region": "Serenia",
-   "tipo": "normal",
-   "efecto de rango": "Daño crítico contra enemigos físicos +6.57 %"
-  },
-  {
-   "id": "baba_de_fuego",
-   "nombre": "Baba de fuego",
-   "nro": 72,
-   "region": "Serenia",
-   "tipo": "normal",
-   "efecto de rango": "Daño de debilidad elemental +6.25 % contra enemigos de fuego"
-  },
-  {
-   "id": "reina_baba",
-   "nombre": "Reina baba",
-   "nro": 73,
-   "region": "Serenia",
-   "tipo": "normal",
-   "efecto de rango": "Daño físico +8 % durante 5 segundos al atacar a un enemigo físico",
-   "link": "Condición: Usar evasión de contrataque\nEfecto de habilidad: Si el monstruito Reina baba está equipado, aparece cuando se cumple su requisito de aparición. Golpea al enemigo, lo que inflige Daño físico y lanza al enemigo por los aires.\n\n[Requisito de aparición]\nUsar evasión de contrataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 100 %\nRecarga: 5 s\nTasa de daño: 100%\nTiempo de reaparición: 5 s"
-  },
-  {
-   "id": "emperatriz_baba",
-   "nombre": "Emperatriz baba",
-   "nro": 74,
-   "region": "Serenia",
-   "tipo": "normal",
-   "efecto de rango": "ATQ +4.2 % durante 10 segundos al atacar a enemigos físicos\n(Recarga: 20 segundos)",
-   "link": "Condición: Usar evasión de contrataque\nEfecto de habilidad: Si el monstruito Emperatriz baba está equipado, aparece cuando se cumple su requisito de aparición. Asesta una ráfaga de puñetazos a gran velocidad contra el enemigo, lo que inflige Daño físico y aplica un efecto adicional que lanza al enemigo por los aires.\n\n[Requisito de aparición]\nUsar evasión de contrataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 100 %\nRecarga: 5 s\n\n[Efecto adicional]\n15 % de reducción de RES a neutralización (10 s)\nTasa de daño: 100%\nTiempo de reaparición: 5 s"
-  },
-  {
-   "id": "aracnida",
-   "nombre": "Aracnida",
-   "nro": 75,
-   "region": "Serenia",
-   "tipo": "normal",
-   "efecto de rango": "DEF +4.69 % durante 5 segundos al derrotar a 10 enemigos"
-  },
-  {
-   "id": "boscaracnida",
-   "nombre": "Boscaracnida",
-   "nro": 76,
-   "region": "Serenia",
-   "tipo": "normal",
-   "efecto de rango": "Daño +6.25 % contra los enemigos normales durante 5 segundos al derrotar a 10 enemigos."
-  },
-  {
-   "id": "arani_explorador",
-   "nombre": "Arañi explorador",
-   "nro": 77,
-   "region": "Serenia",
-   "tipo": "normal",
-   "efecto de rango": "Daño +6.57 % contra los enemigos normales durante 5 segundos al derrotar a 10 enemigos."
-  },
-  {
-   "id": "montarana",
-   "nombre": "Montaraña",
-   "nro": 78,
-   "region": "Serenia",
-   "tipo": "normal",
-   "efecto de rango": "Daño crítico +6.25 % durante 5 segundos al derrotar a 10 enemigos"
-  },
-  {
-   "id": "aranuca",
-   "nombre": "Arañuca",
-   "nro": 79,
-   "region": "Serenia",
-   "tipo": "normal",
-   "efecto de rango": "Daño de tierra +8 % durante 10 segundos al derrotar a 10 enemigos",
-   "link": "Condición: Usar un contrataque aéreo\nEfecto de habilidad: Si el monstruito Arañuca está equipado, aparece cuando se cumple su requisito de aparición. Lanza seda de araña contra el enemigo, lo que inflige Daño de tierra y aplica un efecto adicional.\n\n[Requisito de aparición]\nUsar un contrataque aéreo\nUsar evasión de contrataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 100 %\nRecarga: 5 s\n\n[Efecto adicional]\n30 % de reducción de velocidad de movimiento (10 s)\nTasa de daño: 100%\nTiempo de reaparición: 5 s\nVelocidad de movimiento -30% (10s)"
-  },
-  {
-   "id": "padupa_verde",
-   "nombre": "Padupa verde",
-   "nro": 80,
-   "region": "Serenia",
-   "tipo": "normal",
-   "efecto de rango": "DEF +4.2 % durante 10 s al derrotar a 10 enemigos",
-   "link": "Condición: Usar un contrataque aéreo\nEfecto de habilidad: Si el monstruito Padupa verde está equipado, aparece cuando se cumple su requisito de aparición. Lanza seda de araña contra el enemigo mientras está suspendido en el aire, lo que inflige Daño de tierra y aplica un efecto adicional.\n\n[Requisito de aparición]\nUsar un contrataque aéreo\nUsar evasión de contrataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 100 %\nRecarga: 5 s\n\n[Efecto adicional]\n50 % de reducción de velocidad de movimiento (10 s)\nTasa de daño: 100%\nTiempo de reaparición: 5 s\nVelocidad de movimiento -50% (10s)"
-  },
-  {
-   "id": "gargola",
-   "nombre": "Gargola",
-   "nro": 81,
-   "region": "Serenia",
-   "tipo": "normal",
-   "efecto de rango": "DEF del objetivo -4.69 % durante 5 s al usar un contrataque aéreo"
-  },
-  {
-   "id": "gargola_herbosa",
-   "nombre": "Gargola herbosa",
-   "nro": 82,
-   "region": "Serenia",
-   "tipo": "normal",
-   "efecto de rango": "Daño físico de contraataque aéreo +6.25 %"
-  },
-  {
-   "id": "gargola_de_barro",
-   "nombre": "Gargola de barro",
-   "nro": 83,
-   "region": "Serenia",
-   "tipo": "normal",
-   "efecto de rango": "Daño físico de contraataque aéreo +6.57 %"
-  },
-  {
-   "id": "silfo",
-   "nombre": "Silfo",
-   "nro": 84,
-   "region": "Serenia",
-   "tipo": "normal",
-   "efecto de rango": "Daño de tierra +6.25 % contra objetivos aéreos"
-  },
-  {
-   "id": "vampi",
-   "nombre": "Vampi",
-   "nro": 85,
-   "region": "Serenia",
-   "tipo": "normal",
-   "efecto de rango": "Daño de tierra +6.57 % contra objetivos aéreos"
-  },
-  {
-   "id": "silfo_lenoso",
-   "nombre": "Silfo leñoso",
-   "nro": 86,
-   "region": "Serenia",
-   "tipo": "normal",
-   "efecto de rango": "Daño crítico +6.25 % contra objetivos aéreos"
-  },
-  {
-   "id": "silfo_sanador",
-   "nombre": "Silfo sanador",
-   "nro": 87,
-   "region": "Serenia",
-   "tipo": "normal",
-   "efecto de rango": "Daño de hielo +6.25 % contra objetivos aéreos"
-  },
-  {
-   "id": "silfo_lenoso_jefe",
-   "nombre": "Silfo leñoso jefe",
-   "nro": 88,
-   "region": "Serenia",
-   "tipo": "normal",
-   "efecto de rango": "Índice de crítico +6.25 % contra objetivos aéreos"
-  },
-  {
-   "id": "vampi_de_luna_llena",
-   "nombre": "Vampi de luna llena",
-   "nro": 89,
-   "region": "Serenia",
-   "tipo": "normal",
-   "efecto de rango": "Índice de crítico +6.57 % contra objetivos aéreos"
-  },
-  {
-   "id": "secuaz_de_hielo",
-   "nombre": "Secuaz de hielo",
-   "nro": 90,
-   "region": "Serenia",
-   "tipo": "normal",
-   "efecto de rango": "Índice de crítico de ataque de debilidad elemental +11 %",
-   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Secuaz de hielo está equipado, aparece cuando se cumple su requisito de aparición. Se pone a dar vueltas y lanza fragmentos de hielo en múltiples ocasiones, lo que inflige Daño de hielo y aplica efectos adicionales.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efectos adicionales]\n5 % de aflicción de hielo (5 s)\nCongelación (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
-  },
-  {
-   "id": "minotauro_de_las_llanuras",
-   "nombre": "Minotauro de las llanuras",
-   "nro": 91,
-   "region": "Serenia",
-   "tipo": "normal",
-   "efecto de rango": "Daño de viento +11 % contra jefes enemigos aturdidos",
-   "link": "Condición: Usar una habilidad de cambio\nEfecto de habilidad: Si el monstruito Minotauro de las llanuras está equipado, aparece cuando se cumple su requisito de aparición. Blande su hacha con agresividad, lo que inflige Daño de viento y genera un torbellino que ataca al enemigo y aplica un efecto adicional.\n\n[Requisito de aparición]\nUsar una habilidad de cambio\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n5 % Reducción de RES a Viento (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nRES Viento -5% (5s)"
-  },
-  {
-   "id": "asaltante_cuchara",
-   "nombre": "Asaltante cuchara",
-   "nro": 92,
-   "region": "Serenia",
-   "tipo": "normal",
-   "efecto de rango": "RES al rayo del objetivo -11 % durante 5 segundos al atacar con debilidad elemental",
-   "link": "Condición: Cuando se agota toda la resistencia\nEfecto de habilidad: Si el monstruito Asaltante cuchara está equipado, aparece cuando se cumple su requisito de aparición. Anima a los aliados con movimientos deslumbrantes y otorga un efecto adicional beneficioso.\n\n[Requisito de aparición]\nCuando se agota toda la resistencia\n\n[Información de aparición]\nRecarga: 300 s\n\n[Efecto adicional]\nRecupera 40 de resistencia\nTasa de daño: 0%\nTiempo de reaparición: 300 s\nBaja resist. neutral."
-  },
-  {
-   "id": "lechona",
-   "nombre": "Lechona",
-   "nro": 93,
-   "region": "Serenia",
-   "tipo": "normal",
-   "efecto de rango": "Daño de rayo +11.55 % durante 10 segundos al atacar con debilidad elemental",
-   "link": "Condición: Cuando se agota toda la resistencia\nEfecto de habilidad: Si el monstruito Lechona está equipado, aparece cuando se cumple su requisito de aparición. Anima a los aliados con movimientos deslumbrantes y otorga un efecto adicional beneficioso.\n\n[Requisito de aparición]\nCuando se agota toda la resistencia\n\n[Información de aparición]\nRecarga: 300 s\n\n[Efecto adicional]\nRecupera 80 de resistencia\nTasa de daño: 0%\nTiempo de reaparición: 300 s\nBaja resist. neutral."
-  },
-  {
-   "id": "avardan",
-   "nombre": "Avardan",
-   "nro": 94,
-   "region": "Serenia",
-   "tipo": "normal",
-   "efecto de rango": "Daño de habilidad suprema de todos los compañeros de grupo +11 % durante 10 s al recibir un impacto de un jefe enemigo",
-   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Avardan está equipado, aparece cuando se cumple su requisito de aparición. Impacta contra el enemigo con su cuerpo, lo que inflige Daño de tierra y aplica efectos adicionales que lanzan al enemigo por los aires.\n\n[Requisito de aparición]\nUsar una habilidad especial\nImpactar con una habilidad suprema\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efectos adicionales]\n10 % de reducción de RES a la tierra (5 s)\n15 % de reducción de RES a neutralización (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nRES Tierra -10% (5s)\nRES Neutralización -15% (5s)"
-  },
-  {
-   "id": "mana_de_avardan",
-   "nombre": "Mana de avardan",
-   "nro": 95,
-   "region": "Serenia",
-   "tipo": "normal",
-   "efecto de rango": "Restablece un 3.47 % de PS para todos los miembros del equipo al atacar a un jefe enemigo aturdido\n(Recarga: 10 segundos)",
-   "link": "Condición: Atacar a un objetivo aturdido\nEfecto de habilidad: Si el monstruito Maná de Avardan está equipado, aparece cuando se cumple su requisito de aparición. Libera energía terrestre contra el enemigo, lo que inflige Daño de tierra y aplica un efecto adicional.\n\n[Requisito de aparición]\nAtacar a un objetivo aturdido\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 200 %\nRecarga: 5 s\n\n[Efecto adicional]\n30 % de potenciador de daño recibido por debilidad elemental (5 s)\nTasa de daño: 200%\nTiempo de reaparición: 5 s"
-  },
-  {
-   "id": "junquito_espectral",
-   "nombre": "Junquito espectral",
-   "nro": 96,
-   "region": "Surah",
-   "tipo": "normal",
-   "efecto de rango": "Daño crítico de habilidad de cambio +6.25 %"
-  },
-  {
-   "id": "junco_espectral_sagrado",
-   "nombre": "Junco espectral sagrado",
-   "nro": 97,
-   "region": "Surah",
-   "tipo": "normal",
-   "efecto de rango": "Daño crítico de habilidad de cambio +6.57 %"
-  },
-  {
-   "id": "junco_espectral",
-   "nombre": "Junco espectral",
-   "nro": 98,
-   "region": "Surah",
-   "tipo": "normal",
-   "efecto de rango": "Índice de crítico de habilidad de cambio +6.25 %"
-  },
-  {
-   "id": "junco_espectral_de_maleza",
-   "nombre": "Junco espectral de maleza",
-   "nro": 99,
-   "region": "Surah",
-   "tipo": "normal",
-   "efecto de rango": "Daño de hielo +6.57 % contra jefes enemigos aturdidos"
-  },
-  {
-   "id": "kkaebi_azul",
-   "nombre": "Kkaebi azul",
-   "nro": 100,
-   "region": "Surah",
-   "tipo": "normal",
-   "efecto de rango": "Daño crítico de habilidad suprema +6.25 %"
-  },
-  {
-   "id": "kkaebi_verde",
-   "nombre": "Kkaebi verde",
-   "nro": 101,
-   "region": "Surah",
-   "tipo": "normal",
-   "efecto de rango": "Daño de fuego de habilidad suprema +6.25 %"
-  },
-  {
-   "id": "jefe_espectral",
-   "nombre": "Jefe espectral",
-   "nro": 102,
-   "region": "Surah",
-   "tipo": "normal",
-   "efecto de rango": "Daño +6.25 % contra los enemigos normales durante 5 segundos al usar la habilidad suprema"
-  },
-  {
-   "id": "semilla_de_odong",
-   "nombre": "Semilla de odong",
-   "nro": 103,
-   "region": "Surah",
-   "tipo": "normal",
-   "efecto de rango": "Daño de tierra de habilidad de cambio +6.25 %"
-  },
-  {
-   "id": "odong",
-   "nombre": "Odong",
-   "nro": 104,
-   "region": "Surah",
-   "tipo": "normal",
-   "efecto de rango": "ATQ de habilidad de cambio +5.5 %",
-   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Odong está equipado, aparece cuando se cumple su requisito de aparición. Envuelve al enemigo en raíces de árbol, lo que inflige Daño de tierra y aplica un efecto adicional.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\nGrilletes (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nAtadura (5s)"
-  },
-  {
-   "id": "odong_del_arce",
-   "nombre": "Odong del arce",
-   "nro": 105,
-   "region": "Surah",
-   "tipo": "normal",
-   "efecto de rango": "ATQ de habilidad de cambio +5.78 %",
-   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Odong del arce está equipado, aparece cuando se cumple su requisito de aparición. Ata al enemigo con sus raíces de árbol y genera una zona venenosa letal, lo que inflige Daño de tierra y aplica efectos adicionales.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efectos adicionales]\n10 % Reducción de RES a Tierra (5 s)\nGrilletes (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nRES Tierra -10% (5s)\nAtadura (5s)"
-  },
-  {
-   "id": "youkai_arboreo",
-   "nombre": "Youkai arboreo",
-   "nro": 106,
-   "region": "Surah",
-   "tipo": "normal",
-   "efecto de rango": "Daño de fuego de habilidad de cambio +6.25 %"
-  },
-  {
-   "id": "arremetida",
-   "nombre": "Arremetida",
-   "nro": 107,
-   "region": "Surah",
-   "tipo": "normal",
-   "efecto de rango": "Daño de fuego de habilidad de cambio +6.57 %"
-  },
-  {
-   "id": "coneji",
-   "nombre": "Coneji",
-   "nro": 108,
-   "region": "Surah",
-   "tipo": "normal",
-   "efecto de rango": "Daño físico +6.25 % durante 5 s al usar un contrataque con evasión"
-  },
-  {
-   "id": "coneji_enmascarado",
-   "nombre": "Coneji enmascarado",
-   "nro": 109,
-   "region": "Surah",
-   "tipo": "normal",
-   "efecto de rango": "Daño físico +6.57 % durante 5 s al usar una evasión de contrataque"
-  },
-  {
-   "id": "mapachi",
-   "nombre": "Mapachi",
-   "nro": 110,
-   "region": "Surah",
-   "tipo": "normal",
-   "efecto de rango": "RES a físico del objetivo -6.25 % durante 5 s al usar un contrataque con evasión"
-  },
-  {
-   "id": "mapachi_enmascarado",
-   "nombre": "Mapachi enmascarado",
-   "nro": 111,
-   "region": "Surah",
-   "tipo": "normal",
-   "efecto de rango": "RES a físico del objetivo -6.57 % durante 5 s al usar un contrataque con evasión"
-  },
-  {
-   "id": "espiritu_de_batalla",
-   "nombre": "Espiritu de batalla",
-   "nro": 112,
-   "region": "Surah",
-   "tipo": "normal",
-   "efecto de rango": "Daño de fuego +6.25 % contra jefes enemigos"
-  },
-  {
-   "id": "espectro_blanco",
-   "nombre": "Espectro blanco",
-   "nro": 113,
-   "region": "Surah",
-   "tipo": "normal",
-   "efecto de rango": "Daño de fuego +6.57 % contra jefes enemigos"
-  },
-  {
-   "id": "mascara_sombria",
-   "nombre": "Mascara sombria",
-   "nro": 114,
-   "region": "Surah",
-   "tipo": "normal",
-   "efecto de rango": "ATQ del objetivo +4 % durante 10 s al atacar a un jefe enemigo\n(Recarga: 20 s)",
-   "link": "Condición: Impactar con un ataque\nEfecto de habilidad: Si el monstruito Máscara sombría está equipado, aparece cuando se cumple su requisito de aparición. Salta hacia el enemigo y luego lo golpea en numerosas ocasiones, lo que inflige Daño de fuego.\n\n[Requisito de aparición]\nImpactar con un ataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
-  },
-  {
-   "id": "mascara_cenicienta",
-   "nombre": "Mascara cenicienta",
-   "nro": 115,
-   "region": "Surah",
-   "tipo": "normal",
-   "efecto de rango": "ATQ del objetivo -4 % durante 10 s al atacar a un jefe enemigo\n(Recarga: 20 s)",
-   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Máscara cenicienta está equipado, aparece cuando se cumple su requisito de aparición. Dispara una bola de fuego hacia el enemigo, lo que inflige Daño de fuego, genera zonas elementales y aplica efectos adicionales.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efectos adicionales]\nDuración de la zona elemental (5 s)\n3 % Reducción de RES a Fuego\n3 % Reducción de RES a Tierra\n3 % Reducción de RES a Hielo\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
-  },
-  {
-   "id": "tortugui",
-   "nombre": "Tortugui",
-   "nro": 116,
-   "region": "Surah",
-   "tipo": "normal",
-   "efecto de rango": "Daño de habilidad de apoyo de todos los compañeros de grupo +6.25 % durante 5 s al recibir un impacto de un jefe enemigo"
-  },
-  {
-   "id": "argenteo",
-   "nombre": "Argenteo",
-   "nro": 117,
-   "region": "Surah",
-   "tipo": "normal",
-   "efecto de rango": "Daño de habilidad de apoyo de todos los compañeros de grupo +6.57 % durante 5 s al recibir un impacto de un jefe enemigo"
-  },
-  {
-   "id": "odong_de_la_cienaga",
-   "nombre": "Odong de la cienaga",
-   "nro": 118,
-   "region": "Surah",
-   "tipo": "normal",
-   "efecto de rango": "RES a la tierra del objetivo -8 % durante 10 s al usar una habilidad de cambio",
-   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Odong de la ciénaga está equipado, aparece cuando se cumple su requisito de aparición. Genera una zona venenosa letal, lo que inflige Daño de tierra y aplica un efecto adicional.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n3 % Reducción de RES a Tierra (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
+   "efecto de rango": "Daño crítico +6.25 % durante 5 segundos al recibir 10 golpes"
   },
   {
    "id": "duoxini",
@@ -1794,222 +1218,45 @@
    "link": "Condición: Usar una habilidad de cambio\nEfecto de habilidad: Si el monstruito Duoxini está equipado, aparece cuando se cumple su requisito de aparición. Impacta con su tótem contra el enemigo y a continuación atrae a los enemigos cercanos y provoca una explosión gigantesca, lo que inflige Daño de fuego y aplica efectos adicionales que lanzan al enemigo por los aires.\n\n[Requisito de aparición]\nUsar una habilidad de cambio\nUsar una habilidad suprema\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efectos adicionales]\n10 % de reducción de RES al fuego (5 s)\n15 % de reducción de RES a neutralización (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nRES Fuego -10% (5s)\nRES Neutralización -15% (5s)"
   },
   {
-   "id": "demonio",
-   "nombre": "Demonio",
-   "nro": 120,
-   "region": "Surah",
+   "id": "ejecutor",
+   "nombre": "Ejecutor",
+   "nro": 61,
+   "region": "Varhine",
    "tipo": "normal",
-   "efecto de rango": "Daño de fuego de habilidad especial +11.55 % al atacar con una habilidad especial de fuego",
-   "link": "Condición: Usar una habilidad de cambio\nEfecto de habilidad: Si el monstruito Demonio está equipado, aparece cuando se cumple su requisito de aparición. Lanza un tótem contra el suelo, lo que inflige Daño de fuego. A continuación, se sube al tótem y aplica efectos adicionales que lanzan al enemigo por los aires.\n\n[Requisito de aparición]\nUsar una habilidad de cambio\nUsar una habilidad suprema\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efectos adicionales]\nDuración del tótem (10 s)\nOtorga Superarmadura al personaje\n15 % de potenciador de daño recibido por debilidad elemental\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
+   "efecto de rango": "DEF +4.69 % durante 5 s al recibir un impacto\n(Recarga: 20 s)"
   },
   {
-   "id": "junco_espectral_negro",
-   "nombre": "Junco espectral negro",
-   "nro": 121,
-   "region": "Namryung",
+   "id": "el_mas_alla",
+   "nombre": "El mas alla",
+   "nro": 192,
+   "region": "Sector 3",
    "tipo": "normal",
-   "efecto de rango": "Daño de hielo +8 % contra jefes enemigos aturdidos",
-   "link": "Condición: Impactar con un ataque\nEfecto de habilidad: Si el monstruito Junco espectral negro está equipado, aparece cuando se cumple su requisito de aparición. Se convierte en un torbellino y ataca a los enemigos cercanos, lo que inflige Daño de agua y lanza al enemigo alcanzado por su último ataque descendiente por los aires.\n\n[Requisito de aparición]\nImpactar con un ataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+   "efecto de rango": "Probabilidad de crítico +11 % durante 10 s tras utilizar una Habilidad suprema"
   },
   {
-   "id": "coneji_ronin",
-   "nombre": "Coneji ronin",
-   "nro": 122,
-   "region": "Namryung",
+   "id": "emperatriz_baba",
+   "nombre": "Emperatriz baba",
+   "nro": 74,
+   "region": "Serenia",
    "tipo": "normal",
-   "efecto de rango": "Daño de viento +6.25 % durante 5 s al usar un contrataque con evasión"
+   "efecto de rango": "ATQ +4.2 % durante 10 segundos al atacar a enemigos físicos\n(Recarga: 20 segundos)",
+   "link": "Condición: Usar evasión de contrataque\nEfecto de habilidad: Si el monstruito Emperatriz baba está equipado, aparece cuando se cumple su requisito de aparición. Asesta una ráfaga de puñetazos a gran velocidad contra el enemigo, lo que inflige Daño físico y aplica un efecto adicional que lanza al enemigo por los aires.\n\n[Requisito de aparición]\nUsar evasión de contrataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 100 %\nRecarga: 5 s\n\n[Efecto adicional]\n15 % de reducción de RES a neutralización (10 s)\nTasa de daño: 100%\nTiempo de reaparición: 5 s"
   },
   {
-   "id": "coneji_blanqueador",
-   "nombre": "Coneji blanqueador",
-   "nro": 123,
-   "region": "Namryung",
-   "tipo": "normal",
-   "efecto de rango": "Daño de viento +6.57 % durante 5 s al usar un contrataque con evasión"
-  },
-  {
-   "id": "mapachi_ronin",
-   "nombre": "Mapachi ronin",
-   "nro": 124,
-   "region": "Namryung",
-   "tipo": "normal",
-   "efecto de rango": "Daño +6.25 % contra jefes enemigos durante 5 s al usar un contrataque con evasión"
-  },
-  {
-   "id": "mapachi_blanqueador",
-   "nombre": "Mapachi blanqueador",
-   "nro": 125,
-   "region": "Namryung",
-   "tipo": "normal",
-   "efecto de rango": "Daño +6.57 % contra jefes enemigos durante 5 s al usar un contrataque con evasión"
-  },
-  {
-   "id": "tortugui_ronin",
-   "nombre": "Tortugui ronin",
-   "nro": 126,
-   "region": "Namryung",
-   "tipo": "normal",
-   "efecto de rango": "Daño físico +6.25 % durante 5 s al recibir un impacto de un jefe enemigo\n(Recarga: 20 s)"
-  },
-  {
-   "id": "rana_saltarina",
-   "nombre": "Rana saltarina",
-   "nro": 127,
-   "region": "Namryung",
-   "tipo": "normal",
-   "efecto de rango": "Índice de crítico de contrataque aéreo +6.25 %"
-  },
-  {
-   "id": "rana_de_sal",
-   "nombre": "Rana de sal",
-   "nro": 128,
-   "region": "Namryung",
-   "tipo": "normal",
-   "efecto de rango": "Índice de crítico de contrataque aéreo +6.57 %"
-  },
-  {
-   "id": "rana_bestial",
-   "nombre": "Rana bestial",
-   "nro": 129,
-   "region": "Namryung",
-   "tipo": "normal",
-   "efecto de rango": "Daño crítico de contrataque aéreo +6.25 %"
-  },
-  {
-   "id": "borborg",
-   "nombre": "Borborg",
-   "nro": 130,
-   "region": "Namryung",
-   "tipo": "normal",
-   "efecto de rango": "DEF +6 % durante 5 s al atacar a un jefe enemigo 10 veces",
-   "link": "Condición: Impactar con un ataque\nEfecto de habilidad: Si el monstruito Borborg está equipado, aparece cuando se cumple su requisito de aparición. Gira rápidamente hacia el enemigo mientras ataca, lo que inflige Daño físico.\n\n[Requisito de aparición]\nImpactar con un ataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
-  },
-  {
-   "id": "saporo",
-   "nombre": "Saporo",
-   "nro": 131,
-   "region": "Namryung",
-   "tipo": "normal",
-   "efecto de rango": "DEF +6.3 % durante 5 s al atacar a un jefe enemigo 10 veces",
-   "link": "Condición: Impactar con un ataque de fuego\nEfecto de habilidad: Si el monstruito Saporo está equipado, aparece cuando se cumple su requisito de aparición. Ataca mientras gira rápidamente hacia el enemigo, lo que inflige Daño físico y aplica efectos adicionales.\n\n[Requisito de aparición]\nImpactar con un ataque de fuego\nImpactar con un ataque de hielo\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\n\n[Efectos adicionales]\n5 % Reducción de RES a Fuego (5 s)\n5 % Reducción de RES a Hielo (5 s)\nTasa de daño: 20%\nTiempo de reaparición: 15 s\nRES Fuego -5% (5s)"
-  },
-  {
-   "id": "rerepollo",
-   "nombre": "Rerepollo",
-   "nro": 132,
-   "region": "Namryung",
-   "tipo": "normal",
-   "efecto de rango": "Daño de tierra +6.25 % contra enemigos normales\n(Recarga: 20 s)"
-  },
-  {
-   "id": "kimkimchi",
-   "nombre": "Kimkimchi",
-   "nro": 133,
-   "region": "Namryung",
-   "tipo": "normal",
-   "efecto de rango": "Daño de tierra +6.57 % contra enemigos normales\n(Recarga: 20 s)"
-  },
-  {
-   "id": "mamaiz",
-   "nombre": "Mamaiz",
-   "nro": 134,
-   "region": "Namryung",
-   "tipo": "normal",
-   "efecto de rango": "Daño crítico +6.25 % contra enemigos normales\n(Recarga: 20 s)"
-  },
-  {
-   "id": "romamaiz",
-   "nombre": "Romamaiz",
-   "nro": 135,
-   "region": "Namryung",
-   "tipo": "normal",
-   "efecto de rango": "Daño crítico +6.57 % contra enemigos normales\n(Recarga: 20 s)"
-  },
-  {
-   "id": "flor_de_espino_retorcida",
-   "nombre": "Flor de espino retorcida",
-   "nro": 136,
-   "region": "Namryung",
-   "tipo": "normal",
-   "efecto de rango": "Daño de rayo +6.25 % al atacar a un enemigo de rayo 10 veces"
-  },
-  {
-   "id": "flor_de_sangre_retorcida",
-   "nombre": "Flor de sangre retorcida",
-   "nro": 137,
-   "region": "Namryung",
-   "tipo": "normal",
-   "efecto de rango": "RES al rayo del objetivo -6.25 % durante 5 s al atacar a un enemigo de rayo 5 veces\n(Recarga: 20 s)"
-  },
-  {
-   "id": "flor_de_sangre_magullada",
-   "nombre": "Flor de sangre magullada",
-   "nro": 138,
-   "region": "Namryung",
-   "tipo": "normal",
-   "efecto de rango": "RES al rayo del objetivo -6.57 % durante 5 s al atacar a un enemigo de rayo 5 veces"
-  },
-  {
-   "id": "manwol",
-   "nombre": "Manwol",
-   "nro": 139,
-   "region": "Namryung",
-   "tipo": "normal",
-   "efecto de rango": "Índice de crítico +11 % durante 5 s al usar una evasión de contrataque",
-   "link": "Condición: Impactar con un ataque de viento\nEfecto de habilidad: Si el monstruito Manwol está equipado, aparece cuando se cumple su requisito de aparición. Lanza plumas hacia delante y a continuación genera un torbellino que ataca al enemigo, inflige Daño de viento, lo atrae hacia sí, aplica un efecto adicional y lo lanza por los aires.\n\n[Requisito de aparición]\nImpactar con un ataque de viento\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\n\n[Efecto adicional]\n5 % de reducción de RES al viento (5 s)\nTasa de daño: 20%\nTiempo de reaparición: 15 s\nRES Viento -5% (5s)"
-  },
-  {
-   "id": "nokjung",
-   "nombre": "Nokjung",
-   "nro": 140,
-   "region": "Namryung",
-   "tipo": "normal",
-   "efecto de rango": "Índice de crítico +11.55 % durante 5 s al usar una evasión de contrataque",
-   "link": "Condición: Impactar con un ataque de viento\nEfecto de habilidad: Si el monstruito Nokjung está equipado, aparece cuando se cumple su requisito de aparición. Lanza plumas dos veces hacia delante para atacar al enemigo y a continuación carga contra él, lo que inflige Daño de viento y aplica un efecto adicional que lo lanza por los aires.\n\n[Requisito de aparición]\nImpactar con un ataque de viento\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\n\n[Efecto adicional]\n10 % Reducción de RES a Viento (5 s)\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
-  },
-  {
-   "id": "onsae",
-   "nombre": "Onsae",
-   "nro": 141,
-   "region": "Namryung",
-   "tipo": "normal",
-   "efecto de rango": "Daño crítico +11 % durante 5 s al asestar un golpe crítico con una habilidad suprema",
-   "link": "Condición: Impactar con un ataque de fuego\nEfecto de habilidad: Si el monstruito Onsae está equipado, aparece cuando se cumple su requisito de aparición. Gira en múltiples ocasiones hacia el enemigo, lo que inflige Daño de fuego y aplica un efecto adicional.\n\n[Requisito de aparición]\nImpactar con un ataque de fuego\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\n\n[Efecto adicional]\n5 % Reducción de RES a Fuego (5 s)\nTasa de daño: 20%\nTiempo de reaparición: 15 s\nRES Fuego -5% (5s)"
-  },
-  {
-   "id": "ceniza",
-   "nombre": "Ceniza",
-   "nro": 142,
-   "region": "Namryung",
-   "tipo": "normal",
-   "efecto de rango": "Daño crítico +11.55 % durante 5 s al asestar un golpe crítico con una habilidad suprema",
-   "link": "Condición: Impactar con un ataque de fuego\nEfecto de habilidad: Si el monstruito Ceniza está equipado, aparece cuando se cumple su requisito de aparición. Escupe fuego contra el enemigo, lo que inflige Daño de fuego y aplica un efecto adicional.\n\n[Requisito de aparición]\nImpactar con un ataque de fuego\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\n\n[Efecto adicional]\n10 % Reducción de RES a Fuego (5 s)\nTasa de daño: 20%\nTiempo de reaparición: 15 s\nRES Fuego -10% (5s)"
-  },
-  {
-   "id": "hanul",
-   "nombre": "Hanul",
-   "nro": 143,
-   "region": "Namryung",
-   "tipo": "normal",
-   "efecto de rango": "Daño de habilidad de cambio de todos los compañeros de grupo +11 % durante 10 segundos al asestar un golpe crítico contra un jefe enemigo",
-   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Hanul está equipado, aparece cuando se cumple su requisito de aparición. Salta hacia el enemigo y lo golpea con el pie envuelto en rayos, lo que inflige Daño de rayo y aplica efectos adicionales que lanzan al enemigo por los aires.\n\n[Requisito de aparición]\nUsar una habilidad especial\nImpactar con una habilidad suprema\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efectos adicionales]\n10 % de reducción de RES al rayo (5 s)\n15 % de reducción de RES a neutralización (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
-  },
-  {
-   "id": "gulgak",
-   "nombre": "Gulgak",
-   "nro": 144,
-   "region": "Namryung",
-   "tipo": "normal",
-   "efecto de rango": "DEF del objetivo -8.67 % durante 5 s al asestar un golpe crítico a un enemigo jefe",
-   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Gulgak está equipado, aparece cuando se cumple su requisito de aparición. Golpea con fuerza el suelo con el pie envuelto en rayos y ruge, lo que inflige Daño de rayo, aplica efectos adicionales y lanza al enemigo por los aires.\n\n[Requisito de aparición]\nUsar una habilidad especial\nImpactar con una habilidad suprema\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efectos adicionales]\n5 % de reducción de RES al rayo (5 s)\n15 % de potenciador de daño recibido por debilidad elemental(5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
-  },
-  {
-   "id": "cria_de_espiritu",
-   "nombre": "Cria de espiritu",
-   "nro": 145,
+   "id": "espadachin_coneji",
+   "nombre": "Espadachin coneji",
+   "nro": 158,
    "region": "Muwon",
    "tipo": "normal",
-   "efecto de rango": "Daño +6,25% contra enemigos normales durante 5s al atacar a un enemigo de viento 10 veces"
+   "efecto de rango": "RES al viento del objetivo -5% durante 5s al usar un contrataque con evasion"
+  },
+  {
+   "id": "espectro_blanco",
+   "nombre": "Espectro blanco",
+   "nro": 113,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Daño de fuego +6.57 % contra jefes enemigos"
   },
   {
    "id": "espiritu_ardilloso",
@@ -2020,12 +1267,12 @@
    "efecto de rango": "Daño +6,57% contra enemigos normales durante 5s al atacar a un enemigo de viento 10 veces"
   },
   {
-   "id": "espiritu_ventoso",
-   "nombre": "Espiritu ventoso",
-   "nro": 147,
-   "region": "Muwon",
+   "id": "espiritu_de_batalla",
+   "nombre": "Espiritu de batalla",
+   "nro": 112,
+   "region": "Surah",
    "tipo": "normal",
-   "efecto de rango": "ATQ +3,13% al atcar a un emigo de viento 10 veces"
+   "efecto de rango": "Daño de fuego +6.25 % contra jefes enemigos"
   },
   {
    "id": "espiritu_rencoroso",
@@ -2044,20 +1291,242 @@
    "efecto de rango": "Daño de habilidad de apoyo de todos los compañeros +6,57% durante 5s al golpear con una habilidad de cambio"
   },
   {
-   "id": "tigre_de_nieve_fantasmal",
-   "nombre": "Tigre de nieve fantasmal",
-   "nro": 150,
+   "id": "espiritu_ventoso",
+   "nombre": "Espiritu ventoso",
+   "nro": 147,
    "region": "Muwon",
    "tipo": "normal",
-   "efecto de rango": "Daño de contencion +6,25% durante 5s al golpear con una habilidad de cambio"
+   "efecto de rango": "ATQ +3,13% al atcar a un emigo de viento 10 veces"
   },
   {
-   "id": "tigre_de_piedra_fantasmal",
-   "nombre": "Tigre de piedra fantasmal",
-   "nro": 151,
+   "id": "felicin",
+   "nombre": "Felicin",
+   "nro": 181,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Daño de refriega +6,57 % al atacar a un objetivo con Debilidad elemental"
+  },
+  {
+   "id": "flor_de_espino_retorcida",
+   "nombre": "Flor de espino retorcida",
+   "nro": 136,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño de rayo +6.25 % al atacar a un enemigo de rayo 10 veces"
+  },
+  {
+   "id": "flor_de_sangre_magullada",
+   "nombre": "Flor de sangre magullada",
+   "nro": 138,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "RES al rayo del objetivo -6.57 % durante 5 s al atacar a un enemigo de rayo 5 veces"
+  },
+  {
+   "id": "flor_de_sangre_retorcida",
+   "nombre": "Flor de sangre retorcida",
+   "nro": 137,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "RES al rayo del objetivo -6.25 % durante 5 s al atacar a un enemigo de rayo 5 veces\n(Recarga: 20 s)"
+  },
+  {
+   "id": "fraile_del_vacio",
+   "nombre": "Fraile del vacio",
+   "nro": 62,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño de debilidad elemental +6.25 % durante 5 segundos al recibir un impacto\n(Recarga: 20 segundos)"
+  },
+  {
+   "id": "fulminador_del_lobo_blanco",
+   "nombre": "Fulminador del lobo blanco",
+   "nro": 34,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño de rayo de golpe crítico +8 %",
+   "link": "Condición: Usar evasión de contrataque\nEfecto de habilidad: Si el monstruito Fulminador del Lobo Blanco está equipado, aparece cuando se cumple su requisito de aparición. Salta hacia el enemigo y lo golpea con su bastón, lo que provoca una explosión que inflige Daño de rayo.\n\n[Requisito de aparición]\nUsar evasión de contrataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 100 %\nRecarga: 5 s\nTasa de daño: 100%\nTiempo de reaparición: 5 s"
+  },
+  {
+   "id": "gargola",
+   "nombre": "Gargola",
+   "nro": 81,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "DEF del objetivo -4.69 % durante 5 s al usar un contrataque aéreo"
+  },
+  {
+   "id": "gargola_de_barro",
+   "nombre": "Gargola de barro",
+   "nro": 83,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Daño físico de contraataque aéreo +6.57 %"
+  },
+  {
+   "id": "gargola_herbosa",
+   "nombre": "Gargola herbosa",
+   "nro": 82,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Daño físico de contraataque aéreo +6.25 %"
+  },
+  {
+   "id": "gorrik",
+   "nombre": "Gorrik",
+   "nro": 69,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Recupera un 2.4 % del máximo de PS al ejecutar 10 ataques básicos",
+   "link": "Condición: Impactar con un ataque\nEfecto de habilidad: Si el monstruito Gorrik está equipado, aparece cuando se cumple su requisito de aparición. Salta hacia el enemigo y lo ataca. A continuación, asesta dos golpes con la espada, lo que inflige Daño físico.\n\n[Requisito de aparición]\nImpactar con un ataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "guardian_de_el_dorado",
+   "nombre": "Guardian de el dorado",
+   "nro": 39,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "ATQ +5.78 % para todos los compañeros durante 10 s al atacar a un jefe enemigo con su debilidad elemental\n(Recarga: 20 s)",
+   "link": "Condición: Atacar a un objetivo aturdido\nEfecto de habilidad: Si el monstruito Guardián de El Dorado está equipado, aparece cuando se cumple su requisito de aparición. Libera una energía feroz contra el enemigo, lo que inflige Daño de tierra y aplica un efecto adicional.\n\n[Requisito de aparición]\nAtacar a un objetivo aturdido\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 200 %\nRecarga: 5 s\n\n[Efecto adicional]\n30 % de potenciador de daño recibido por debilidad elemental (5 s)\nTasa de daño: 200%\nTiempo de reaparición: 5 s"
+  },
+  {
+   "id": "guerrero_del_lobo_blanco",
+   "nombre": "Guerrero del lobo blanco",
+   "nro": 11,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño de refriega +6.25 % durante 5 segundos al asestar un golpe crítico\n(Recarga: 20 s)"
+  },
+  {
+   "id": "guerrero_orco",
+   "nombre": "Guerrero orco",
+   "nro": 42,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño físico +6.25 % contra enemigos normales\n(Recarga: 20 segundos)"
+  },
+  {
+   "id": "guerrero_quelonio",
+   "nombre": "Guerrero quelonio",
+   "nro": 160,
    "region": "Muwon",
    "tipo": "normal",
-   "efecto de rango": "Daño de contencion +8,4% durante 5s al golpear con una habilidad de cambio"
+   "efecto de rango": "DEF +6% durante 10s al asestar un golpe crítico a un enemigo jefe"
+  },
+  {
+   "id": "gulgak",
+   "nombre": "Gulgak",
+   "nro": 144,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "DEF del objetivo -8.67 % durante 5 s al asestar un golpe crítico a un enemigo jefe",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Gulgak está equipado, aparece cuando se cumple su requisito de aparición. Golpea con fuerza el suelo con el pie envuelto en rayos y ruge, lo que inflige Daño de rayo, aplica efectos adicionales y lanza al enemigo por los aires.\n\n[Requisito de aparición]\nUsar una habilidad especial\nImpactar con una habilidad suprema\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efectos adicionales]\n5 % de reducción de RES al rayo (5 s)\n15 % de potenciador de daño recibido por debilidad elemental(5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "hak_yu",
+   "nombre": "Hak-yu",
+   "nro": 169,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Daño de soporte +6.25 % durante 5 s al atacar a enemigos físicos"
+  },
+  {
+   "id": "hanul",
+   "nombre": "Hanul",
+   "nro": 143,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño de habilidad de cambio de todos los compañeros de grupo +11 % durante 10 segundos al asestar un golpe crítico contra un jefe enemigo",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Hanul está equipado, aparece cuando se cumple su requisito de aparición. Salta hacia el enemigo y lo golpea con el pie envuelto en rayos, lo que inflige Daño de rayo y aplica efectos adicionales que lanzan al enemigo por los aires.\n\n[Requisito de aparición]\nUsar una habilidad especial\nImpactar con una habilidad suprema\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efectos adicionales]\n10 % de reducción de RES al rayo (5 s)\n15 % de reducción de RES a neutralización (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "horda_de_chatarra",
+   "nombre": "Horda de chatarra",
+   "nro": 176,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "El daño de los ataques básicos aumenta un +11 % durante 10 s al ejecutar una Habilidad de cambio."
+  },
+  {
+   "id": "horda_limpia",
+   "nombre": "Horda limpia",
+   "nro": 177,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "RES Viento +11,55 % durante 10 segundos al atacar a un enemigo jefe 10 veces."
+  },
+  {
+   "id": "jefe_espectral",
+   "nombre": "Jefe espectral",
+   "nro": 102,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Daño +6.25 % contra los enemigos normales durante 5 segundos al usar la habilidad suprema"
+  },
+  {
+   "id": "junco_espectral",
+   "nombre": "Junco espectral",
+   "nro": 98,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico de habilidad de cambio +6.25 %"
+  },
+  {
+   "id": "junco_espectral_de_maleza",
+   "nombre": "Junco espectral de maleza",
+   "nro": 99,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Daño de hielo +6.57 % contra jefes enemigos aturdidos"
+  },
+  {
+   "id": "junco_espectral_negro",
+   "nombre": "Junco espectral negro",
+   "nro": 121,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño de hielo +8 % contra jefes enemigos aturdidos",
+   "link": "Condición: Impactar con un ataque\nEfecto de habilidad: Si el monstruito Junco espectral negro está equipado, aparece cuando se cumple su requisito de aparición. Se convierte en un torbellino y ataca a los enemigos cercanos, lo que inflige Daño de agua y lanza al enemigo alcanzado por su último ataque descendiente por los aires.\n\n[Requisito de aparición]\nImpactar con un ataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "junco_espectral_sagrado",
+   "nombre": "Junco espectral sagrado",
+   "nro": 97,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico de habilidad de cambio +6.57 %"
+  },
+  {
+   "id": "junquito_espectral",
+   "nombre": "Junquito espectral",
+   "nro": 96,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico de habilidad de cambio +6.25 %"
+  },
+  {
+   "id": "kimkimchi",
+   "nombre": "Kimkimchi",
+   "nro": 133,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño de tierra +6.57 % contra enemigos normales\n(Recarga: 20 s)"
+  },
+  {
+   "id": "kkaebi_azul",
+   "nombre": "Kkaebi azul",
+   "nro": 100,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico de habilidad suprema +6.25 %"
+  },
+  {
+   "id": "kkaebi_verde",
+   "nombre": "Kkaebi verde",
+   "nro": 101,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Daño de fuego de habilidad suprema +6.25 %"
   },
   {
    "id": "lagarto_arquero",
@@ -2092,212 +1561,81 @@
    "efecto de rango": "ATQ  de tierra +6,57% durante 10s al sufrir un impacto\n(Recarga: 20 s)"
   },
   {
-   "id": "croco",
-   "nombre": "Croco",
-   "nro": 156,
-   "region": "Muwon",
+   "id": "lechona",
+   "nombre": "Lechona",
+   "nro": 93,
+   "region": "Serenia",
    "tipo": "normal",
-   "efecto de rango": "DEF +4,69% durante 5s al atacar a enemigos normales 10 veces"
+   "efecto de rango": "Daño de rayo +11.55 % durante 10 segundos al atacar con debilidad elemental",
+   "link": "Condición: Cuando se agota toda la resistencia\nEfecto de habilidad: Si el monstruito Lechona está equipado, aparece cuando se cumple su requisito de aparición. Anima a los aliados con movimientos deslumbrantes y otorga un efecto adicional beneficioso.\n\n[Requisito de aparición]\nCuando se agota toda la resistencia\n\n[Información de aparición]\nRecarga: 300 s\n\n[Efecto adicional]\nRecupera 80 de resistencia\nTasa de daño: 0%\nTiempo de reaparición: 300 s\nBaja resist. neutral."
   },
   {
-   "id": "dragon_croco",
-   "nombre": "Dragon croco",
-   "nro": 157,
-   "region": "Muwon",
+   "id": "lobo",
+   "nombre": "Lobo",
+   "nro": 52,
+   "region": "Varhine",
    "tipo": "normal",
-   "efecto de rango": "DEF +4,69% durante 5s al atacar a enemigos normales 10 veces"
+   "efecto de rango": "Daño físico +6.25 % durante 5 segundos al asestar un golpe crítico"
   },
   {
-   "id": "espadachin_coneji",
-   "nombre": "Espadachin coneji",
-   "nro": 158,
-   "region": "Muwon",
+   "id": "lobo_albino",
+   "nombre": "Lobo albino",
+   "nro": 53,
+   "region": "Varhine",
    "tipo": "normal",
-   "efecto de rango": "RES al viento del objetivo -5% durante 5s al usar un contrataque con evasion"
+   "efecto de rango": "Daño físico +6.57 % durante 5 segundos al asestar un golpe crítico"
   },
   {
-   "id": "sapo_blindado",
-   "nombre": "Sapo blindado",
-   "nro": 159,
-   "region": "Muwon",
+   "id": "lobo_gelido",
+   "nombre": "Lobo gelido",
+   "nro": 56,
+   "region": "Varhine",
    "tipo": "normal",
-   "efecto de rango": "DEF de todos los compañeros +6% durante 5s al recibir un impacto de jefe enemigo (Recarga: 20s)"
+   "efecto de rango": "Daño de habilidad especial +8.4 % durante 10 segundos al asestar un golpe crítico",
+   "link": "Condición: Asestar un golpe crítico\nEfecto de habilidad: Si el monstruito Lobo gélido está equipado, aparece cuando se cumple su requisito de aparición. Emerge de un salto de una grieta del Vacío y ataca al enemigo. A continuación, le asesta varios tajos con una espada imbuida de energía del Vacío, lo que inflige Daño oscuro y lanza al enemigo por los aires.\n\n[Requisito de aparición]\nAsestar un golpe crítico\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
   },
   {
-   "id": "guerrero_quelonio",
-   "nombre": "Guerrero quelonio",
-   "nro": 160,
-   "region": "Muwon",
+   "id": "lobo_negro",
+   "nombre": "Lobo negro",
+   "nro": 12,
+   "region": "Elendor",
    "tipo": "normal",
-   "efecto de rango": "DEF +6% durante 10s al asestar un golpe crítico a un enemigo jefe"
+   "efecto de rango": "Daño de refriega +6.57 % durante 5 segundos al asestar un golpe crítico\n(Recarga: 20 s)"
   },
   {
-   "id": "tortarbol",
-   "nombre": "Tortarbol",
-   "nro": 161,
-   "region": "Muwon",
+   "id": "lobomoth",
+   "nombre": "Lobomoth",
+   "nro": 54,
+   "region": "Varhine",
    "tipo": "normal",
-   "efecto de rango": "DEF +6% durante 10s al asestar un golpe crítico a un enemigo jefe"
+   "efecto de rango": "Daño de contención +8 % durante 10 segundos al asestar un golpe crítico",
+   "link": "Condición: Impactar con un ataque\nEfecto de habilidad: Si el monstruito Lobomoth está equipado, aparece cuando se cumple su requisito de aparición. Salta hacia el enemigo y ruge, lo que inflige Daño físico a los objetivos cercanos.\n\n[Requisito de aparición]\nImpactar con un ataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
   },
   {
-   "id": "sunek",
-   "nombre": "Sunek",
-   "nro": 162,
-   "region": "Muwon",
-   "tipo": "normal",
-   "efecto de rango": "DEF +4.7 % durante 5 s al atacar enemigo viento10 veces"
-  },
-  {
-   "id": "suhwa",
-   "nombre": "Suhwa",
-   "nro": 163,
-   "region": "Muwon",
-   "tipo": "normal",
-   "efecto de rango": "DEF +4.7 % durante 5 s al atacar enemigo viento10 veces"
-  },
-  {
-   "id": "sombra_roja",
-   "nombre": "Sombra roja",
-   "nro": 164,
-   "region": "Muwon",
-   "tipo": "normal",
-   "efecto de rango": "Daño critico +11% durante 4s al usar una habilidad especial de hielo"
-  },
-  {
-   "id": "sombra_azul",
-   "nombre": "Sombra azul",
-   "nro": 165,
-   "region": "Muwon",
-   "tipo": "normal",
-   "efecto de rango": "Daño de hielo de habilidad especial +11,55% al atacr con una habilidad especial de hielo"
-  },
-  {
-   "id": "nagi",
-   "nombre": "Nagi",
-   "nro": 166,
-   "region": "Muwon",
-   "tipo": "normal",
-   "efecto de rango": "Daño de viento +11% durante 10s al golpear con una habilidad de cambio"
-  },
-  {
-   "id": "ochob",
-   "nombre": "OchoB",
-   "nro": 167,
+   "id": "lodo",
+   "nombre": "Lodo",
+   "nro": 188,
    "region": "Sector 3",
    "tipo": "normal",
-   "efecto de rango": "Daño de rayo +6.25 % al atacar a un enemigo de rayo 10 veces"
+   "efecto de rango": "Daño de tierra +6,25 % durante 5 s tras recibir 10 golpes."
   },
   {
-   "id": "rojob",
-   "nombre": "RojoB",
-   "nro": 168,
-   "region": "Sector 3",
+   "id": "luppo",
+   "nombre": "Luppo",
+   "nro": 20,
+   "region": "Elendor",
    "tipo": "normal",
-   "efecto de rango": "Daño de rayo +6.57 % al atacar a un enemigo de rayo 10 veces"
+   "efecto de rango": "Daño de neutralización +11 % durante 10 segundos al asestar un golpe crítico\n(Recarga: 20 s)",
+   "link": "Condición: Impactar con un ataque de hielo\nEfecto de habilidad: Si el monstruito Luppo está equipado, aparece cuando se cumple su requisito de aparición. Se lanza hacia delante para infligir Daño de hielo y aplicar un efecto adicional.\n\n[Requisito de aparición]\nImpactar con un ataque de hielo\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\n\n[Efecto adicional]\nCongelación (2 s)\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
   },
   {
-   "id": "hak_yu",
-   "nombre": "Hak-yu",
-   "nro": 169,
-   "region": "Sector 3",
+   "id": "luppo_de_sombra_lunar",
+   "nombre": "Luppo de sombra lunar",
+   "nro": 21,
+   "region": "Elendor",
    "tipo": "normal",
-   "efecto de rango": "Daño de soporte +6.25 % durante 5 s al atacar a enemigos físicos"
-  },
-  {
-   "id": "capq",
-   "nombre": "CapQ",
-   "nro": 170,
-   "region": "Sector 3",
-   "tipo": "normal",
-   "efecto de rango": "Daño de soporte +6.57 % durante 5 s al atacar a enemigos físicos"
-  },
-  {
-   "id": "promo",
-   "nombre": "Promo",
-   "nro": 171,
-   "region": "Sector 3",
-   "tipo": "normal",
-   "efecto de rango": "Daño de supresión +6.25 % durante 5s al recibir 10 golpes"
-  },
-  {
-   "id": "bizpomo",
-   "nombre": "Bizpomo",
-   "nro": 172,
-   "region": "Sector 3",
-   "tipo": "normal",
-   "efecto de rango": "Daño de supresión +6.57 % durante 5s al recibir 10 golpes"
-  },
-  {
-   "id": "piiipo",
-   "nombre": "Piiipo",
-   "nro": 173,
-   "region": "Sector 3",
-   "tipo": "normal",
-   "efecto de rango": "DEF +4.69% for 5s upon attacking Ice enemy 10 time"
-  },
-  {
-   "id": "coloso",
-   "nombre": "Coloso",
-   "nro": 174,
-   "region": "Sector 3",
-   "tipo": "normal",
-   "efecto de rango": "Daño de tierra +8% durante 10s al asestar un golpe crítico con un ataque tierra"
-  },
-  {
-   "id": "coloso_ajustado",
-   "nombre": "Coloso ajustado",
-   "nro": 175,
-   "region": "Sector 3",
-   "tipo": "normal",
-   "efecto de rango": "Daño de tierra +8.4% durante 10s al atacar 10 veces con debilidad elemental del objetivo"
-  },
-  {
-   "id": "horda_de_chatarra",
-   "nombre": "Horda de chatarra",
-   "nro": 176,
-   "region": "Sector 3",
-   "tipo": "normal",
-   "efecto de rango": "El daño de los ataques básicos aumenta un +11 % durante 10 s al ejecutar una Habilidad de cambio."
-  },
-  {
-   "id": "horda_limpia",
-   "nombre": "Horda limpia",
-   "nro": 177,
-   "region": "Sector 3",
-   "tipo": "normal",
-   "efecto de rango": "RES Viento +11,55 % durante 10 segundos al atacar a un enemigo jefe 10 veces."
-  },
-  {
-   "id": "basurator",
-   "nombre": "Basurator",
-   "nro": 178,
-   "region": "Sector 3",
-   "tipo": "normal",
-   "efecto de rango": "Daño de Habilidad de Cambio +11 % al usar una Habilidad de Cambio para atacar a un enemigo con la Aflicción de Rayo"
-  },
-  {
-   "id": "silbinator",
-   "nombre": "Silbinator",
-   "nro": 179,
-   "region": "Sector 3",
-   "tipo": "normal",
-   "efecto de rango": "Daño Crítico +11,55 % durante 10 s tras atacar a un enemigo jefe 10 veces."
-  },
-  {
-   "id": "agarrin",
-   "nombre": "Agarrin",
-   "nro": 180,
-   "region": "Sector 3",
-   "tipo": "normal",
-   "efecto de rango": "Daño de refriega +6,25 % al atacar a un objetivo con Debilidad elemental"
-  },
-  {
-   "id": "felicin",
-   "nombre": "Felicin",
-   "nro": 181,
-   "region": "Sector 3",
-   "tipo": "normal",
-   "efecto de rango": "Daño de refriega +6,57 % al atacar a un objetivo con Debilidad elemental"
+   "efecto de rango": "RES al hielo del objetivo -11.55 % durante 10 s al asestar un golpe crítico",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Luppo de sombra lunar está equipado, aparece cuando se cumple su requisito de aparición. Se lanza rápidamente hacia delante para asestar un golpe potente. Luego ataca de nuevo con garras afiladas, lo que inflige Daño de hielo y aplica un efecto adicional.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\nCongelación (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nCongelación (5s)"
   },
   {
    "id": "machacador",
@@ -2308,12 +1646,122 @@
    "efecto de rango": "PS +4,69 % durante 5 s al atacar a un enemigo de tipo Rayo 10 veces"
   },
   {
-   "id": "titus",
-   "nombre": "Titus",
-   "nro": 183,
-   "region": "Sector 3",
+   "id": "mama_champi",
+   "nombre": "Mama champi",
+   "nro": 3,
+   "region": "Elendor",
    "tipo": "normal",
-   "efecto de rango": "DEF +4,69 % durante 5 s al atacar a un enemigo de tipo Rayo 10 veces"
+   "efecto de rango": "Recupera un 2.4 % del máximo de PS al emplear una habilidad especial\n(Recarga: 15 s)",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Mamá champi está equipado, aparece cuando se cumple su requisito de aparición y salta hacia el enemigo con un poderoso golpe trasero que inflige Daño físico.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "mama_hoji",
+   "nombre": "Mama hoji",
+   "nro": 4,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Recupera un 2.52 % del máximo de PS al usar una habilidad especial\n(Recarga: 15 s)",
+   "link": "Condición: Cuando los PS están al 50 % o menos\nEfecto de habilidad: Si el monstruito Mamá hoji está equipado, aparece cuando se cumple su requisito de aparición. Hace un baile para animar a los aliados cercanos y, al terminarlo, otorga un efecto adicional a los aliados.\n\n[Requisito de aparición]\nCuando los PS están al 50 % o menos\n\n[Información de aparición]\nRecarga: 300 s\n\n[Efecto adicional]\nCura un 10 % de los PS máx.\nTasa de daño: 0%\nTiempo de reaparición: 300 s\nRecupera un {0} % del máximo de PS al emplear una habilidad especial(Recarga: 15 s)"
+  },
+  {
+   "id": "mamaiz",
+   "nombre": "Mamaiz",
+   "nro": 134,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico +6.25 % contra enemigos normales\n(Recarga: 20 s)"
+  },
+  {
+   "id": "mana_de_avardan",
+   "nombre": "Mana de avardan",
+   "nro": 95,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Restablece un 3.47 % de PS para todos los miembros del equipo al atacar a un jefe enemigo aturdido\n(Recarga: 10 segundos)",
+   "link": "Condición: Atacar a un objetivo aturdido\nEfecto de habilidad: Si el monstruito Maná de Avardan está equipado, aparece cuando se cumple su requisito de aparición. Libera energía terrestre contra el enemigo, lo que inflige Daño de tierra y aplica un efecto adicional.\n\n[Requisito de aparición]\nAtacar a un objetivo aturdido\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 200 %\nRecarga: 5 s\n\n[Efecto adicional]\n30 % de potenciador de daño recibido por debilidad elemental (5 s)\nTasa de daño: 200%\nTiempo de reaparición: 5 s"
+  },
+  {
+   "id": "manchado",
+   "nombre": "Manchado",
+   "nro": 6,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico contra enemigos físicos +6.57 %"
+  },
+  {
+   "id": "mandibula_carmesi",
+   "nombre": "Mandibula carmesi",
+   "nro": 14,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño de hielo crítico +6.57 %"
+  },
+  {
+   "id": "mandibula_de_escarcha",
+   "nombre": "Mandibula de escarcha",
+   "nro": 13,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño de hielo crítico +6.25 %"
+  },
+  {
+   "id": "manwol",
+   "nombre": "Manwol",
+   "nro": 139,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico +11 % durante 5 s al usar una evasión de contrataque",
+   "link": "Condición: Impactar con un ataque de viento\nEfecto de habilidad: Si el monstruito Manwol está equipado, aparece cuando se cumple su requisito de aparición. Lanza plumas hacia delante y a continuación genera un torbellino que ataca al enemigo, inflige Daño de viento, lo atrae hacia sí, aplica un efecto adicional y lo lanza por los aires.\n\n[Requisito de aparición]\nImpactar con un ataque de viento\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\n\n[Efecto adicional]\n5 % de reducción de RES al viento (5 s)\nTasa de daño: 20%\nTiempo de reaparición: 15 s\nRES Viento -5% (5s)"
+  },
+  {
+   "id": "mapachi",
+   "nombre": "Mapachi",
+   "nro": 110,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "RES a físico del objetivo -6.25 % durante 5 s al usar un contrataque con evasión"
+  },
+  {
+   "id": "mapachi_blanqueador",
+   "nombre": "Mapachi blanqueador",
+   "nro": 125,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño +6.57 % contra jefes enemigos durante 5 s al usar un contrataque con evasión"
+  },
+  {
+   "id": "mapachi_enmascarado",
+   "nombre": "Mapachi enmascarado",
+   "nro": 111,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "RES a físico del objetivo -6.57 % durante 5 s al usar un contrataque con evasión"
+  },
+  {
+   "id": "mapachi_ronin",
+   "nombre": "Mapachi ronin",
+   "nro": 124,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño +6.25 % contra jefes enemigos durante 5 s al usar un contrataque con evasión"
+  },
+  {
+   "id": "mascara_cenicienta",
+   "nombre": "Mascara cenicienta",
+   "nro": 115,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "ATQ del objetivo -4 % durante 10 s al atacar a un jefe enemigo\n(Recarga: 20 s)",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Máscara cenicienta está equipado, aparece cuando se cumple su requisito de aparición. Dispara una bola de fuego hacia el enemigo, lo que inflige Daño de fuego, genera zonas elementales y aplica efectos adicionales.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efectos adicionales]\nDuración de la zona elemental (5 s)\n3 % Reducción de RES a Fuego\n3 % Reducción de RES a Tierra\n3 % Reducción de RES a Hielo\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "mascara_sombria",
+   "nombre": "Mascara sombria",
+   "nro": 114,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "ATQ del objetivo +4 % durante 10 s al atacar a un jefe enemigo\n(Recarga: 20 s)",
+   "link": "Condición: Impactar con un ataque\nEfecto de habilidad: Si el monstruito Máscara sombría está equipado, aparece cuando se cumple su requisito de aparición. Salta hacia el enemigo y luego lo golpea en numerosas ocasiones, lo que inflige Daño de fuego.\n\n[Requisito de aparición]\nImpactar con un ataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
   },
   {
    "id": "mechrodon",
@@ -2324,12 +1772,429 @@
    "efecto de rango": "Daño de Hielo +8 % durante 10 s al ejecutar una Habilidad suprema"
   },
   {
-   "id": "blanquin",
-   "nombre": "Blanquin",
-   "nro": 185,
+   "id": "minotauro_de_las_llanuras",
+   "nombre": "Minotauro de las llanuras",
+   "nro": 91,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Daño de viento +11 % contra jefes enemigos aturdidos",
+   "link": "Condición: Usar una habilidad de cambio\nEfecto de habilidad: Si el monstruito Minotauro de las llanuras está equipado, aparece cuando se cumple su requisito de aparición. Blande su hacha con agresividad, lo que inflige Daño de viento y genera un torbellino que ataca al enemigo y aplica un efecto adicional.\n\n[Requisito de aparición]\nUsar una habilidad de cambio\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n5 % Reducción de RES a Viento (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nRES Viento -5% (5s)"
+  },
+  {
+   "id": "montarana",
+   "nombre": "Montaraña",
+   "nro": 78,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico +6.25 % durante 5 segundos al derrotar a 10 enemigos"
+  },
+  {
+   "id": "nagi",
+   "nombre": "Nagi",
+   "nro": 166,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "Daño de viento +11% durante 10s al golpear con una habilidad de cambio"
+  },
+  {
+   "id": "nokjung",
+   "nombre": "Nokjung",
+   "nro": 140,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico +11.55 % durante 5 s al usar una evasión de contrataque",
+   "link": "Condición: Impactar con un ataque de viento\nEfecto de habilidad: Si el monstruito Nokjung está equipado, aparece cuando se cumple su requisito de aparición. Lanza plumas dos veces hacia delante para atacar al enemigo y a continuación carga contra él, lo que inflige Daño de viento y aplica un efecto adicional que lo lanza por los aires.\n\n[Requisito de aparición]\nImpactar con un ataque de viento\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\n\n[Efecto adicional]\n10 % Reducción de RES a Viento (5 s)\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "ochob",
+   "nombre": "OchoB",
+   "nro": 167,
    "region": "Sector 3",
    "tipo": "normal",
-   "efecto de rango": "RES al hielo -8.4% durante 10 s tras acertar con una Habilidad suprema"
+   "efecto de rango": "Daño de rayo +6.25 % al atacar a un enemigo de rayo 10 veces"
+  },
+  {
+   "id": "odong",
+   "nombre": "Odong",
+   "nro": 104,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "ATQ de habilidad de cambio +5.5 %",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Odong está equipado, aparece cuando se cumple su requisito de aparición. Envuelve al enemigo en raíces de árbol, lo que inflige Daño de tierra y aplica un efecto adicional.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\nGrilletes (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nAtadura (5s)"
+  },
+  {
+   "id": "odong_de_la_cienaga",
+   "nombre": "Odong de la cienaga",
+   "nro": 118,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "RES a la tierra del objetivo -8 % durante 10 s al usar una habilidad de cambio",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Odong de la ciénaga está equipado, aparece cuando se cumple su requisito de aparición. Genera una zona venenosa letal, lo que inflige Daño de tierra y aplica un efecto adicional.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n3 % Reducción de RES a Tierra (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "odong_del_arce",
+   "nombre": "Odong del arce",
+   "nro": 105,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "ATQ de habilidad de cambio +5.78 %",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Odong del arce está equipado, aparece cuando se cumple su requisito de aparición. Ata al enemigo con sus raíces de árbol y genera una zona venenosa letal, lo que inflige Daño de tierra y aplica efectos adicionales.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efectos adicionales]\n10 % Reducción de RES a Tierra (5 s)\nGrilletes (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nRES Tierra -10% (5s)\nAtadura (5s)"
+  },
+  {
+   "id": "olvido",
+   "nombre": "Olvido",
+   "nro": 193,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "RES Viento -11,55 % durante 10 s al atacar con una Habilidad Especial de tipo Viento"
+  },
+  {
+   "id": "onsae",
+   "nombre": "Onsae",
+   "nro": 141,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico +11 % durante 5 s al asestar un golpe crítico con una habilidad suprema",
+   "link": "Condición: Impactar con un ataque de fuego\nEfecto de habilidad: Si el monstruito Onsae está equipado, aparece cuando se cumple su requisito de aparición. Gira en múltiples ocasiones hacia el enemigo, lo que inflige Daño de fuego y aplica un efecto adicional.\n\n[Requisito de aparición]\nImpactar con un ataque de fuego\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\n\n[Efecto adicional]\n5 % Reducción de RES a Fuego (5 s)\nTasa de daño: 20%\nTiempo de reaparición: 15 s\nRES Fuego -5% (5s)"
+  },
+  {
+   "id": "padupa_verde",
+   "nombre": "Padupa verde",
+   "nro": 80,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "DEF +4.2 % durante 10 s al derrotar a 10 enemigos",
+   "link": "Condición: Usar un contrataque aéreo\nEfecto de habilidad: Si el monstruito Padupa verde está equipado, aparece cuando se cumple su requisito de aparición. Lanza seda de araña contra el enemigo mientras está suspendido en el aire, lo que inflige Daño de tierra y aplica un efecto adicional.\n\n[Requisito de aparición]\nUsar un contrataque aéreo\nUsar evasión de contrataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 100 %\nRecarga: 5 s\n\n[Efecto adicional]\n50 % de reducción de velocidad de movimiento (10 s)\nTasa de daño: 100%\nTiempo de reaparición: 5 s\nVelocidad de movimiento -50% (10s)"
+  },
+  {
+   "id": "papa_champi_verde",
+   "nombre": "Papa champi verde",
+   "nro": 37,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "ATQ de habilidades especiales +4 %\n(Recarga: 15 s)",
+   "link": "Condición: Al recibir daño\nEfecto de habilidad: Si el monstruito Papá champi verde está equipado, aparece cuando se cumple su requisito de aparición. Gira una vez, lo que provoca una explosión de esporas de un champi que inflige Daño de tierra.\n\n[Requisito de aparición]\nAl recibir daño\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "piiipo",
+   "nombre": "Piiipo",
+   "nro": 173,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "DEF +4.69% for 5s upon attacking Ice enemy 10 time"
+  },
+  {
+   "id": "primo_trasgo",
+   "nombre": "Primo trasgo",
+   "nro": 19,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Restablece un 3.47 % de PS a todos los miembros del equipo al ejecutar 10 ataques básicos\n(Recarga: 20 s)",
+   "link": "Condición: Usar una habilidad de cambio\nEfecto de habilidad: Si el monstruito Primo trasgo está equipado, aparece cuando se cumple su requisito de aparición. Ataca dos veces con un golpe de martillo descendente al enemigo, lo que inflige Daño físico y lo lanza por los aires.\n\n[Requisito de aparición]\nUsar una habilidad de cambio\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "promo",
+   "nombre": "Promo",
+   "nro": 171,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Daño de supresión +6.25 % durante 5s al recibir 10 golpes"
+  },
+  {
+   "id": "ragnadon",
+   "nombre": "Ragnadon",
+   "nro": 189,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "RES al Fuego -8 % durante 10 s tras atacar a un enemigo de tipo jefe 10 veces"
+  },
+  {
+   "id": "rana_bestial",
+   "nombre": "Rana bestial",
+   "nro": 129,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico de contrataque aéreo +6.25 %"
+  },
+  {
+   "id": "rana_de_sal",
+   "nombre": "Rana de sal",
+   "nro": 128,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico de contrataque aéreo +6.57 %"
+  },
+  {
+   "id": "rana_saltarina",
+   "nombre": "Rana saltarina",
+   "nro": 127,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico de contrataque aéreo +6.25 %"
+  },
+  {
+   "id": "raptor_altus",
+   "nombre": "Raptor altus",
+   "nro": 191,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Daño de Rayo +11,55 % durante 10 s al usar una Habilidad suprema"
+  },
+  {
+   "id": "raptor_fidelis",
+   "nombre": "Raptor fidelis",
+   "nro": 190,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Probabilidad de crítico +11 % al usar ataques de elemento Rayo contra un enemigo que sufre el estado Rayo"
+  },
+  {
+   "id": "recluta_trasgo",
+   "nombre": "Recluta trasgo",
+   "nro": 7,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico +6.25 % durante 5 segundos al ejecutar un ataque básico 10 veces\n(Recarga: 20 s)"
+  },
+  {
+   "id": "reginula",
+   "nombre": "Reginula",
+   "nro": 1,
+   "tipo": "legendario",
+   "efecto de rango": "Todo el daño elemental +14% durante los 10s al usar la habilidad de cambio\nAl cambiar a otro personaje se obtiene el efecto de Luna creciente, que aumenta el daño de apoyo un 14% durante 7s (Recarga:4s)\nEl efecto Luna llena se obvtiene cuando el medidor de suprema esta al maximo, lo que aumenta el daño de habilidad suprema un 14% durante 7s (Recarga: 7s)"
+  },
+  {
+   "id": "reina_baba",
+   "nombre": "Reina baba",
+   "nro": 73,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Daño físico +8 % durante 5 segundos al atacar a un enemigo físico",
+   "link": "Condición: Usar evasión de contrataque\nEfecto de habilidad: Si el monstruito Reina baba está equipado, aparece cuando se cumple su requisito de aparición. Golpea al enemigo, lo que inflige Daño físico y lanza al enemigo por los aires.\n\n[Requisito de aparición]\nUsar evasión de contrataque\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 100 %\nRecarga: 5 s\nTasa de daño: 100%\nTiempo de reaparición: 5 s"
+  },
+  {
+   "id": "reina_escarlata",
+   "nombre": "Reina escarlata",
+   "nro": 17,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "ATQ +5.78 % durante 10 s al atacar a enemigos de agua\n(Recarga: 20 s)",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Reina escarlata está equipado, aparece cuando se cumple su requisito de aparición. Se lanza contra el enemigo, salta hacia arriba y golpea su cuerpo contra el de este, lo que inflige Daño de agua y aplica un efecto adicional que lo lanza por los aires.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n50 % de reducción de velocidad de movimiento (10 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nVelocidad de movimiento -50% (10s)"
+  },
+  {
+   "id": "rerepollo",
+   "nombre": "Rerepollo",
+   "nro": 132,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño de tierra +6.25 % contra enemigos normales\n(Recarga: 20 s)"
+  },
+  {
+   "id": "rey_baba",
+   "nombre": "Rey baba",
+   "nro": 16,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "DEF de todos los compañeros de grupo +8.25 % durante 5 s al atacar a enemigos de agua\n(Recarga: 10 s",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Rey baba está equipado, aparece cuando se cumple su requisito de aparición y se lanza contra el enemigo con un poderoso golpe que inflige Daño de agua y aplica un efecto adicional.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipe: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n30 % de reducción de velocidad de movimiento (10 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nVelocidad de movimiento -30% (10s)"
+  },
+  {
+   "id": "rojob",
+   "nombre": "RojoB",
+   "nro": 168,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Daño de rayo +6.57 % al atacar a un enemigo de rayo 10 veces"
+  },
+  {
+   "id": "romamaiz",
+   "nombre": "Romamaiz",
+   "nro": 135,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico +6.57 % contra enemigos normales\n(Recarga: 20 s)"
+  },
+  {
+   "id": "sapo_blindado",
+   "nombre": "Sapo blindado",
+   "nro": 159,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "DEF de todos los compañeros +6% durante 5s al recibir un impacto de jefe enemigo (Recarga: 20s)"
+  },
+  {
+   "id": "saporo",
+   "nombre": "Saporo",
+   "nro": 131,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "DEF +6.3 % durante 5 s al atacar a un jefe enemigo 10 veces",
+   "link": "Condición: Impactar con un ataque de fuego\nEfecto de habilidad: Si el monstruito Saporo está equipado, aparece cuando se cumple su requisito de aparición. Ataca mientras gira rápidamente hacia el enemigo, lo que inflige Daño físico y aplica efectos adicionales.\n\n[Requisito de aparición]\nImpactar con un ataque de fuego\nImpactar con un ataque de hielo\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\n\n[Efectos adicionales]\n5 % Reducción de RES a Fuego (5 s)\n5 % Reducción de RES a Hielo (5 s)\nTasa de daño: 20%\nTiempo de reaparición: 15 s\nRES Fuego -5% (5s)"
+  },
+  {
+   "id": "scar",
+   "nombre": "Scar",
+   "nro": 55,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño +8 % contra los jefes enemigos durante 5 segundos al asestar un golpe crítico",
+   "link": "Condición: Asestar un golpe crítico\nEfecto de habilidad: Si el monstruito Scar está equipado, aparece cuando se cumple su requisito de aparición. Carga contra el enemigo con golpes consecutivos rápidos y libera un alma de lobo que inflige Daño oscuro.\n\n[Requisito de aparición]\nAsestar un golpe crítico\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "secuaz_de_hielo",
+   "nombre": "Secuaz de hielo",
+   "nro": 90,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico de ataque de debilidad elemental +11 %",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Secuaz de hielo está equipado, aparece cuando se cumple su requisito de aparición. Se pone a dar vueltas y lanza fragmentos de hielo en múltiples ocasiones, lo que inflige Daño de hielo y aplica efectos adicionales.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efectos adicionales]\n5 % de aflicción de hielo (5 s)\nCongelación (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "secuaz_de_piedra",
+   "nombre": "Secuaz de piedra",
+   "nro": 40,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño de tierra del ataque +11 % al atacar con debilidad elemental",
+   "link": "Condición: Usar una habilidad de cambio\nEfecto de habilidad: Si el monstruito Secuaz de piedra está equipado, aparece cuando se cumple su requisito de aparición. Libera energía contra el enemigo, lo que inflige Daño de tierra y aplica un efecto adicional.\n\n[Requisito de aparición]\nUsar una habilidad de cambio\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n5 % Reducción de RES a Tierra (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "secuaz_dorado",
+   "nombre": "Secuaz dorado",
+   "nro": 41,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño de neutralización de ataque +11.55 % al atacar con debilidad elemental",
+   "link": "Condición: Usar una habilidad de cambio\nEfecto de habilidad: Si el monstruito Secuaz dorado está equipado, aparece con una postura defensiva cuando se cumple su requisito de aparición. Otorga un efecto adicional a los aliados cercanos.\n\n[Requisito de aparición]\nUsar una habilidad de cambio\n\n[Información de aparición]\nRecarga: 15 s\n\n[Efecto adicional]\nOtorga Superarmadura al personaje (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "secuaz_orco_rosa",
+   "nombre": "Secuaz orco rosa",
+   "nro": 43,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño físico +6.57 % contra enemigos normales\n(Recarga: 20 segundos)"
+  },
+  {
+   "id": "semilla_de_odong",
+   "nombre": "Semilla de odong",
+   "nro": 103,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Daño de tierra de habilidad de cambio +6.25 %"
+  },
+  {
+   "id": "silbinator",
+   "nombre": "Silbinator",
+   "nro": 179,
+   "region": "Sector 3",
+   "tipo": "normal",
+   "efecto de rango": "Daño Crítico +11,55 % durante 10 s tras atacar a un enemigo jefe 10 veces."
+  },
+  {
+   "id": "silfo",
+   "nombre": "Silfo",
+   "nro": 84,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Daño de tierra +6.25 % contra objetivos aéreos"
+  },
+  {
+   "id": "silfo_lenoso",
+   "nombre": "Silfo leñoso",
+   "nro": 86,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Daño crítico +6.25 % contra objetivos aéreos"
+  },
+  {
+   "id": "silfo_lenoso_jefe",
+   "nombre": "Silfo leñoso jefe",
+   "nro": 88,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico +6.25 % contra objetivos aéreos"
+  },
+  {
+   "id": "silfo_sanador",
+   "nombre": "Silfo sanador",
+   "nro": 87,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Daño de hielo +6.25 % contra objetivos aéreos"
+  },
+  {
+   "id": "soldado_trasgo",
+   "nombre": "Soldado trasgo",
+   "nro": 9,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño físico +6.25 % durante 5 segundos al usar 10 ataques básicos\n(Recarga: 20 s)"
+  },
+  {
+   "id": "sombra_azul",
+   "nombre": "Sombra azul",
+   "nro": 165,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "Daño de hielo de habilidad especial +11,55% al atacr con una habilidad especial de hielo"
+  },
+  {
+   "id": "sombra_de_amon",
+   "nombre": "Sombra de amon",
+   "nro": 68,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico de todos los compañeros +11.55 % durante 10 s al usar un contrataque con evasión",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Sombra de Amón está equipado, aparece cuando se cumple su requisito de aparición. Asesta tajos al enemigo con sus espadas dobles. A continuación, salta y asesta un golpe descendente, lo que inflige Daño oscuro, aplica un efecto adicional y lanza al enemigo por los aires.\n\n[Requisito de aparición]\nUsar una habilidad especial\nImpactar con una habilidad suprema\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n15 % de potenciador de daño recibido por debilidad elemental (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nDaño elemental débil recibido +15% (5s)"
+  },
+  {
+   "id": "sombra_del_monje",
+   "nombre": "Sombra del monje",
+   "nro": 63,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño de debilidad elemental +6.57 % durante 5 segundos al recibir un impacto\n(Recarga: 20 segundos)"
+  },
+  {
+   "id": "sombra_roja",
+   "nombre": "Sombra roja",
+   "nro": 164,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "Daño critico +11% durante 4s al usar una habilidad especial de hielo"
+  },
+  {
+   "id": "sorin",
+   "nombre": "Sorin",
+   "nro": 2,
+   "tipo": "legendario",
+   "efecto de rango": "Daño de hielo +21% durante 12s al usar una habilidad de cambio.\nObtiene Ascension al golpear con una habilidad suprema de modo que el daño contra jefes aumente un 14% durante 5s.\nAl infligir daño de hielo al enemigo, inflige un daño de hielo adicional equivalente al 14% del daño base. (recarga:10s)."
+  },
+  {
+   "id": "suhwa",
+   "nombre": "Suhwa",
+   "nro": 163,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "DEF +4.7 % durante 5 s al atacar enemigo viento10 veces"
+  },
+  {
+   "id": "sunek",
+   "nombre": "Sunek",
+   "nro": 162,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "DEF +4.7 % durante 5 s al atacar enemigo viento10 veces"
+  },
+  {
+   "id": "taglock",
+   "nombre": "Taglock",
+   "nro": 18,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "ATQ +5.5 % durante 10 s tras ejecutar con éxito 20 ataques\n(Recarga: 20 s)",
+   "link": "Condición: Usar una habilidad de cambio\nEfecto de habilidad: Si el monstruito Taglock está equipado, aparece cuando se cumple su requisito de aparición. Salta hacia el enemigo y ataca con un golpe de martillo descendente, lo que inflige Daño físico y lanza al enemigo por los aires.\n\n[Requisito de aparición]\nUsar una habilidad de cambio\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
   },
   {
    "id": "temerario",
@@ -2348,52 +2213,187 @@
    "efecto de rango": "Daño de neutralización +6,57 % durante 5 s al atacar a un enemigo de tipo Hielo"
   },
   {
-   "id": "lodo",
-   "nombre": "Lodo",
-   "nro": 188,
-   "region": "Sector 3",
+   "id": "teniente_segundo_trasgo",
+   "nombre": "Teniente segundo trasgo",
+   "nro": 8,
+   "region": "Elendor",
    "tipo": "normal",
-   "efecto de rango": "Daño de tierra +6,25 % durante 5 s tras recibir 10 golpes."
+   "efecto de rango": "Daño crítico +6.57 % durante 5 segundos al ejecutar un ataque básico 10 veces\n(Recarga: 20 s)"
   },
   {
-   "id": "ragnadon",
-   "nombre": "Ragnadon",
-   "nro": 189,
-   "region": "Sector 3",
+   "id": "tigre_de_nieve_fantasmal",
+   "nombre": "Tigre de nieve fantasmal",
+   "nro": 150,
+   "region": "Muwon",
    "tipo": "normal",
-   "efecto de rango": "RES al Fuego -8 % durante 10 s tras atacar a un enemigo de tipo jefe 10 veces"
+   "efecto de rango": "Daño de contencion +6,25% durante 5s al golpear con una habilidad de cambio"
   },
   {
-   "id": "raptor_fidelis",
-   "nombre": "Raptor fidelis",
-   "nro": 190,
-   "region": "Sector 3",
+   "id": "tigre_de_piedra_fantasmal",
+   "nombre": "Tigre de piedra fantasmal",
+   "nro": 151,
+   "region": "Muwon",
    "tipo": "normal",
-   "efecto de rango": "Probabilidad de crítico +11 % al usar ataques de elemento Rayo contra un enemigo que sufre el estado Rayo"
+   "efecto de rango": "Daño de contencion +8,4% durante 5s al golpear con una habilidad de cambio"
   },
   {
-   "id": "raptor_altus",
-   "nombre": "Raptor altus",
-   "nro": 191,
-   "region": "Sector 3",
+   "id": "tio_champi",
+   "nombre": "Tio champi",
+   "nro": 23,
+   "region": "Elendor",
    "tipo": "normal",
-   "efecto de rango": "Daño de Rayo +11,55 % durante 10 s al usar una Habilidad suprema"
+   "efecto de rango": "Daño de fuego de habilidad especial +8 %\n(Recarga: 15 segundos)",
+   "link": "Condición: Usar una finta\nEfecto de habilidad: Si el monstruito Tío champi está equipado, aparece cuando se cumple su requisito de aparición. Lanza de una patada un champi bomba contra el enemigo, lo que inflige Daño de fuego.\n\n[Requisito de aparición]\nUsar una finta\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
   },
   {
-   "id": "el_mas_alla",
-   "nombre": "El mas alla",
-   "nro": 192,
-   "region": "Sector 3",
+   "id": "tio_champi_verde",
+   "nombre": "Tio champi verde",
+   "nro": 24,
+   "region": "Elendor",
    "tipo": "normal",
-   "efecto de rango": "Probabilidad de crítico +11 % durante 10 s tras utilizar una Habilidad suprema"
+   "efecto de rango": "Daño de fuego de habilidad especial +8.4 %\n(Recarga: 15 segundos)",
+   "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Tío champi verde está equipado, aparece cuando se cumple su requisito de aparición. Genera champis venenosos letales cerca del enemigo, lo que inflige Daño de tierra.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
   },
   {
-   "id": "olvido",
-   "nombre": "Olvido",
-   "nro": 193,
+   "id": "titus",
+   "nombre": "Titus",
+   "nro": 183,
    "region": "Sector 3",
    "tipo": "normal",
-   "efecto de rango": "RES Viento -11,55 % durante 10 s al atacar con una Habilidad Especial de tipo Viento"
+   "efecto de rango": "DEF +4,69 % durante 5 s al atacar a un enemigo de tipo Rayo 10 veces"
+  },
+  {
+   "id": "topo_excavador",
+   "nombre": "Topo excavador",
+   "nro": 25,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico +6.25 % contra objetivos derribados"
+  },
+  {
+   "id": "topo_excavador_dorado",
+   "nombre": "Topo excavador dorado",
+   "nro": 26,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico +6.57 % contra objetivos derribados"
+  },
+  {
+   "id": "topo_gigante",
+   "nombre": "Topo gigante",
+   "nro": 35,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño de supresión +8 % contra objetivos derribados",
+   "link": "Condición: Lanzar al enemigo por los aires\nEfecto de habilidad: Si el monstruito Topo gigante está equipado, aparece cuando se cumple su requisito de aparición. Carga contra el enemigo mientras blande la pala, lo que inflige Daño físico.\n\n[Requisito de aparición]\nLanzar al enemigo por los aires\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "topo_gigante_excavador_dorado",
+   "nombre": "Topo gigante excavador dorado",
+   "nro": 36,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño de supresión +8.4 % contra objetivos derribados",
+   "link": "Condición: Lanzar al enemigo por los aires\nEfecto de habilidad: Si el monstruito Topo gigante excavador dorado está equipado, aparece cuando se cumple su requisito de aparición. Golpea fuerte al enemigo dos veces, lo que inflige Daño físico y lanza al enemigo por los aires.\n\n[Requisito de aparición]\nLanzar al enemigo por los aires\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "topo_tunelador",
+   "nombre": "Topo tunelador",
+   "nro": 27,
+   "region": "Elendor",
+   "tipo": "normal",
+   "efecto de rango": "Daño de tierra +6.25 % contra objetivos derribados"
+  },
+  {
+   "id": "tortarbol",
+   "nombre": "Tortarbol",
+   "nro": 161,
+   "region": "Muwon",
+   "tipo": "normal",
+   "efecto de rango": "DEF +6% durante 10s al asestar un golpe crítico a un enemigo jefe"
+  },
+  {
+   "id": "tortugui",
+   "nombre": "Tortugui",
+   "nro": 116,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Daño de habilidad de apoyo de todos los compañeros de grupo +6.25 % durante 5 s al recibir un impacto de un jefe enemigo"
+  },
+  {
+   "id": "tortugui_ronin",
+   "nombre": "Tortugui ronin",
+   "nro": 126,
+   "region": "Namryung",
+   "tipo": "normal",
+   "efecto de rango": "Daño físico +6.25 % durante 5 s al recibir un impacto de un jefe enemigo\n(Recarga: 20 s)"
+  },
+  {
+   "id": "trol",
+   "nombre": "Trol",
+   "nro": 49,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño de neutralización de habilidad suprema +6.25 %"
+  },
+  {
+   "id": "trol_azulado",
+   "nombre": "Trol azulado",
+   "nro": 66,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño de fuego +11.55 % contra jefes enemigos aturdidos",
+   "link": "Condición: Usar una habilidad de cambio\nEfecto de habilidad: Si el monstruito Trol azulado está equipado, aparece cuando se cumple su requisito de aparición. Golpea al enemigo dos veces con su hacha, lo que inflige Daño de fuego y lo lanza por los aires.\n\n[Requisito de aparición]\nUsar una habilidad de cambio\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\n\n[Efecto adicional]\n10 % Reducción de RES a Fuego (5 s)\nTasa de daño: 40%\nTiempo de reaparición: 15 s\nRES Fuego -10% (5s)"
+  },
+  {
+   "id": "trol_danino",
+   "nombre": "Trol dañino",
+   "nro": 50,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño de neutralización de habilidad suprema +6.57 %"
+  },
+  {
+   "id": "urgash",
+   "nombre": "Urgash",
+   "nro": 51,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "Daño de debilidad elemental de habilidad suprema +8 %",
+   "link": "Condición: Cuando se activa una ráfaga\nEfecto de habilidad: Si el monstruito Urgash está equipado, aparece cuando se cumple su requisito de aparición. Salta hacia el enemigo y lo golpea en numerosas ocasiones, lo que inflige Daño físico.\n\n[Requisito de aparición]\nCuando se activa una ráfaga\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 200 %\nRecarga: 5 s\nTasa de daño: 200%\nTiempo de reaparición: 5 s"
+  },
+  {
+   "id": "vampi",
+   "nombre": "Vampi",
+   "nro": 85,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Daño de tierra +6.57 % contra objetivos aéreos"
+  },
+  {
+   "id": "vampi_de_luna_llena",
+   "nombre": "Vampi de luna llena",
+   "nro": 89,
+   "region": "Serenia",
+   "tipo": "normal",
+   "efecto de rango": "Índice de crítico +6.57 % contra objetivos aéreos"
+  },
+  {
+   "id": "vectus",
+   "nombre": "Vectus",
+   "nro": 64,
+   "region": "Varhine",
+   "tipo": "normal",
+   "efecto de rango": "ATQ +4 % durante 10 segundos al recibir un impacto\n(Recarga: 20 s)",
+   "link": "Condición: Asestar un golpe crítico\nEfecto de habilidad: Si el monstruito Vectus está equipado, aparece cuando se cumple su requisito de aparición. Invoca una corona de espinas imbuida de energía del Vacío y la detona, lo que inflige Daño oscuro y lanza al enemigo por los aires.\n\n[Requisito de aparición]\nAsestar un golpe crítico\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 20 %\nRecarga: 15 s\nTasa de daño: 20%\nTiempo de reaparición: 15 s"
+  },
+  {
+   "id": "youkai_arboreo",
+   "nombre": "Youkai arboreo",
+   "nro": 106,
+   "region": "Surah",
+   "tipo": "normal",
+   "efecto de rango": "Daño de fuego de habilidad de cambio +6.25 %"
   }
  ],
  "P+A": [
@@ -3488,6 +3488,35 @@
    ]
   },
   {
+   "elemento": "Hielo",
+   "equipo": [
+    {
+     "personaje": "Narae",
+     "monsterlings": [
+      "Blanquin",
+      "Gulgak",
+      "Amon"
+     ]
+    },
+    {
+     "personaje": "Isabella",
+     "monsterlings": [
+      "Guardian de El Dorado",
+      "Secuaz de hielo",
+      "Luppo de Sombra Lunar"
+     ]
+    },
+    {
+     "personaje": "Ophelia",
+     "monsterlings": [
+      "Sombra Roja",
+      "Secuaz de hielo",
+      "Scar"
+     ]
+    }
+   ]
+  },
+  {
    "elemento": "Fuego",
    "equipo": [
     {
@@ -3981,5 +4010,5 @@
    ]
   }
  ],
- "_actualizado": "2026-12-06T20:11:42.852Z"
+ "_actualizado": "2026-12-07T14:18:18.504Z"
 }
