@@ -3488,35 +3488,6 @@
    ]
   },
   {
-   "elemento": "Hielo",
-   "equipo": [
-    {
-     "personaje": "Narae",
-     "monsterlings": [
-      "Blanquin",
-      "Gulgak",
-      "Amon"
-     ]
-    },
-    {
-     "personaje": "Isabella",
-     "monsterlings": [
-      "Guardian de El Dorado",
-      "Secuaz de hielo",
-      "Luppo de Sombra Lunar"
-     ]
-    },
-    {
-     "personaje": "Ophelia",
-     "monsterlings": [
-      "Sombra Roja",
-      "Secuaz de hielo",
-      "Scar"
-     ]
-    }
-   ]
-  },
-  {
    "elemento": "Fuego",
    "equipo": [
     {
@@ -4010,5 +3981,5 @@
    ]
   }
  ],
- "_actualizado": "2026-12-07T14:18:18.504Z"
+ "_actualizado": "2026-12-07T14:20:17.473Z"
 }
