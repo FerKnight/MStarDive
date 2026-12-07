@@ -1,9 +1,24 @@
 import { el, tags, norm } from '../utils.js';
 import { imagen, RUTAS } from '../imagen.js';
+import { filtroElementoEn } from '../filtros.js';
+
+// Palabras que se buscan en el efecto de rango y en el link para cada opción del filtro "Efecto".
+const EFECTOS = {
+  'ATQ': /\b(atq|ataque)\b/,
+  'DEF': /\b(def|defensa)\b/,
+  'RES': /\b(res|resistencia)\b/,
+  'Crítico': /critic/,
+  'Debilidad': /debilidad/
+};
+const textoEfecto = x => norm((x['efecto de rango'] || '') + ' ' + (x.link || ''));
 
 export default {
   nombre: 'Monsterlings',
-  filtros: [{ k: 'region', label: 'Región' }, { k: 'tipo', label: 'Tipo' }],
+  filtros: [
+    { k: 'region', label: 'Región', soloNombrados: true },
+    filtroElementoEn('efecto de rango', 'link'),
+    { k: 'efecto', label: 'Efecto', opciones: Object.keys(EFECTOS), coincide: (x, v) => EFECTOS[v].test(textoEfecto(x)) }
+  ],
   datos: db => db.Monsterlings,
   tarjeta(x) {
     // Legendarios con borde dorado; el resto sin borde.

@@ -1,9 +1,14 @@
 import { el, tags, claseGrado } from '../utils.js';
 import { imagen, RUTAS } from '../imagen.js';
+import { filtroElementoEn } from '../filtros.js';
 
 export default {
   nombre: 'Artefactos',
-  filtros: [{ k: 'tipo', label: 'Tipo' }, { k: 'grado', label: 'Grado' }],
+  filtros: [
+    { k: 'grado', label: 'Grado' },
+    filtroElementoEn('habilidad'),   // el elemento aparece escrito en la habilidad
+    { k: 'tipo', label: 'Tipo' }
+  ],
   datos: db => db.Artefactos,
   tarjeta(x) {
     const c = el('div', 'card ' + claseGrado(x.grado));

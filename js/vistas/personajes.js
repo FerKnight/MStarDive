@@ -5,7 +5,7 @@ import { abrirDetalle } from '../detalle.js';
 export default {
   nombre: 'Personajes',
   clase: 'grid',
-  filtros: [{ k: 'elemento', label: 'Elemento' }, { k: 'tipo', label: 'Tipo' }, { k: 'grado', label: 'Grado' }],
+  filtros: [{ k: 'grado', label: 'Grado' }, { k: 'elemento', label: 'Elemento' }, { k: 'tipo', label: 'Tipo' }],
   datos: db => db.Personajes,
   tarjeta(x, db) {
     const c = el('div', 'card click ' + claseGrado(x.grado));

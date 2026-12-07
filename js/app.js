@@ -25,12 +25,25 @@ function nav() {
   });
 }
 
+// Valores que no cuentan como "región nombrada".
+const SIN_NOMBRE = /^(-|—|n\/?a|ninguna?|sin regi[oó]n)$/i;
+
+// Opciones de un filtro: las definidas en la vista o, si no hay, los valores distintos de la hoja.
+function opcionesDe(d) {
+  if (d.opciones) return d.opciones;
+  const vistos = (vista.datos(db) || []).map(x => x[d.k])
+    .filter(v => v !== undefined && v !== null && String(v).trim() !== '')
+    .map(v => String(v).trim())
+    .filter(v => !(d.soloNombrados && SIN_NOMBRE.test(v)));
+  return [...new Set(vistos)].sort();
+}
+
 // Filtros con 3 o más opciones: selección múltiple. Con menos: lista simple.
 function filtros() {
   const bar = $('#filtros');
   bar.replaceChildren();
-  (vista.filtros || []).forEach(({ k, label }) => {
-    const valores = [...new Set((vista.datos(db) || []).map(x => String(x[k])))].sort();
+  (vista.filtros || []).forEach(d => {
+    const { k, label } = d, valores = opcionesDe(d);
     if (valores.length >= 3) {
       bar.append(multiselect(label, valores, f[k] || [], sel => { f[k] = sel; contenido(); }));
       return;
