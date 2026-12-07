@@ -25,7 +25,10 @@ nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
 nav button{border-radius:999px;padding:7px 16px}
 nav button.on{background:linear-gradient(135deg,var(--ac),var(--ac2));color:#0a0d1c;border-color:transparent;font-weight:600}
 .bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
-.bar:empty{display:none}
+.bar.buscando select,.bar.buscando .ms{display:none}
+.limpiar{border-style:dashed}
+.limpiar:disabled{opacity:.4;cursor:default}
+.limpiar:disabled:hover{background:var(--card);border-color:var(--line)}
 
 button{background:var(--card);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:7px 14px;
   font:inherit;cursor:pointer;transition:background .15s,border-color .15s}

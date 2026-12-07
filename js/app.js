@@ -42,7 +42,16 @@ function filtros() {
     s.onchange = () => { f[k] = s.value; contenido(); };
     bar.append(s);
   });
+  // Botón disponible en todas las pestañas: borra filtros y búsqueda.
+  const limpiar = el('button', 'limpiar', 'Limpiar filtros');
+  limpiar.id = 'limpiar';
+  limpiar.type = 'button';
+  limpiar.onclick = () => { f = { q: '' }; $('#q').value = ''; dibujar(); };
+  bar.append(limpiar);
 }
+
+// Hay algo que limpiar si existe búsqueda o algún filtro con valor.
+const hayFiltros = () => Object.keys(f).some(k => (k === 'q' ? f.q : Array.isArray(f[k]) ? f[k].length : f[k]));
 
 // Búsqueda global: una sección por pestaña con sus coincidencias (los filtros no se aplican).
 function resultadosGlobales() {
@@ -59,7 +68,8 @@ function resultadosGlobales() {
 }
 
 function contenido() {
-  $('#filtros').style.display = f.q ? 'none' : '';
+  $('#filtros').classList.toggle('buscando', !!f.q);
+  $('#limpiar').disabled = !hayFiltros();
   $('#main').replaceChildren(f.q ? resultadosGlobales()
     : vista.render ? vista.render(db, f) : renderLista(vista, db, f));
 }
