@@ -7,6 +7,7 @@ import { renderLista, contar } from './vistas/lista.js';
 import { recargaTotal } from './refrescar.js';
 import { multiselect } from './multiselect.js';
 import { barraIconos } from './barraiconos.js';
+import { iniciarPWA, precachear } from './pwa.js';
 
 // La pestaña activa se recuerda mientras la pestaña del navegador siga abierta:
 // al recargar se mantiene; al cerrar y volver a abrir la web se empieza en Personajes.
@@ -119,5 +120,7 @@ $('#dlg').addEventListener('click', e => {
 });
 $('#marca').onclick = () => { $('#main').textContent = 'Actualizando…'; recargaTotal(); };
 
-cargarDB().then(d => { db = d; dibujar(); })
+iniciarPWA();
+
+cargarDB().then(d => { db = d; dibujar(); precachear(); })
   .catch(() => { $('#main').textContent = 'No se pudo cargar data/db.json. Publica la base de datos y abre la web desde GitHub Pages.'; });

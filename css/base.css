@@ -11,7 +11,7 @@ body{margin:0;min-height:100vh;color:var(--tx);font:15px/1.55 system-ui,-apple-s
 
 /* Encabezado: logo y nombre a la izquierda, buscador a la derecha */
 header{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:16px;
-  padding:12px 22px;background:rgba(10,13,28,.78);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  padding:calc(12px + env(safe-area-inset-top,0px)) 22px 12px;background:rgba(10,13,28,.78);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 header input{flex:1;max-width:420px;min-width:0;margin-left:auto}
 h1{margin:0;line-height:1}
 .marca{display:flex;align-items:center;gap:10px;background:none;border:0;padding:0;border-radius:8px;
@@ -20,12 +20,13 @@ h1{margin:0;line-height:1}
 .logo{height:28px;width:auto;filter:drop-shadow(0 0 8px rgba(142,162,255,.7))}
 
 /* Contenido: pestañas, filtros y vista */
-.pagina{max-width:1120px;margin:0 auto;padding:18px 18px 40px}
+.pagina{max-width:1120px;margin:0 auto;padding:18px 18px calc(40px + env(safe-area-inset-bottom,0px))}
 nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
 nav button{border-radius:999px;padding:7px 16px}
 nav button.on{background:linear-gradient(135deg,var(--ac),var(--ac2));color:#0a0d1c;border-color:transparent;font-weight:600}
 .bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
 .bar.buscando select,.bar.buscando .ms,.bar.buscando .iconos{display:none}
+.instalar{flex:none;white-space:nowrap}
 .limpiar{border-style:dashed}
 .limpiar:disabled{opacity:.4;cursor:default}
 .limpiar:disabled:hover{background:var(--card);border-color:var(--line)}
@@ -40,7 +41,7 @@ input:focus,select:focus,button:focus-visible{outline:0;border-color:var(--ac);b
 select option{background:#141a38;color:var(--tx)}
 
 @media(max-width:640px){
-  header{padding:10px 14px;gap:10px}
+  header{padding:calc(10px + env(safe-area-inset-top,0px)) 14px 10px;gap:10px}
   .marca{font-size:19px}
   .logo{height:24px}
   .pagina{padding:14px 12px 30px}

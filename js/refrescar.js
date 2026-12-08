@@ -7,5 +7,7 @@ export async function recargaTotal() {
   if ('caches' in window) {
     try { await Promise.all((await caches.keys()).map(k => caches.delete(k))); } catch (e) {}
   }
+  // Busca una versión nueva del service worker antes de recargar.
+  try { const reg = await navigator.serviceWorker?.getRegistration(); await reg?.update(); } catch (e) {}
   location.reload();
 }
