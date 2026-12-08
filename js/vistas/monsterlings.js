@@ -27,7 +27,13 @@ export default {
     const cab = el('div', 'fila'), info = el('div');
     info.append(el('h3', 0, x.nombre), tags(['#' + x.nro, x.region, x.tipo]));
     cab.append(imagen(RUTAS.monsterlings + x.id + '.png', x.nombre, 'mini'), info);
-    c.append(cab, el('div', 0, x['efecto de rango']), el('div', 'mut', x.link));
+    c.append(cab, el('div', 0, x['efecto de rango']));
+    // Si el monsterling tiene efecto de link, se muestra en un bloque expandible.
+    if (x.link) {
+      const d = el('details');
+      d.append(el('summary', 0, 'Efecto de link'), el('div', 0, x.link));
+      c.append(d);
+    }
     return c;
   }
 };
