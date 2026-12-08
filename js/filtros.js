@@ -11,3 +11,9 @@ export const enTexto = (...campos) => (x, v) =>
 export const filtroElementoEn = (...campos) => ({
   k: 'elemTexto', label: 'Elemento', opciones: ELEMENTOS, coincide: enTexto(...campos)
 });
+
+// Filtro "Elemento" como barra de iconos, para datos que tienen un campo `elemento`.
+export const filtroElementoIconos = {
+  k: 'elemento', label: 'Elemento', opciones: ELEMENTOS, iconos: true,
+  coincide: (x, v) => norm(x.elemento) === norm(v)
+};

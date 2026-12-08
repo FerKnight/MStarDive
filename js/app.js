@@ -6,6 +6,7 @@ import { VISTAS } from './vistas/index.js';
 import { renderLista, contar } from './vistas/lista.js';
 import { recargaTotal } from './refrescar.js';
 import { multiselect } from './multiselect.js';
+import { barraIconos } from './barraiconos.js';
 
 // La pestaña activa se recuerda mientras la pestaña del navegador siga abierta:
 // al recargar se mantiene; al cerrar y volver a abrir la web se empieza en Personajes.
@@ -44,6 +45,10 @@ function filtros() {
   bar.replaceChildren();
   (vista.filtros || []).forEach(d => {
     const { k, label } = d, valores = opcionesDe(d);
+    if (d.iconos) {
+      bar.append(barraIconos(valores, f[k] || [], sel => { f[k] = sel; contenido(); }));
+      return;
+    }
     if (valores.length >= 3) {
       bar.append(multiselect(label, valores, f[k] || [], sel => { f[k] = sel; contenido(); }));
       return;
