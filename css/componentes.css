@@ -3,6 +3,7 @@
 .e-tierra{--e:var(--tierra)}.e-viento{--e:var(--viento)}
 
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(172px,1fr));gap:12px}
+.grid.arriba{align-items:start}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
 
 .card{background:var(--card);border:1px solid var(--b,var(--line));
