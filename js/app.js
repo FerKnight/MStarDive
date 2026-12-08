@@ -100,6 +100,11 @@ function dibujar() {
 
 $('#q').oninput = () => { f.q = $('#q').value.trim(); if (db) contenido(); };
 $('#dlgc').onclick = () => $('#dlg').close();
+// Pulsar fuera de la ventana también la cierra (se comparan las coordenadas del clic con el recuadro).
+$('#dlg').addEventListener('click', e => {
+  const r = e.currentTarget.getBoundingClientRect();
+  if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) e.currentTarget.close();
+});
 $('#marca').onclick = () => { $('#main').textContent = 'Actualizando…'; recargaTotal(); };
 
 cargarDB().then(d => { db = d; dibujar(); })

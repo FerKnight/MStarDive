@@ -24,7 +24,7 @@ function artefactos(b, p, db) {
   sec(b, 'Artefactos');
   [['Principal', pa['artefacto principal']], ['Alternativa', pa.alternativa]].forEach(([etiqueta, n]) => {
     if (!n) return;
-    const a = by(db.Artefactos, 'nombre', n), c = el('div', 'card');
+    const a = by(db.Artefactos, 'nombre', n), c = el('div', 'card ' + (a ? claseGrado(a.grado) : ''));   // borde según el grado
     const fila = el('div', 'fila'), info = el('div');
     info.append(el('div', 'mut', etiqueta), el('b', 0, n));
     if (a && a.subestadistica) info.append(el('div', 'mut', a.subestadistica));
