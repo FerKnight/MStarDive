@@ -3,7 +3,7 @@ import { $, el, by, rows, tags, sec, claseGrado } from './utils.js';
 import { retrato, imagen, RUTAS } from './imagen.js';
 
 const PIEZAS = ['c', 'p', 'g', 'b'];
-const SLOTS_MONSTER = [['link', 'Link'], ['e2', 'E2'], ['e3', 'E3'], ['legendario', 'Legendario']];
+const SLOTS_MONSTER = ['link', 'e2', 'e3', 'legendario'];   // columnas de P+M, en orden; la primera es el Link
 
 // Miniatura con la imagen del elemento de la hoja, o la inicial si falta.
 const miniatura = (ruta, nombre, clase) => imagen(ruta, nombre, clase);
@@ -46,7 +46,9 @@ function letras(texto, set) {
   return set ? PIEZAS.filter(k => set[k]) : [];
 }
 
-// Cada set con sus piezas (imágenes) y sus efectos de 2P y 4P.
+// Todas las piezas en una misma línea horizontal y debajo los efectos.
+// Un solo set: sus 4 piezas con los efectos de 2 y 4 piezas.
+// Dos sets distintos: 2 piezas de cada uno (4 en total) y solo el efecto de 2 piezas de cada set.
 function equipamientos(b, p, db) {
   const pe = rows(db['P+E'], 'nombre', p.nombre);
   if (!pe.length) return;
@@ -54,24 +56,32 @@ function equipamientos(b, p, db) {
   pe.forEach(r => {
     const c = el('div', 'card');
     c.append(el('b', 0, r.rol));
-    [[r.equipo1, r.piezas1], [r.equipo2, r.piezas2]].forEach(([id, pz]) => {
-      if (!id) return;
-      const q = by(db.Equipamientos, 'id', id), bloque = el('div', 'conj');
-      bloque.append(el('b', 0, q ? q.nombre : id));
-      if (q) {
-        const img = el('div', 'piezas');
-        letras(pz, q).forEach(k => img.append(imagen(RUTAS.equipamientos + q.id + '_' + k + '.png', k.toUpperCase(), 'pieza')));
-        bloque.append(img);
-        if (q['efecto 2p']) bloque.append(el('div', 'mut', '2P: ' + q['efecto 2p']));
-        if (q['efecto 4p']) bloque.append(el('div', 'mut', '4P: ' + q['efecto 4p']));
-      }
+    const sets = [[r.equipo1, r.piezas1], [r.equipo2, r.piezas2]].filter(([id]) => id)
+      .map(([id, pz]) => ({ id, pz, q: by(db.Equipamientos, 'id', id) }));
+    const doble = sets.length === 2;
+
+    const fila = el('div', 'piezas');
+    sets.forEach(s => {
+      if (!s.q) return;
+      let ls = letras(s.pz, s.q);
+      if (doble) ls = ls.slice(0, 2);
+      ls.forEach(k => fila.append(imagen(RUTAS.equipamientos + s.q.id + '_' + k + '.png', k.toUpperCase(), 'pieza')));
+    });
+    c.append(fila);
+
+    sets.forEach(s => {
+      const bloque = el('div', 'conj');
+      bloque.append(el('b', 0, s.q ? s.q.nombre : s.id));
+      if (s.q && s.q['efecto 2p']) bloque.append(el('div', 'mut', '2 piezas: ' + s.q['efecto 2p']));
+      if (s.q && !doble && s.q['efecto 4p']) bloque.append(el('div', 'mut', '4 piezas: ' + s.q['efecto 4p']));
       c.append(bloque);
     });
     b.append(c);
   });
 }
 
-// Cada monsterling con su imagen; sus efectos están ocultos y se expanden.
+// Monsterlings en una línea horizontal (el primero es el Link, con borde rojo), el efecto de rango de
+// cada uno equipado y, solo para el Link, su efecto de link en un bloque expandible.
 function monsterlings(b, p, db) {
   const pm = rows(db['P+M'], 'nombre', p.nombre);
   if (!pm.length) return;
@@ -79,24 +89,30 @@ function monsterlings(b, p, db) {
   pm.forEach(r => {
     const c = el('div', 'card');
     c.append(el('b', 0, r.rol));
-    SLOTS_MONSTER.forEach(([k, etiqueta]) => {
-      const n = r[k];
-      if (!n) return;
-      const m = by(db.Monsterlings, 'nombre', n);
-      const info = el('div');
-      info.append(el('b', 0, n), el('div', 'mut', etiqueta));
-      const img = m ? miniatura(RUTAS.monsterlings + m.id + '.png', n, 'chico') : el('span', 'sin-img chico', n.charAt(0).toUpperCase());
-      if (m && (m['efecto de rango'] || m.link)) {
-        const d = el('details', 'det-fila'), s = el('summary');
-        s.append(img, info);
-        d.append(s, el('div', 0, m['efecto de rango']), el('div', 'mut', m.link));
-        c.append(d);
-      } else {
-        const fila = el('div', 'fila');
-        fila.append(img, info);
-        c.append(fila);
-      }
+    const equipados = SLOTS_MONSTER.filter(k => r[k]).map(k => ({ k, n: r[k], m: by(db.Monsterlings, 'nombre', r[k]) }));
+
+    const fila = el('div', 'fila-mons');
+    equipados.forEach(({ k, n, m }) => {
+      const it = el('div', 'mon-it' + (k === 'link' ? ' es-link' : ''));
+      it.title = n;
+      it.append(m ? imagen(RUTAS.monsterlings + m.id + '.png', n, 'chico') : el('span', 'sin-img chico', n.charAt(0).toUpperCase()), el('span', 0, n));
+      fila.append(it);
     });
+    c.append(fila);
+
+    equipados.forEach(({ n, m }) => {
+      if (!m || !m['efecto de rango']) return;
+      const d = el('div', 'efecto');
+      d.append(el('b', 0, n + ': '), m['efecto de rango']);
+      c.append(d);
+    });
+
+    const enlace = equipados.find(e => e.k === 'link');
+    if (enlace && enlace.m && enlace.m.link) {
+      const d = el('details');
+      d.append(el('summary', 0, 'Efecto de link'), el('div', 0, enlace.m.link));
+      c.append(d);
+    }
     b.append(c);
   });
 }

@@ -1,4 +1,4 @@
-:root{--lila:#b794f6;--oro:#f5c542}
+:root{--lila:#b794f6;--oro:#f5c542;--rojo:#ff4d4d}
 .e-fuego{--e:var(--fuego)}.e-hielo{--e:var(--hielo)}.e-rayo{--e:var(--rayo)}
 .e-tierra{--e:var(--tierra)}.e-viento{--e:var(--viento)}
 
@@ -84,9 +84,9 @@ dialog h2{margin:0 0 6px;font-size:24px}
 details{margin-top:8px}
 summary{cursor:pointer;color:var(--ac);font-size:13px}
 details>div{margin-top:6px}
-.det-fila{margin-top:10px}
-.det-fila summary{display:flex;align-items:center;gap:10px;list-style:none;color:var(--tx);font-size:15px}
-.det-fila summary::-webkit-details-marker{display:none}
-.det-fila summary::after{content:"▾";margin-left:auto;color:var(--mut)}
-.det-fila[open] summary::after{content:"▴"}
+.efecto{margin-top:8px;font-size:14px}
+.fila-mons{display:flex;gap:10px;margin-top:8px;overflow-x:auto;padding-bottom:2px}
+.mon-it{display:flex;flex-direction:column;align-items:center;gap:4px;flex:none;width:68px;font-size:11px;line-height:1.2;color:var(--mut);text-align:center}
+.mon-it .chico{width:56px;height:56px;border:2px solid transparent}
+.mon-it.es-link .chico{border-color:var(--rojo);box-shadow:0 0 10px rgba(255,77,77,.35)}
 @media(max-width:480px){.cab-ficha .retrato{width:116px}}
