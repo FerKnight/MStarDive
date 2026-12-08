@@ -91,3 +91,11 @@ details>div{margin-top:6px}
 .mon-it .chico{width:56px;height:56px;border:2px solid transparent}
 .mon-it.es-link .chico{border-color:var(--rojo);box-shadow:0 0 10px rgba(255,77,77,.35)}
 @media(max-width:480px){.cab-ficha .retrato{width:116px}}
+
+/* Tarjetas de artefactos: mismo tamaño cuando están plegadas */
+.arti h3{font-size:15px;line-height:1.25;min-height:2.5em;margin:0 0 6px;overflow:hidden;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.arti .ats{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:54px}
+.arti .ats .tag{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* Al expandir la habilidad, la tarjeta crece y muestra el nombre completo */
+.arti:has(details[open]) h3{display:block;min-height:0;overflow:visible}

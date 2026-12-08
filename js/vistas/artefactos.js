@@ -1,4 +1,4 @@
-import { el, tags, claseGrado } from '../utils.js';
+import { el, claseGrado } from '../utils.js';
 import { imagen, RUTAS } from '../imagen.js';
 import { filtroElementoEn } from '../filtros.js';
 
@@ -12,10 +12,22 @@ export default {
   ],
   datos: db => db.Artefactos,
   tarjeta(x) {
-    const c = el('div', 'card ' + claseGrado(x.grado));
+    const c = el('div', 'card arti ' + claseGrado(x.grado));
     const foto = el('div', 'retrato');
     foto.append(imagen(RUTAS.artefactos + x.id + '.png', x.nombre, 'foto'));
-    c.append(foto, el('h3', 0, x.nombre), tags([x.tipo, x.subestadistica]));
+
+    const nombre = el('h3', 0, x.nombre);
+    nombre.title = x.nombre;
+
+    // Tipo y subestadística, cada uno en su línea: así todas las tarjetas miden lo mismo.
+    const datos = el('div', 'ats');
+    [x.tipo, x.subestadistica].filter(Boolean).forEach(t => {
+      const e = el('span', 'tag', t);
+      e.title = t;
+      datos.append(e);
+    });
+
+    c.append(foto, nombre, datos);
     if (x.habilidad) {
       const d = el('details');
       d.append(el('summary', 0, 'Habilidad'), el('div', 0, x.habilidad));
