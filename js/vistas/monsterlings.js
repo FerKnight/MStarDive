@@ -10,6 +10,8 @@ const EFECTOS = {
   'Crítico': /critic/,
   'Debilidad': /debilidad/
 };
+// Un monsterling tiene link si la columna link trae texto (se ignoran celdas vacías o con "-").
+const tieneLink = x => !!x.link && !['', '-'].includes(String(x.link).trim());
 const textoEfecto = x => norm((x['efecto de rango'] || '') + ' ' + (x.link || ''));
 
 export default {
@@ -17,7 +19,8 @@ export default {
   filtros: [
     { k: 'region', label: 'Región', soloNombrados: true },
     filtroElementoEn('efecto de rango', 'link'),
-    { k: 'efecto', label: 'Efecto', opciones: Object.keys(EFECTOS), coincide: (x, v) => EFECTOS[v].test(textoEfecto(x)) }
+    { k: 'efecto', label: 'Efecto', opciones: Object.keys(EFECTOS), coincide: (x, v) => EFECTOS[v].test(textoEfecto(x)) },
+    { k: 'conlink', label: 'Link', opciones: ['Con Link', 'Sin Link'], coincide: (x, v) => (v === 'Con Link') === tieneLink(x) }
   ],
   // Siempre ordenados por número (nro), de menor a mayor.
   datos: db => [...(db.Monsterlings || [])].sort((a, b) => (Number(a.nro) || 0) - (Number(b.nro) || 0)),
@@ -29,7 +32,7 @@ export default {
     cab.append(imagen(RUTAS.monsterlings + x.id + '.png', x.nombre, 'mini'), info);
     c.append(cab, el('div', 0, x['efecto de rango']));
     // Si el monsterling tiene efecto de link, se muestra en un bloque expandible.
-    if (x.link) {
+    if (tieneLink(x)) {
       const d = el('details');
       d.append(el('summary', 0, 'Efecto de link'), el('div', 0, x.link));
       c.append(d);
