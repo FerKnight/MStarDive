@@ -19,7 +19,8 @@ export default {
     filtroElementoEn('efecto de rango', 'link'),
     { k: 'efecto', label: 'Efecto', opciones: Object.keys(EFECTOS), coincide: (x, v) => EFECTOS[v].test(textoEfecto(x)) }
   ],
-  datos: db => db.Monsterlings,
+  // Siempre ordenados por número (nro), de menor a mayor.
+  datos: db => [...(db.Monsterlings || [])].sort((a, b) => (Number(a.nro) || 0) - (Number(b.nro) || 0)),
   tarjeta(x) {
     // Legendarios con borde dorado; el resto sin borde.
     const c = el('div', 'card ' + (norm(x.tipo) === 'legendario' ? 'leg' : 'sin-borde'));

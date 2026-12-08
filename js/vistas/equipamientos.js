@@ -20,8 +20,8 @@ export default {
     PIEZAS.filter(k => x[k]).forEach(k =>
       piezas.append(imagen(RUTAS.equipamientos + x.id + '_' + k + '.png', k.toUpperCase(), 'pieza')));
     c.append(el('h3', 0, x.nombre), piezas,
-      el('div', 0, x['efecto 2p'] ? '2P: ' + x['efecto 2p'] : ''),
-      el('div', 0, x['efecto 4p'] ? '4P: ' + x['efecto 4p'] : ''));
+      el('div', 0, x['efecto 2p'] ? '2 piezas: ' + x['efecto 2p'] : ''),
+      el('div', 0, x['efecto 4p'] ? '4 piezas: ' + x['efecto 4p'] : ''));
     return c;
   }
 };

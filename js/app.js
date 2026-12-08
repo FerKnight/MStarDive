@@ -46,7 +46,7 @@ function filtros() {
   (vista.filtros || []).forEach(d => {
     const { k, label } = d, valores = opcionesDe(d);
     if (d.iconos) {
-      bar.append(barraIconos(valores, f[k] || [], sel => { f[k] = sel; contenido(); }));
+      bar.append(barraIconos(valores, f[k] || [], sel => { f[k] = sel; contenido(); }, d.unico));
       return;
     }
     if (valores.length >= 3) {
@@ -68,8 +68,19 @@ function filtros() {
   bar.append(limpiar);
 }
 
-// Hay algo que limpiar si existe búsqueda o algún filtro con valor.
-const hayFiltros = () => Object.keys(f).some(k => (k === 'q' ? f.q : Array.isArray(f[k]) ? f[k].length : f[k]));
+// Los filtros "únicos" (un solo elemento a la vez) siempre tienen una opción marcada por defecto.
+const esUnico = k => (vista.filtros || []).some(d => d.k === k && d.unico);
+
+function predeterminados() {
+  (vista.filtros || []).filter(d => d.unico && !(f[d.k] && f[d.k].length)).forEach(d => {
+    const ops = opcionesDe(d), datos = vista.datos(db) || [];
+    f[d.k] = [ops.find(o => datos.some(x => d.coincide(x, o))) || ops[0]];   // primera opción que tenga datos
+  });
+}
+
+// Hay algo que limpiar si existe búsqueda o algún filtro con valor (sin contar los únicos).
+const hayFiltros = () => Object.keys(f).some(k =>
+  k === 'q' ? f.q : esUnico(k) ? false : Array.isArray(f[k]) ? f[k].length : f[k]);
 
 // Búsqueda global: una sección por pestaña con sus coincidencias (los filtros no se aplican).
 function resultadosGlobales() {
@@ -94,6 +105,7 @@ function contenido() {
 
 function dibujar() {
   nav();
+  predeterminados();
   filtros();
   contenido();
 }

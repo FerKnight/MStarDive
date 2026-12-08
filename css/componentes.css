@@ -57,15 +57,17 @@ dialog h2{margin:0 0 6px;font-size:24px}
 .ms-panel input{padding:0;width:16px;height:16px;border:0;background:none;box-shadow:none;accent-color:var(--ac)}
 
 /* Pestaña Equipos */
-.cols.ancho{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.cols.ancho{grid-template-columns:repeat(auto-fit,minmax(324px,1fr))}
 .miembro{padding:8px 0;border-top:1px solid var(--line)}
 .miembro:first-child{border-top:0;padding-top:0}
 .miembro:last-child{padding-bottom:0}
 .miembro .fila{margin-bottom:6px}
 .chico{width:46px;height:46px;flex:none;border-radius:10px;object-fit:cover}
 .sin-img.chico{font-size:18px}
-.mons{display:flex;gap:10px;flex-wrap:wrap}
-.mon{display:flex;flex-direction:column;align-items:center;width:64px;gap:3px;font-size:11px;line-height:1.2;color:var(--mut);text-align:center}
+.mons{display:flex;gap:8px;flex-wrap:nowrap}
+.mon{display:flex;flex-direction:column;align-items:center;flex:none;width:60px;gap:3px;font-size:11px;line-height:1.2;color:var(--mut);text-align:center}
+.mon .chico{width:54px;height:54px}
+.mon.pj{padding-right:8px;margin-right:2px;border-right:1px solid var(--line)}
 
 /* Barra seleccionable de iconos (elementos) */
 .iconos{display:flex;gap:6px;flex-wrap:wrap}

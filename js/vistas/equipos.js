@@ -4,33 +4,35 @@ import { filtroElementoIconos } from '../filtros.js';
 
 // Texto buscable de un equipo: elemento, personajes y monsterlings.
 const texto = t => [t.elemento, ...t.equipo.flatMap(m => [m.personaje, ...m.monsterlings])].join(' ');
-const FILTROS = [filtroElementoIconos];
+const FILTROS = [filtroElementoIconos];   // un solo elemento a la vez
 const filtrar = (db, f) => (db.Equipos || []).filter(t =>
   (!f.q || has({ a: texto(t) }, f.q)) && coincide(t, { ...f, q: '' }, FILTROS));
 
-// Miniatura: usa la imagen si el nombre existe en la hoja correspondiente; si no, la inicial.
-function miniatura(db, hoja, ruta, nombre, clase) {
+// Icono con el nombre debajo. Usa la imagen si el nombre existe en la hoja; si no, la inicial.
+function item(db, hoja, ruta, nombre, extra) {
   const fila = by(db[hoja], 'nombre', nombre);
-  return fila ? imagen(ruta + fila.id + '.png', nombre, clase) : el('span', 'sin-img ' + clase, nombre.charAt(0).toUpperCase());
+  const it = el('div', 'mon ' + extra);
+  it.title = nombre;
+  it.append(
+    fila ? imagen(ruta + fila.id + '.png', nombre, 'chico') : el('span', 'sin-img chico', nombre.charAt(0).toUpperCase()),
+    el('span', 0, nombre)
+  );
+  return it;
 }
 
-// Un integrante del equipo: personaje con sus monsterlings.
+// Un integrante: el personaje y sus monsterlings en una misma línea.
 function integrante(db, m) {
-  const c = el('div', 'miembro'), cab = el('div', 'fila'), mons = el('div', 'mons');
-  cab.append(miniatura(db, 'Personajes', RUTAS.personajes, m.personaje, 'chico'), el('b', 0, m.personaje));
-  m.monsterlings.forEach(n => {
-    const mo = el('div', 'mon');
-    mo.title = n;
-    mo.append(miniatura(db, 'Monsterlings', RUTAS.monsterlings, n, 'chico'), el('span', 0, n));
-    mons.append(mo);
-  });
-  c.append(cab, mons);
+  const fila = el('div', 'mons');
+  fila.append(item(db, 'Personajes', RUTAS.personajes, m.personaje, 'pj'));
+  m.monsterlings.forEach(n => fila.append(item(db, 'Monsterlings', RUTAS.monsterlings, n, '')));
+  const c = el('div', 'miembro');
+  c.append(fila);
   return c;
 }
 
 export default {
   nombre: 'Equipos',
-  filtros: FILTROS,   // barra de iconos de elementos
+  filtros: FILTROS,
   datos: db => db.Equipos,
   coincidencias: (db, f) => filtrar(db, f).length,
   render(db, f) {
