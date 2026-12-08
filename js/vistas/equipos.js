@@ -1,4 +1,4 @@
-import { el, has, by, claseElem, coincide } from '../utils.js';
+import { el, has, by, norm, claseElem, coincide } from '../utils.js';
 import { imagen, RUTAS } from '../imagen.js';
 import { filtroElementoIconos } from '../filtros.js';
 
@@ -8,13 +8,23 @@ const FILTROS = [filtroElementoIconos];   // un solo elemento a la vez
 const filtrar = (db, f) => (db.Equipos || []).filter(t =>
   (!f.q || has({ a: texto(t) }, f.q)) && coincide(t, { ...f, q: '' }, FILTROS));
 
-// Icono con el nombre debajo. Usa la imagen si el nombre existe en la hoja; si no, la inicial.
+// Nombres abreviados que se usan en la pestaña Equipos de la hoja -> id real (nombre del archivo de imagen).
+// Para agregar otro, añade una línea con el nombre en minúsculas.
+const ALIAS = {
+  Personajes: {
+    'verna v.': 'verna_verano',
+    'francis v.': 'francis_verano'
+  },
+  Monsterlings: {}
+};
+
+// Icono con el nombre debajo. Usa la imagen si el nombre (o su alias) existe en la hoja; si no, la inicial.
 function item(db, hoja, ruta, nombre, extra) {
-  const fila = by(db[hoja], 'nombre', nombre);
+  const id = ALIAS[hoja][norm(nombre)] || (by(db[hoja], 'nombre', nombre) || {}).id;
   const it = el('div', 'mon ' + extra);
   it.title = nombre;
   it.append(
-    fila ? imagen(ruta + fila.id + '.png', nombre, 'chico') : el('span', 'sin-img chico', nombre.charAt(0).toUpperCase()),
+    id ? imagen(ruta + id + '.png', nombre, 'chico') : el('span', 'sin-img chico', nombre.charAt(0).toUpperCase()),
     el('span', 0, nombre)
   );
   return it;
