@@ -2626,6 +2626,11 @@
    "nombre": "Yeonhwa",
    "artefacto principal": "Loto sombrío",
    "alternativa": "Oscuridad siniestra"
+  },
+  {
+   "nombre": "Daisy Invierno",
+   "artefacto principal": "Sobrellevando el invierno",
+   "alternativa": "Presagio de despertar"
   }
  ],
  "P+R": [
@@ -4056,5 +4061,5 @@
    ]
   }
  ],
- "_actualizado": "2026-12-23T05:48:01.974Z"
+ "_actualizado": "2026-12-23T05:53:01.325Z"
 }
