@@ -2508,6 +2508,11 @@
    "alternativa": "Halo celestial de sabiduría"
   },
   {
+   "nombre": "Daisy Invierno",
+   "artefacto principal": "Sobrellevando el invierno",
+   "alternativa": "Presagio de despertar"
+  },
+  {
    "nombre": "Ellie",
    "artefacto principal": "Subidón de azúcar",
    "alternativa": "Presagio de despertar"
@@ -2626,11 +2631,6 @@
    "nombre": "Yeonhwa",
    "artefacto principal": "Loto sombrío",
    "alternativa": "Oscuridad siniestra"
-  },
-  {
-   "nombre": "Daisy Invierno",
-   "artefacto principal": "Sobrellevando el invierno",
-   "alternativa": "Presagio de despertar"
   }
  ],
  "P+R": [
@@ -2850,6 +2850,13 @@
    "rasgo 2": "Debilidad elemental",
    "rasgo 3": "Daño critico",
    "rasgo 4": "Rayo"
+  },
+  {
+   "nombre": "Daisy Invierno",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Neutralizacion"
   }
  ],
  "P+E": [
@@ -4061,5 +4068,5 @@
    ]
   }
  ],
- "_actualizado": "2026-12-23T05:53:01.325Z"
+ "_actualizado": "2026-12-23T05:54:18.109Z"
 }
