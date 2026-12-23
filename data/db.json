@@ -3498,6 +3498,13 @@
    "link": "Guardian de El Dorado",
    "e2": "Lechona",
    "e3": "Amon"
+  },
+  {
+   "nombre": "Daisy Invierno",
+   "rol": "DPS",
+   "link": "Secuaz de piedra",
+   "e2": "Secuaz de hielo",
+   "e3": "Scar"
   }
  ],
  "Equipos": [
@@ -4082,5 +4089,5 @@
    ]
   }
  ],
- "_actualizado": "2026-12-23T05:58:59.263Z"
+ "_actualizado": "2026-12-23T06:01:49.317Z"
 }
