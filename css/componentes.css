@@ -80,7 +80,9 @@ dialog h2{margin:0 0 6px;font-size:24px}
 .cab-ficha .retrato{width:150px;flex:none;margin:0}
 .cab-ficha h2{margin:0 0 6px}
 .cab-ficha .dato{margin:2px 0}
-.retrato.ficha{border:2px solid var(--b,var(--line))}
+.retrato.ficha{border:2px solid var(--b,var(--line));aspect-ratio:auto}
+.retrato.ficha .foto{height:auto;max-height:300px}
+.retrato.ficha .sin-img{aspect-ratio:1;height:auto}
 .retrato.ficha .icono-elem{top:auto;left:auto;right:6px;bottom:6px;width:34px;height:34px}
 .conj{margin-top:10px}
 .conj .piezas{margin:6px 0}

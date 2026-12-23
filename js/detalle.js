@@ -13,7 +13,7 @@ const miniatura = (ruta, nombre, clase) => imagen(ruta, nombre, clase);
 function cabecera(b, p) {
   const c = el('div', 'cab-ficha'), t = el('div');
   t.append(el('h2', 0, p.nombre), el('div', 'dato', p.tipo), el('div', 'dato mut', p.rango));
-  c.append(retrato(p, 'ficha ' + claseGrado(p.grado)), t);
+  c.append(retrato(p, 'ficha ' + claseGrado(p.grado), true), t);   // imagen de perfil (no el icono de la lista)
   b.append(c);
 }
 
