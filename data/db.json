@@ -323,6 +323,13 @@
    "habilidad": "Al usar una Habilidad especial o Habilidad suprema, el daño de Habilidad especial de Viento aumenta un 74,8% y el daño de ataque basico de Viento aumenta un 49,8% (recarga: 10 s, duracion: 10s)."
   },
   {
+   "id": "daga_cortaaliento",
+   "nombre": "Daga Cortaaliento",
+   "grado": 5,
+   "tipo": "Asesino",
+   "subestadistica": "ATQ 27%"
+  },
+  {
    "id": "determinacion_del_cazador_de_tigres",
    "nombre": "Determinación del cazador de tigres",
    "grado": 4,
@@ -353,6 +360,13 @@
    "tipo": "Luchador",
    "subestadistica": "ATQ 20.25%",
    "habilidad": "Obtener un efecto de conversión de elemento de ataque aumenta el daño de fuego un 4 % (recarga: 10 s, duración: 3 s).\nGolpear a un enemigo con un ataque de fuego restablece la duración del efecto y aumenta el daño de fuego un 1 % (acumulaciones máximas: 5, recarga: 0,2 s, duración: 3 s)."
+  },
+  {
+   "id": "estrella_matutina_del_alba",
+   "nombre": "Estrella Matutina del Alba",
+   "grado": 5,
+   "tipo": "Apoyo",
+   "subestadistica": "PS 3,091"
   },
   {
    "id": "final_sin_fin",
@@ -465,6 +479,13 @@
    "tipo": "Luchador",
    "subestadistica": "DEF 15.75%",
    "habilidad": "Golpear a un enemigo aumenta el índice de crítico un 1 %. (Acumulaciones máximas: 10, recarga: 0,1 s, duración: 50 s).\nAsestar un golpe crítico elimina todas las acumulaciones de efectos."
+  },
+  {
+   "id": "machacador_de_murallas",
+   "nombre": "Machacador de Murallas",
+   "grado": 5,
+   "tipo": "Destructor",
+   "subestadistica": "ATQ 27%"
   },
   {
    "id": "melodia_interpretada_con_fibras_del_corazon",
@@ -4005,5 +4026,5 @@
    ]
   }
  ],
- "_actualizado": "2026-12-23T05:35:03.123Z"
+ "_actualizado": "2026-12-23T05:37:55.055Z"
 }
