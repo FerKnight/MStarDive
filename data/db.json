@@ -3234,6 +3234,13 @@
    "e3": "Odong de la cienaga"
   },
   {
+   "nombre": "Daisy Invierno",
+   "rol": "DPS",
+   "link": "Secuaz de piedra",
+   "e2": "Secuaz de hielo",
+   "e3": "Scar"
+  },
+  {
    "nombre": "Ellie",
    "rol": "SUB/APOYO",
    "link": "Guardian de El Dorado",
@@ -3498,13 +3505,6 @@
    "link": "Guardian de El Dorado",
    "e2": "Lechona",
    "e3": "Amon"
-  },
-  {
-   "nombre": "Daisy Invierno",
-   "rol": "DPS",
-   "link": "Secuaz de piedra",
-   "e2": "Secuaz de hielo",
-   "e3": "Scar"
   }
  ],
  "Equipos": [
@@ -3828,6 +3828,35 @@
    ]
   },
   {
+   "elemento": "Tierra",
+   "equipo": [
+    {
+     "personaje": "Brisshell",
+     "monsterlings": [
+      "Guardian de El Dorado",
+      "Gulgak",
+      "Amon"
+     ]
+    },
+    {
+     "personaje": "Francis V.",
+     "monsterlings": [
+      "Demonio",
+      "Custos",
+      "Odong de la Cienaga"
+     ]
+    },
+    {
+     "personaje": "Daisy Invierno",
+     "monsterlings": [
+      "Secuaz de piedra",
+      "Secuaz de hielo",
+      "Scar"
+     ]
+    }
+   ]
+  },
+  {
    "elemento": "Rayo",
    "equipo": [
     {
@@ -4089,5 +4118,5 @@
    ]
   }
  ],
- "_actualizado": "2026-12-23T06:01:49.317Z"
+ "_actualizado": "2026-12-23T06:04:12.664Z"
 }
