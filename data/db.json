@@ -842,6 +842,13 @@
    "efecto de rango": "Todo el daño elemental +14% durante los 10s al usar la habilidad de cambio\nAl cambiar a otro personaje se obtiene el efecto de Luna creciente, que aumenta el daño de apoyo un 14% durante 7s (Recarga:4s)\nEl efecto Luna llena se obvtiene cuando el medidor de suprema esta al maximo, lo que aumenta el daño de habilidad suprema un 14% durante 7s (Recarga: 7s)"
   },
   {
+   "id": "champi_verano",
+   "nombre": "Champi Verano",
+   "nro": 1,
+   "region": "Evento",
+   "tipo": "normal"
+  },
+  {
    "id": "champi_morado",
    "nombre": "Champi morado",
    "nro": 2,
@@ -857,6 +864,13 @@
    "efecto de rango": "Daño de hielo +21% durante 12s al usar una habilidad de cambio.\nObtiene Ascension al golpear con una habilidad suprema de modo que el daño contra jefes aumente un 14% durante 5s.\nAl infligir daño de hielo al enemigo, inflige un daño de hielo adicional equivalente al 14% del daño base. (recarga:10s)."
   },
   {
+   "id": "babosin_verano",
+   "nombre": "Babosin Verano",
+   "nro": 2,
+   "region": "Evento",
+   "tipo": "normal"
+  },
+  {
    "id": "mama_champi",
    "nombre": "Mama champi",
    "nro": 3,
@@ -866,6 +880,13 @@
    "link": "Condición: Usar una habilidad especial\nEfecto de habilidad: Si el monstruito Mamá champi está equipado, aparece cuando se cumple su requisito de aparición y salta hacia el enemigo con un poderoso golpe trasero que inflige Daño físico.\n\n[Requisito de aparición]\nUsar una habilidad especial\n\n[Información de aparición]\nDaño en función del ATQ del personaje que lo equipa: 40 %\nRecarga: 15 s\nTasa de daño: 40%\nTiempo de reaparición: 15 s"
   },
   {
+   "id": "dragon_ermitano_verano",
+   "nombre": "Dragon ermitaño Verano",
+   "nro": 3,
+   "region": "Evento",
+   "tipo": "normal"
+  },
+  {
    "id": "mama_hoji",
    "nombre": "Mama hoji",
    "nro": 4,
@@ -873,6 +894,15 @@
    "tipo": "normal",
    "efecto de rango": "Recupera un 2.52 % del máximo de PS al usar una habilidad especial\n(Recarga: 15 s)",
    "link": "Condición: Cuando los PS están al 50 % o menos\nEfecto de habilidad: Si el monstruito Mamá hoji está equipado, aparece cuando se cumple su requisito de aparición. Hace un baile para animar a los aliados cercanos y, al terminarlo, otorga un efecto adicional a los aliados.\n\n[Requisito de aparición]\nCuando los PS están al 50 % o menos\n\n[Información de aparición]\nRecarga: 300 s\n\n[Efecto adicional]\nCura un 10 % de los PS máx.\nTasa de daño: 0%\nTiempo de reaparición: 300 s\nRecupera un {0} % del máximo de PS al emplear una habilidad especial(Recarga: 15 s)"
+  },
+  {
+   "id": "hermanazo_santo",
+   "nombre": "Hermanazo Santo",
+   "nro": 4,
+   "region": "Evento",
+   "tipo": "normal",
+   "efecto de rango": "Cuando usas la habilidad de relevo, el daño de tierra de todos los compañeros aumenta un 11% durante 10s.",
+   "link": "Agita su martillo para crear un torbellino de nieve que arrastra al enemigo, y luego salta y lo golpea hacia abajo, infligiendo Daño de tierra, aplicando un Efecto adicional y dejando al enemigo por los aires.\n[Requisito de aparicion]\nUsar una habilidad especial\n[Informacion de aparicion]\nDAÑ basado en ATQ del personaje Equipado: 40%\nTiempo de recarga: 15s\n[Efecto adicional]\nReduccion de RES a la tierra del 10% (5s)"
   },
   {
    "id": "babosin",
@@ -4026,5 +4056,5 @@
    ]
   }
  ],
- "_actualizado": "2026-12-23T05:37:55.055Z"
+ "_actualizado": "2026-12-23T05:48:01.974Z"
 }
