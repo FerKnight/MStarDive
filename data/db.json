@@ -2684,6 +2684,13 @@
    "rasgo 4": "Recarga"
   },
   {
+   "nombre": "Daisy Invierno",
+   "rasgo 1": "Daño a Jefes",
+   "rasgo 2": "Debilidad elemental",
+   "rasgo 3": "Daño critico",
+   "rasgo 4": "Neutralizacion"
+  },
+  {
    "nombre": "Ellie",
    "rasgo 1": "Daño a Jefes",
    "rasgo 2": "Debilidad elemental",
@@ -2850,13 +2857,6 @@
    "rasgo 2": "Debilidad elemental",
    "rasgo 3": "Daño critico",
    "rasgo 4": "Rayo"
-  },
-  {
-   "nombre": "Daisy Invierno",
-   "rasgo 1": "Daño a Jefes",
-   "rasgo 2": "Debilidad elemental",
-   "rasgo 3": "Daño critico",
-   "rasgo 4": "Neutralizacion"
   }
  ],
  "P+E": [
@@ -3124,6 +3124,12 @@
    "nombre": "Yeonhwa",
    "rol": "DPS/SUB",
    "equipo1": "rey_espiritual",
+   "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Daisy Invierno",
+   "rol": "DPS",
+   "equipo1": "viento_de_poniente",
    "piezas1": "C-P-G-B"
   }
  ],
@@ -4068,5 +4074,5 @@
    ]
   }
  ],
- "_actualizado": "2026-12-23T05:54:18.109Z"
+ "_actualizado": "2026-12-23T05:57:18.476Z"
 }
