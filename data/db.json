@@ -3131,6 +3131,14 @@
    "rol": "DPS",
    "equipo1": "viento_de_poniente",
    "piezas1": "C-P-G-B"
+  },
+  {
+   "nombre": "Daisy Invierno",
+   "rol": "DPS",
+   "equipo1": "viento_de_poniente",
+   "piezas1": "C-P",
+   "equipo2": "ritos_del_general_victorioso",
+   "piezas2": "G-B"
   }
  ],
  "P+M": [
@@ -4074,5 +4082,5 @@
    ]
   }
  ],
- "_actualizado": "2026-12-23T05:57:18.476Z"
+ "_actualizado": "2026-12-23T05:58:59.263Z"
 }
