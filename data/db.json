@@ -531,6 +531,14 @@
    "habilidad": "Cuando el personaje equipado concede un escudo a un compañero, su daño de ataque básico aumenta un 12 %. (Duración: 14 s).\nSi el compañero en cuestión es un personaje de hielo, el daño infligido con ataques básicos aumenta un 20 % adicional y el daño crítico se incrementa un 25 %. (Duración: 14 s)."
   },
   {
+   "id": "sobrellevando_el_invierno",
+   "nombre": "Sobrellevando el invierno",
+   "grado": 5,
+   "tipo": "Destructor",
+   "subestadistica": "Indice de critico 21%",
+   "habilidad": "Vida floreciendo en la nieve\nCuando lo equipa un personaje destructor, concede el siguiente efecto.\nAumenta el ATQ en 20% y el daño de habilidad de relevo en 90% al obtener Potenciador de daño de neutralización. (Duración: 20s)\n\nAumenta el Daño de habilidad de cambio en 90% al infligir Reducción de RES a neutralización al enemigo. (Duración: 20s)"
+  },
+  {
    "id": "subidon_de_azucar",
    "nombre": "Subidón de azúcar",
    "grado": 4,
@@ -3989,5 +3997,5 @@
    ]
   }
  ],
- "_actualizado": "2026-12-23T05:22:12.650Z"
+ "_actualizado": "2026-12-23T05:29:06.321Z"
 }
