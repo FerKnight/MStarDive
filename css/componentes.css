@@ -103,3 +103,10 @@ details>div{margin-top:6px}
 .arti .ats .tag{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 /* Al expandir la habilidad, la tarjeta crece y muestra el nombre completo */
 .arti:has(details[open]) h3{display:block;min-height:0;overflow:visible}
+
+/* Imagen ampliada del perfil */
+.retrato.zoom{cursor:zoom-in}
+.visor{width:auto;max-width:96vw;max-height:94vh;padding:0;border:0;background:transparent;overflow:visible;box-shadow:none}
+.visor::backdrop{background:rgba(5,7,16,.88);backdrop-filter:blur(4px)}
+.visor img{display:block;max-width:96vw;max-height:92vh;object-fit:contain;border-radius:14px;
+  border:2px solid var(--b,var(--line));cursor:zoom-out}

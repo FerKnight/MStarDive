@@ -1,6 +1,7 @@
 // Ficha de un personaje: cabecera, artefactos, equipamientos, monsterlings y rasgos.
 import { $, el, by, rows, tags, sec, claseGrado } from './utils.js';
 import { retrato, imagen, RUTAS } from './imagen.js';
+import { ampliar } from './lightbox.js';
 
 const PIEZAS = ['c', 'p', 'g', 'b'];
 const SLOTS_MONSTER = ['link', 'e2', 'e3', 'legendario'];   // columnas de P+M, en orden; la primera es el Link
@@ -13,7 +14,12 @@ const miniatura = (ruta, nombre, clase) => imagen(ruta, nombre, clase);
 function cabecera(b, p) {
   const c = el('div', 'cab-ficha'), t = el('div');
   t.append(el('h2', 0, p.nombre), el('div', 'dato', p.tipo), el('div', 'dato mut', p.rango));
-  c.append(retrato(p, 'ficha ' + claseGrado(p.grado), true), t);   // imagen de perfil (no el icono de la lista)
+  const r = retrato(p, 'ficha zoom ' + claseGrado(p.grado), true);   // imagen de perfil (no el icono de la lista)
+  r.onclick = () => {   // al pulsarla se amplía
+    const img = r.querySelector('img.foto');
+    if (img) ampliar(img.currentSrc || img.src, p.nombre, claseGrado(p.grado));
+  };
+  c.append(r, t);
   b.append(c);
 }
 
