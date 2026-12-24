@@ -913,6 +913,15 @@
    "efecto de rango": "Daño crítico contra enemigos físicos +6.25 %"
   },
   {
+   "id": "santo_topo_gigante",
+   "nombre": "Santo Topo gigante",
+   "nro": 5,
+   "region": "Evento",
+   "tipo": "normal",
+   "efecto de rango": "Cuando atacas a un enemigo afectado por aflicción de hielo, el daño de apoyo aumenta un 11% durante 10s.",
+   "link": "Se desliza suavemente sobre el hielo dos veces y luego lanza un fuego artificial con su tirachinas, infligiendo Daño de hielo, aplicando efectos adicionales y dejando al enemigo Por los aires.\n[Requisito de aparición]\nUsar una habilidad de cambio\n[Información de aparición]\nDAÑ basado en el ATQ del personaje Equipado: 40%\nTiempo de recarga: 15s\n[Efectos adicionales]\nReducción de RES al hielo del 10% (5s)\nCongelación (5s)"
+  },
+  {
    "id": "manchado",
    "nombre": "Manchado",
    "nro": 6,
@@ -4118,5 +4127,5 @@
    ]
   }
  ],
- "_actualizado": "2026-12-23T06:04:12.664Z"
+ "_actualizado": "2026-12-24T04:10:29.724Z"
 }
